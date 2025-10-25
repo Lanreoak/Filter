@@ -38,7 +38,7 @@ server_names = [
 ## To listen to all IPv4 addresses, use `listen_addresses = ['0.0.0.0:53']`
 ## To listen to all IPv4+IPv6 addresses, use `listen_addresses = ['[::]:53']`
 
-listen_addresses = ['127.0.0.1:5354', '[::1]:5354']
+listen_addresses = ['127.0.0.1:53', '[::1]:53']
 
 
 ## Maximum number of simultaneous client connections to accept
@@ -194,8 +194,8 @@ lb_strategy = 'wp2'
 
 lb_estimator = true
 
-## Set to `true` to enable hot reloading of configuration files (like allowed-names.txt,
-## blocked-names.txt, etc.) when they are modified. This can increase CPU and memory usage.
+## Set to `true` to enable hot reloading of configuration files (like whitelist-domains.txt,
+## blacklist-domains.txt, etc.) when they are modified. This can increase CPU and memory usage.
 ## Default is `false` (hot reloading is disabled).
 
 enable_hot_reload = true
@@ -598,12 +598,12 @@ ignored_qtypes = []
 
 ## Path to the file of blocking rules (absolute, or relative to the same directory as the config file)
 
-blocked_names_file = 'blocked-names.txt'
+blocked_names_file = 'blacklist-domains.txt'
 
 
 ## Optional path to a file logging blocked queries
 
-log_file = 'blocked-names.log'
+log_file = 'blacklist-domains.log'
 
 
 ## Optional log format: tsv or ltsv (default: tsv)
@@ -625,12 +625,12 @@ log_format = 'tsv'
 
 ## Path to the file of blocking rules (absolute, or relative to the same directory as the config file)
 
-blocked_ips_file = 'blocked-ips.txt'
+blocked_ips_file = 'blacklist-ips.txt'
 
 
 ## Optional path to a file logging blocked queries
 
-log_file = 'blocked-ips.log'
+log_file = 'blacklist-ips.log'
 
 
 ## Optional log format: tsv or ltsv (default: tsv)
@@ -652,12 +652,12 @@ log_format = 'tsv'
 
 ## Path to the file of allow list rules (absolute, or relative to the same directory as the config file)
 
-allowed_names_file = 'allowed-names.txt'
+allowed_names_file = 'whitelist-domains.txt'
 
 
 ## Optional path to a file logging allowed queries
 
-log_file = 'allowed-names.log'
+log_file = 'whitelist-names.log'
 
 
 ## Optional log format: tsv or ltsv (default: tsv)
@@ -679,12 +679,12 @@ log_format = 'tsv'
 
 ## Path to the file of allowed ip rules (absolute, or relative to the same directory as the config file)
 
-# allowed_ips_file = 'allowed-ips.txt'
+# allowed_ips_file = 'whitelist-ips.txt'
 
 
 ## Optional path to a file logging allowed queries
 
-# log_file = 'allowed-ips.log'
+# log_file = 'whitelist-ips.log'
 
 ## Optional log format: tsv or ltsv (default: tsv)
 
