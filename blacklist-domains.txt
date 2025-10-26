@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.22.1731                                                                                              |
+#| 2025.10.26.0241                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -70196,6 +70196,7 @@
 *.dl2.bav.baidu.com
 *.dl37p9e5e1vn0.cloudfront.net
 *.dl4.vas.pptv.com
+*.dl4d3y1ajyv3q.cloudfront.net
 *.dl5.zahra-media.ir
 *.dl5ft52dtazxd.cloudfront.net
 *.dl61.y2mate.com
@@ -97921,6 +97922,7 @@
 *.geogeekgis.com
 *.geogenes.org
 *.geogeniers.com
+*.geogenyveered.com
 *.geogiaboot.com
 *.geogic.com
 *.geogic.org
@@ -99202,6 +99204,7 @@
 *.ghabillsintional.com
 *.ghableleader.xyz
 *.ghabovethec.info
+*.ghabovethecityon.com
 *.ghafarleather.pk
 *.ghairah-betul.blogspot.com
 *.ghaires.com
@@ -197390,6 +197393,7 @@
 *.nn975.com
 *.nn981.com
 *.nnaamskkkdjdjand.site
+*.nnacoevirghpr.store
 *.nnadncoqoikdn35.site
 *.nnaji.duckdns.org
 *.nnaupdatelogin-blmd57da-creative212.4everland.app
@@ -201619,6 +201623,7 @@
 *.nwera.xyz
 *.nwestiowa.com
 *.nwhelicopter.com
+*.nwhoisabletopres.org
 *.nwhoxwpuj6.com
 *.nwhuomqmuym.com
 *.nwifuqdi.page.link
@@ -205686,6 +205691,7 @@
 *.ondu.ru
 *.ondutyearth.com
 *.one
+*.onetag-sys.com
 *.onetag.com
 *.onfact5-production.firebaseapp.com
 *.onfact5-production.web.app
@@ -207353,6 +207359,7 @@
 *.openvideoads.org
 *.openvoice.com.co
 *.openw.ru
+*.openwebmp.com
 *.openwidedentalmarketing.com
 *.openwidediary.blogspot.com
 *.openworldbiz.com
@@ -207770,6 +207777,7 @@
 *.optusnet-com.blogspot.ie
 *.optvdo.com
 *.optvx.com
+*.optvz.com
 *.optykdlaciebie.pl
 *.optymiistycznamuzyka.site
 *.optyru.blogspot.com
@@ -209333,6 +209341,7 @@
 *.oumage.com
 *.oumeiphoto.blogspot.com
 *.oumtirsu.com
+*.oundhertobeconsist.org
 *.oungimuk.net
 *.oungoowe.xyz
 *.ounizly.com
@@ -216139,6 +216148,7 @@
 *.rrk8888.com
 *.rrk9898.com
 *.rrvay.com
+*.rtb1.mybestcpm.com
 *.rtbbhub.com
 *.rtbdemand.com
 *.rtbhouse.com
@@ -216219,6 +216229,7 @@
 *.s22khuyenmai.xyz
 *.s24live.xyz
 *.s3kuma.com
+*.s3t3d2y9.afcdn.net
 *.s3xified.com
 *.s555.com
 *.s5560.com
@@ -236479,6 +236490,7 @@
 *.su.bdimg.com
 *.su.eda1.ru
 *.su.gov.mn
+*.su.shortenoverleg.com
 *.su.urlz.ws
 *.su35bet.com
 *.su408.com
@@ -242759,6 +242771,7 @@
 *.tankbrint.dk
 *.tankekraft.com
 *.tankeogteknikk.no
+*.tankerscentrer.shop
 *.tankertonlatch.blogspot.com
 *.tankertoxymora.com
 *.tankeuro.com
@@ -246313,6 +246326,7 @@
 *.tellerverse.com
 *.tellfoodca.com
 *.telligentmarketing.com
+*.tellihandlesexwr.org
 *.tellindia.in
 *.tellingtimeexhibit.ca
 *.telllwrite.com
@@ -265814,6 +265828,7 @@
 *.uncutxtube.com
 *.und-geil-geile-omas-beim-ficken.pages.dev
 *.undams.com
+*.undandroun.com
 *.unddeliv.com
 *.undeadsoup.com
 *.undec-ab94.djuleircendku.workers.dev
@@ -267801,6 +267816,7 @@
 *.urlaub.lc
 *.urlaubsguru.de
 *.urlaubspanda.at
+*.urlbluemedia.shop
 *.urlbrief.com
 *.urlca.com
 *.urlcash.com
@@ -290407,6 +290423,7 @@
 *.www-you-jizz.com
 *.www-youjizz-com.com
 *.www-zone-telechargement.fr
+*.www.designhubapp.com
 *.www02kkk.com
 *.www1-freealltelringtones.blogspot.com
 *.www1-van-city-signon.com
@@ -295567,6 +295584,7 @@
 *.ya-suka.com
 *.ya.com
 *.ya.mba
+*.ya.prosishcoining.cfd
 *.ya.ru
 *.ya.sv
 *.yaaarbilamatsahal.page.link
@@ -299086,6 +299104,7 @@
 *.ywbluo.com
 *.ywbmed.cn
 *.ywbwsm.com
+*.yweakelandord.com
 *.ywebjf30.cn
 *.ywg.jobui.com
 *.ywgjxyms.page.link
