@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.26.0241                                                                                              |
+#| 2025.10.28.0218                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -9426,6 +9426,7 @@
 *.3esd3chpc72bk1d-1320008508.cos.eu-frankfurt.myqcloud.com
 *.3ewel6ech77ulse.xyz
 *.3ez1ja1uq3.ru
+*.3f0861b6bc98c08770be-789248f0448453b835406008213ad4a2.ssl.cf2.rackcdn.com
 *.3f35fbe8.sibforms.com
 *.3f480472-2111-436a-89c5-8b1e2ed09412-00-1ovmztf3i0xaw.pike.replit.dev
 *.3fa244b7eb.com
@@ -19897,6 +19898,7 @@
 *.adamatic.co
 *.adambrockbank.com
 *.adambuchen.com
+*.adamcbeamish.com
 *.adamdopps.com
 *.adamelvin.com
 *.adameteve.fr
@@ -25399,6 +25401,7 @@
 *.aipp-italia.it
 *.aipp4.com
 *.aipro-iplex.com
+*.aiproto.com
 *.aiproxies.com
 *.aips-sol.com
 *.aiptautavel.fr
@@ -87793,6 +87796,7 @@
 *.fondfarewells.ca
 *.fondfrgesely.site
 *.fondle-my-penis.blogspot.com
+*.fondleaegipan.shop
 *.fondledrunken.com
 *.fondles.blogspot.com
 *.fondleslab.com
@@ -95515,6 +95519,7 @@
 *.gaming.md
 *.gaming001.site
 *.gamingadlt.com
+*.gamingadult.com
 *.gamingandcasinofund.com
 *.gamingboulevard.com
 *.gamingbuffs.com
@@ -177755,6 +177760,7 @@
 *.michaelhong.net
 *.michaeljackson.photography
 *.michaeljackson.photos
+*.michaeljacksonmoon.com
 *.michaeljgleasonwriter.com
 *.michaeljlindell.com
 *.michaelkdp.blogspot.com
@@ -215339,6 +215345,7 @@
 *.placidperson.com
 *.planebasin.com
 *.planstelle70.de
+*.plasmidjerky.com
 *.platedmanlily.com
 *.platinum-ruttientindung247.com
 *.plausible.io
@@ -215839,6 +215846,7 @@
 *.quyetvu.com
 *.quytiente.com
 *.qvdt3feo.com
+*.qvducxfxslowu.store
 *.qwdsavnm.com
 *.qweewq2.cc
 *.qwg6158qwe.com
@@ -216148,6 +216156,7 @@
 *.rrk8888.com
 *.rrk9898.com
 *.rrvay.com
+*.rsogufleygbzr.store
 *.rtb1.mybestcpm.com
 *.rtbbhub.com
 *.rtbdemand.com
@@ -216339,6 +216348,7 @@
 *.sawig-server.de
 *.saxvz.com
 *.saxysec.com
+*.saynaystraths.shop
 *.sbal4kp.com
 *.sbboppwsuocy.com
 *.sbetviet.com
@@ -264148,6 +264158,7 @@
 *.uahozcfq.xyz
 *.uahpycewbx.com
 *.uaii-2br.pages.dev
+*.uajgfkbpypbsa.site
 *.uakwpwqcuwndz.firebaseapp.com
 *.uakwpwqcuwndz.web.app
 *.ualg-it-support.weebly.com
