@@ -2,30 +2,30 @@
 | DNSCONFIG |
 +===========+
 
-Collection of configuration files and custom filterlists for DNSCrypt-proxy. For more information,
-See `https://github.com/DNSCrypt/dnscrypt-proxy'.
+Collection of configuration files and custom filterlists for DNSCrypt-proxy. For more information, checkout the
+DNSCrypt-proxy project repository, `https://github.com/DNSCrypt/dnscrypt-proxy'.
 
 +=========+
 | FILTERS |
 +=========+
 
-Provided in this repo, with the configuration file dnscrypt-proxy.toml are wildcard filterlists
-blacklist-domains.txt, blacklist-ips.txt and whitelist-domains.txt, for blocking advertisements,
-trackers, telemetry and malware.
+Provided in this repo, with the configuration file, dnscrypt-proxy.toml are wildcard domain name and IP address
+filterlists, blacklist-domains.txt, blacklist-ips.txt and whitelist-domains.txt, for blocking advertisements,
+trackers, telemetry, malware...
 
 +===========================+
 | REPORTING FALSE POSITIVES |
 +===========================+
 
-To report a blocked domain or IP false positive, file a new issue, describe the reproduction steps
-clearly and attach the relevant error logs / messages.
+To report a blocked domain or IP false positive, file a new issue, describe the reproduction steps clearly and
+attach the relevant error logs / messages.
 
 +==============+
 | CONTRIBUTING |
 +==============+
 
-To contribute to the filterlists, create a pull request, or open an issue with the domain name or
-IP address to block. If you're making a pull request, annotate the commit message with:
+To contribute to the filterlists, create a pull request, or open an issue with the domain name or IP address to
+block. If you're making a pull request, annotate the commit message with:
 
 CHANGE CATEGORY: DESCRIPTION
 	Example: "feat: Added <website> wildcard to domain blacklist."
@@ -34,7 +34,7 @@ CHANGE CATEGORY: DESCRIPTION
 | LICENSE |
 +=========+
 
-The filterlists is this repo are licensed under GPL-3.0-or-later. See the included LICENSE file for
-more information.
+The filterlists is this repo, blacklist-domains.txt, blacklist-ips.txt and whitelist-domains.txt are licensed
+under GPL-3.0-or-later. See the included LICENSE file for more information.
 
 Copyright (C) 2025 Kolade Ayomide.
