@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.28.0218                                                                                              |
+#| 2025.10.28.1248                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -27922,6 +27922,7 @@
 *.alliance-finance24.com
 *.alliance-techno.ru
 *.alliance2121.com
+*.alliance4creativity.com
 *.allianceactivation.com
 *.alliancebiblique-tchad.org
 *.alliancedatasys.com
@@ -264541,6 +264542,7 @@
 *.uekjbr.cn
 *.uekmhvbb.xyz
 *.uekqdec.cn
+*.uektouluarthe.site
 *.uel-uel-fie.com
 *.uell.eu
 *.uelllwrite.com
