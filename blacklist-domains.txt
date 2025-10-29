@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.28.1248                                                                                              |
+#| 2025.10.29.2004                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -4480,6 +4480,7 @@
 *.14dgfg.org
 *.14diasparaativar.com
 *.14e9293657039914b8cd8816f49265c3.btntls.pl
+*.14emeliaterracewestroxburyma02132.su
 *.14fefmsjd.de
 *.14four.com
 *.14i8trbbx4.com
@@ -22526,6 +22527,7 @@
 *.adtrader.com
 *.adtrading.de
 *.adtradr.com
+*.adtrafficquality.google
 *.adtrak.net
 *.adtrav.blogspot.com
 *.adtraxx.de
@@ -34285,6 +34287,7 @@
 *.asgroupvn.com
 *.ashford88.com
 *.ashford99.com
+*.ashoupsu.com
 *.asia57.com
 *.asiabay-id.com
 *.asiabay.shop
@@ -35041,6 +35044,7 @@
 *.bleachbubble.com
 *.bleachscarecrow.com
 *.blescoins.com
+*.blessedsophia.com
 *.blgmarket.com
 *.blis.com
 *.blismedia.com
@@ -71166,6 +71170,7 @@
 *.dodgershat.store
 *.dodgytypewriter.com
 *.dodgyvertical.com
+*.dodi-repack.site
 *.dodiary.eu
 *.dodier.com
 *.dodjividikupi.com
@@ -113508,6 +113513,7 @@
 *.helmfireworkssauce.com
 *.helminthiases.live
 *.helmprecision.com
+*.helmsuction.com
 *.helmsworkshop.com
 *.helmvantage.ca
 *.helona-resort.com
@@ -138704,6 +138710,7 @@
 *.jiaotongyo.com
 *.jiaovid.com
 *.jiarai.com
+*.jiawavgaksdbq.store
 *.jiaxincuteanglei9.blogspot.com
 *.jiaxinxmas.com
 *.jiaxue.xyz
@@ -142066,6 +142073,7 @@
 *.jun88k.com
 *.junbi-tracker.com
 *.junchicars.com
+*.junclikrmedi.com
 *.junctate.com
 *.junction-agency.com
 *.junction59.com
@@ -145994,6 +146002,7 @@
 *.khrissi-khrissi.blogspot.com
 *.khromeagency.com
 *.khrtac.xiangha.com
+*.khrxilqpinlvr.store
 *.khryq.takumasminkey.com
 *.khsecurity.sg
 *.khshsixmp.com
@@ -215555,6 +215564,7 @@
 *.ptailadsol.net
 *.ptc-system.de
 *.ptcbux.xyz
+*.ptcfc.com
 *.ptcn.com.vn
 *.ptf-finance.com
 *.ptf-finance.net
@@ -230781,6 +230791,7 @@
 *.spmffoundation.ca
 *.spmjguspmj.duckdns.org
 *.spmmarketing.com
+*.spmqfymfgbfha.space
 *.spnankbang.com
 *.spnati.net
 *.spnccrzone.com
@@ -270079,6 +270090,7 @@
 *.uvpqrydt.xyz
 *.uvputki.fi
 *.uvrdhasvzal.com
+*.uvrggpvzkobmx.store
 *.uvroczvtpm.duckdns.org
 *.uvtuiks.com
 *.uvvbxstd.page.link
@@ -287932,6 +287944,7 @@
 *.wjdhasjdd.com
 *.wjeadjt2c75nlrpr23hfur8g.quickmarketnow.me
 *.wjgcygwgrvooio.com
+*.wjhanonquilpp.store
 *.wjhwtggq.page.link
 *.wjilpplshq.com
 *.wjjhzs.cn
