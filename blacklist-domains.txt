@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.29.2030                                                                                              |
+#| 2025.10.31.0012                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -19874,7 +19874,6 @@
 *.adamakambalaj.com.tr
 *.adamandco.co.uk
 *.adamandeve.com
-*.adamandeve.qpon
 *.adamandevehotchat.com
 *.adamandevetv.com
 *.adamandgaia.com
@@ -24495,6 +24494,7 @@
 *.agitcs.org
 *.agitpropbart.blogspot.com
 *.agiweb.org
+*.agjgbbbhgs.com
 *.agkohndhod.com
 *.agkproductions.com
 *.aglchaussures.fr
@@ -34724,6 +34724,7 @@
 *.bdvenlinea-proctis-live.pages.dev
 *.be788.com
 *.beachfront.com
+*.beacon.walmart.com
 *.beacon.wikia-services.com
 *.beamvolcano.com
 *.beancontrol.com
@@ -35358,6 +35359,7 @@
 *.caoviet.net
 *.capablecows.com
 *.capablecup.com
+*.capdebt.info
 *.capital-lucky.com
 *.capital4you.co
 *.capnhatgarena.com
@@ -37221,7 +37223,6 @@
 *.ceservice-usps.shop
 *.ceshoeslosangeles.com
 *.cesibaozay.com
-*.cesiousvesania.qpon
 *.cesizlobi.com
 *.ceskanovinky.com
 *.ceskarepublika.net
@@ -73764,6 +73765,7 @@
 *.dreamall.app
 *.dreamlikefostergala.com
 *.dreamsoption.com
+*.dresskiss.info
 *.drkmihr.com
 *.drmrdevelopment.com
 *.droidcandy.ru
@@ -73880,6 +73882,7 @@
 *.easystar.co
 *.easytourvietnam.com
 *.easywork966.com
+*.eatcells.com
 *.eatthiskok.b-cdn.net
 *.eavujbk.com
 *.ebaayshoping.net
@@ -74055,6 +74058,7 @@
 *.erome.com
 *.error-report.com
 *.error-tracking.reddit.com
+*.error.com
 *.eruckignaw.net
 *.es-update.digiwincloud.com.cn
 *.esbcao.com
@@ -83838,6 +83842,8 @@
 *.filesmy.com
 *.filesoffer.xyz
 *.filesonick.net
+*.filespayout.com
+*.filespayouts.com
 *.filespeedy.net
 *.filespeedy.org
 *.filespicy.com
@@ -106539,6 +106545,7 @@
 *.gribi.atspace.com
 *.gribsastiw.com
 *.gridanas.com
+*.gridesaphids.shop
 *.gridflicks.com
 *.gridgirls.de
 *.gridglass32.co
@@ -115084,6 +115091,7 @@
 *.highrevenuecpmnetrok.com
 *.highrevenuecpmnetwork.com
 *.highrevenuegate.com
+*.highrevenuenetwork.com
 *.highroller.com
 *.highschoolgirl.com
 *.highschoolteencollegebitch.blogspot.com
@@ -132867,6 +132875,7 @@
 *.istatistik.skorer.tv
 *.istatistik.trthaber.com
 *.istats.nl
+*.istbw.com
 *.istegek.nl
 *.isteingeek.de
 *.istelonagetthat.site
@@ -141255,6 +141264,7 @@
 *.jsncke.com
 *.jsnncgz.com
 *.jsnstudiozz.com
+*.json
 *.jsonfly.com
 *.jsonpost.xyz
 *.jsp.com.np
@@ -144513,6 +144523,7 @@
 *.kbodfwsbgfmoneuoj.com
 *.kbolias.gr
 *.kbonwalppnqni.com
+*.kbos.net
 *.kbpertiwi.sch.id
 *.kbphotostudio.com
 *.kbpiijateng.org
@@ -151838,6 +151849,7 @@
 *.lalal.al
 *.lalalima.com.br
 *.lalalkamwsz.com
+*.lalaloot.com
 *.lalanchavillage.com
 *.lalanterneclub.com
 *.lalaonline.net
@@ -188957,6 +188969,7 @@
 *.mysteriouslover.com
 *.mysteriousmissus.com
 *.mysteriousmonth.com
+*.mysteriousprocess.com
 *.mysteriousseductress.com
 *.mysterlove.com
 *.mystery-enigma.net
@@ -201088,6 +201101,7 @@
 *.nutletcorvees.com
 *.nutlist.site
 *.nutlonging.com
+*.nutmeatdruxy.shop
 *.nutmeg-front.webnode.it
 *.nutmeggerpr.com
 *.nutmegmedicalaesthetics.com
@@ -208536,6 +208550,7 @@
 *.oskwarzecha.dariuszskiba.com.pl
 *.oskxmctisnu.com
 *.oskyblue.com
+*.oslckhgrrdof.com
 *.oslhvosbfcit.com
 *.oslixj.cn
 *.oslo-tannlegene.no
@@ -209784,6 +209799,7 @@
 *.oweoumoughtcal.com
 *.owevel.com
 *.owewary.com
+*.owgpndqnwpzqr.site
 *.owgsagobnwcy.com
 *.owhoogryinfo.com
 *.owi795.com
@@ -215195,6 +215211,7 @@
 *.ptf84.com
 *.ptffinance.org
 *.ptfvn.com
+*.ptichoolsougn.net
 *.ptosoulrigroa.com
 *.ptreka.com
 *.pub-041ebeea6c48441dba71ae73e4d57d8e.r2.dev
@@ -215362,6 +215379,7 @@
 *.qoo10sda.com
 *.qoo10sdaa.com
 *.qpoe.com
+*.qpon
 *.qq-os.com
 *.qq24.live
 *.qq567.live
@@ -215597,6 +215615,7 @@
 *.reflectivestatement.com
 *.reforge.in
 *.refpa31380.com
+*.refpa37630.com
 *.refund-hsbc.kesug.com
 *.refundshopee.com
 *.regaladohopes.com
@@ -215700,6 +215719,7 @@
 *.rikvip.vin
 *.ringsrecord.com
 *.rinhqualq.com
+*.rinku.me
 *.rio66.bet
 *.riobank.asia
 *.riotbweb.com
@@ -216726,6 +216746,7 @@
 *.sensorsmile.com
 *.sent-location.info
 *.sentativesathya.info
+*.sentimentalflight.com
 *.sentinelbi.com
 *.sentinelpro.com
 *.sentosa66.com
@@ -230639,6 +230660,7 @@
 *.sportsfinity.eu
 *.sportsfunnynews.com
 *.sportsgorilla.com
+*.sportshard.com
 *.sportsheets.com
 *.sportshock.net
 *.sportshoesa.com
@@ -246656,6 +246678,7 @@
 *.test-fix-dazo.surge.sh
 *.test-handyhost.ru
 *.test-hf.su
+*.test-ipv6.com
 *.test-mor.com
 *.test-multinet.com
 *.test-pages-website-5cz.pages.dev
@@ -247325,6 +247348,7 @@
 *.tgtalk.com
 *.tgtesqjs.com
 *.tgtmedia.com
+*.tgtontbctdvfx.site
 *.tgtrinity2013.blogspot.com
 *.tgtube.com
 *.tgu15.com
@@ -257057,6 +257081,7 @@
 *.tphcrjth.xyz
 *.tphsolution.com
 *.tphwcvng.page.link
+*.tpi.li
 *.tpjageoaehyir.com
 *.tpkh9h.com
 *.tplinkextender.net
@@ -266377,6 +266402,7 @@
 *.unrulymedia.com
 *.unrulytroll.com
 *.unrulyvoice.com
+*.unruthwhiz.com
 *.unrvld.com
 *.unsafechoot.blogspot.com
 *.unsaltyalemmal.com
@@ -301180,6 +301206,7 @@
 *.zoojepsainy.com
 *.zoojizz.com
 *.zoojool.com
+*.zoojoujoaseeh.com
 *.zookings.com
 *.zookink.com
 *.zookymatt.com
