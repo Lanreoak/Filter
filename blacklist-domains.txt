@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.31.0012                                                                                              |
+#| 2025.10.31.0755                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -35216,6 +35216,7 @@
 *.btrrrrrrooooo.weebly.com
 *.bts-ffgarena.com
 *.btss-garena.com
+*.btssplx.com
 *.bttrack.com
 *.btttag.com
 *.btuyhoplkj.com
@@ -95411,6 +95412,7 @@
 *.gamezmelt.com
 *.gamezofchance.com
 *.gamezop.com
+*.gamezulu.com
 *.gamezy.com
 *.gamfel.com
 *.gamgladthereis.com
@@ -215611,6 +215613,7 @@
 *.rediads.com
 *.redirect-captcha.bot
 *.redpillvn.com
+*.reffpa.com
 *.reflectivereward.com
 *.reflectivestatement.com
 *.reforge.in
@@ -281684,6 +281687,7 @@
 *.wbvjhlaljp.com
 *.wbwaqwovhr.blogspot.com
 *.wbwinwin888.com
+*.wbxkuluivdutn.site
 *.wbyvfnub.page.link
 *.wbzfybvl.com
 *.wc-notifyford.weebly.com
@@ -291682,6 +291686,7 @@
 *.xdy.me
 *.xdydaohang.com
 *.xdyszx.com
+*.xdyxzdkconsev.site
 *.xdzjbn.xyz
 *.xe21.com
 *.xe317990.com
