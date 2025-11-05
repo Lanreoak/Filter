@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.10.31.0905                                                                                              |
+#| 2025.11.05.0106                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -25992,6 +25992,7 @@
 *.ads-us-east-2.delivery.roku.com
 *.ads-us-west-2.delivery.roku.com
 *.ads-verification-for-pay.vercel.app
+*.ads.adfox.ru
 *.ads.beta.roku.com
 *.ads.bing.com
 *.ads.cc
@@ -45915,7 +45916,6 @@
 *.cdnbrm.com
 *.cdnbucket.com
 *.cdnbuild.net
-*.cdnbunny.org
 *.cdnclient.com
 *.cdncloud.asia
 *.cdnclouder.com
@@ -178172,6 +178172,7 @@
 *.lgbt.pt
 *.lgbtannonces.com
 *.lgbtcamera.com
+*.lgbtgreat-members.glueup.com
 *.lgbti.net
 *.lgbtopica.blogspot.com
 *.lgbtpride.live
@@ -247455,6 +247456,7 @@
 *.scriptours.com
 *.scripts.dkmedia.now.sh
 *.scripts.dkmedia.vercel.app
+*.scripts.simpleanalyticscdn.com
 *.scriptwrapper.com
 *.scrivencaccias.com
 *.scriveshiguero.rest
@@ -340680,7 +340682,6 @@
 *can-get-some*
 *carbonads*
 *chaturbate*
-*.choosushesh.net
 *clairvoyance*
 *clickfilter*
 *clickmin*
