@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.05.0106                                                                                              |
+#| 2025.11.10.1003                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -16528,6 +16528,7 @@
 *.77b0d74a17.com
 *.77bd7b02a8.com
 *.77book.net
+*.77c0f68a30.com
 *.77c4175fc7.com
 *.77c63c73bc.com
 *.77coins.com
@@ -16860,6 +16861,7 @@
 *.7e8bf019d5.com
 *.7ec5e0d805.com
 *.7ed58b948f.com
+*.7ee7484ba9.com
 *.7ee9924215.com
 *.7ek.net
 *.7epta7.com
@@ -23989,6 +23991,7 @@
 *.adbehavior.wsa.ximalaya.com
 *.adbehavior.ximalaya.com
 *.adbert.com.tw
+*.adbestnet.com
 *.adbetclickin.pink
 *.adbetnet.com
 *.adbetnetwork.com
@@ -38509,6 +38512,7 @@
 *.anon-v.xyz
 *.anoncams.net
 *.anoncandanga.com
+*.anoncity.cc
 *.anoncumdumpbttm.blogspot.com
 *.anondns.net
 *.anonfiles.com
@@ -40195,6 +40199,7 @@
 *.asikoptry.co
 *.asite.xyz
 *.asj-muenster.de
+*.asjfiqxajp.com
 *.asjfx.co
 *.asjnusdhaazb.com
 *.asjynxon.com
@@ -41553,6 +41558,7 @@
 *.bankruptcywizard.com
 *.bankvn1s.com
 *.banner-iframe.com
+*.banner.durunetwork.com
 *.banner.mob.ru.com
 *.banner.sakuharuno.com
 *.banneradsday.com
@@ -111152,6 +111158,7 @@
 *.gadit.xyz
 *.gadiyef566.wixsite.com
 *.gadkasdomm.com
+*.gadlralwoa.com
 *.gadlt.nl
 *.gadps-eports.net
 *.gadrol.com
@@ -118576,6 +118583,7 @@
 *.glcloudservice.com
 *.gld.samsungosp.com
 *.gld35wndkn.com
+*.gldmel.com
 *.gldrdr.com
 *.gle-enterprises.co
 *.gle-paint.biz
@@ -182413,6 +182421,7 @@
 *.lkree.sunnysee.cc
 *.lksaving.com
 *.lksbnrs.com
+*.lksda.com
 *.lkstrck2.com
 *.lksvip.in
 *.lktub.com
@@ -232429,6 +232438,7 @@
 *.openobjstack.com
 *.openoffice.de
 *.openouseinsurance.com
+*.openpanel.dev
 *.openpantie.blogspot.com
 *.openprovider.nl
 *.openpussies.com
