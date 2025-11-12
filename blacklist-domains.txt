@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.10.1003                                                                                              |
+#| 2025.11.12.2350                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -12999,12 +12999,15 @@
 *.4ccarservice.net
 *.4cchan.org
 *.4ccomunicacion.com
+*.4cdn.org
 *.4ce83dd618.1c497d51f2.com
 *.4celeb.net
 *.4chan-ads.org
 *.4chan.co
 *.4chan.com
+*.4chan.org
 *.4chan.tube
+*.4channel.org
 *.4chd.com
 *.4chqn.org
 *.4christ.org
@@ -213934,6 +213937,7 @@
 *.naiptouy01.com
 *.nairabet.com
 *.nairafestival.com
+*.nairaland.com
 *.nairapp.com
 *.nairastake.com
 *.nairobidivas.net
@@ -265919,6 +265923,7 @@
 *.statpipe.ru
 *.stats-partner.trafficmanager.net
 *.stats.1d4.us
+*.stats.artixlinux.org
 *.stats.dealerspike.com
 *.stats.gbdev.io
 *.stats.kde.org
@@ -340621,6 +340626,7 @@
 *.zzzzfzgzbz.com
 *1xbet*
 *2mdn*
+*4chan*
 *aboutads*
 *ad-assets*
 *ad-creatives*
@@ -340815,6 +340821,7 @@
 *mxsharepoint*
 *naijabet*
 *nairabet*
+*nairaland*
 *naughty*
 *newrelic*
 *nr-data*
