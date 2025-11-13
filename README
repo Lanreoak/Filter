@@ -1,6 +1,6 @@
-+===========+
-| DNSCONFIG |
-+===========+
++=============+
+| FILTERLISTS |
++=============+
 
 Collection of wildcard domain name and IP address filterlists, for blocking advertisements, trackers, telemetry,
 malware...
