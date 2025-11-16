@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.13.1153                                                                                              |
+#| 2025.11.16.2143                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -204966,7 +204966,6 @@
 *.moeload2.b-cdn.net
 *.moelove.jp
 *.moen.com
-*.moengage.com
 *.moensale.com
 *.moenyandluckybymyside.com
 *.moenygram.com
@@ -340814,7 +340813,6 @@
 *mirfakpersei*
 *mistress*
 *moatads*
-*moengage*
 *moonlive*
 *mozilla*
 *msportbet*
