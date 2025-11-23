@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.16.2143                                                                                              |
+#| 2025.11.23.2159                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -36739,6 +36739,7 @@
 *.analytics.archive.org
 *.analytics.bigdata.samsung.com
 *.analytics.bunkr.by
+*.analytics.comalatech.io
 *.analytics.console.redhat.com
 *.analytics.ff.avast.sec.miui.com
 *.analytics.githubassets.com
