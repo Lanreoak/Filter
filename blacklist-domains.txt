@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.23.2159                                                                                              |
+#| 2025.11.26.1732                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -12620,6 +12620,7 @@
 *.44bbee.com
 *.44bd.com
 *.44cam.com
+*.44cd912290.com
 *.44erf.info
 *.44fc0648ef.6cde8b5544.com
 *.44ffd27303.com
@@ -26022,6 +26023,7 @@
 *.ads.tiktok.in
 *.ads.tiktok.tv
 *.ads.tmdlead.com
+*.ads.twitch.tv
 *.ads.us.tiktok.com
 *.ads.vk.com
 *.ads.x2lt.com
@@ -29376,6 +29378,7 @@
 *.aheza54.apps-1and1.com
 *.aheztcim.page.link
 *.ahfree.com
+*.ahftrokawda.com
 *.ahgdpeafwv.com
 *.ahgfdhp.xyz
 *.ahgfuqbtynag.com
@@ -36748,6 +36751,7 @@
 *.analytics.mpay.samsung.com
 *.analytics.msn.com
 *.analytics.msnbc.msn.com
+*.analytics.org.coveo.com
 *.analytics.roku.com
 *.analytics.samsungedo.com
 *.analytics.samsungknox.com
@@ -45143,6 +45147,7 @@
 *.candyhiss.com
 *.candyoffers.com
 *.candyprotection.com
+*.cane.intel.com
 *.canekilttantrum.com
 *.canelorets.com
 *.canesfederalnewspapers.com
