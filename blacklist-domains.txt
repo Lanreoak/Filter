@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.26.1732                                                                                              |
+#| 2025.11.29.0337                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -61478,7 +61478,6 @@
 *.content-row.com
 *.content-score.com
 *.content-settings.com
-*.content-signature-2.cdn.mozilla.net
 *.content-square.net
 *.content.ad
 *.content.bitsontherun.com
@@ -78295,7 +78294,6 @@
 *.detectorhold.com
 *.detectorpopcornsave.com
 *.detectorpre.com
-*.detectportal.firefox.com
 *.detectstar.com
 *.detectvid.com
 *.detektywi-polska.waw.pl
@@ -100981,7 +100979,7 @@
 *.fireflysdream.org
 *.firefoo.app
 *.firefox-updater.com
-*.firefox.settings.services.mozilla.com
+*.firefox.com
 *.firefoxflicks.com
 *.firegat.com
 *.firegfs.com
@@ -183516,7 +183514,6 @@
 *.location.cyou
 *.location.live.net
 *.location.microsoft.com
-*.location.services.mozilla.com
 *.location.tiktok.com
 *.location.tiktokv.com
 *.location.tiktokw.us
@@ -207845,7 +207842,9 @@
 *.mozazbnat.com
 *.mozebyctwoje.com
 *.mozello.com
+*.mozgcp.com
 *.mozgcp.net
+*.mozgcp.org
 *.mozgi.ua
 *.mozgvya.com
 *.mozhaysk-dd.com
@@ -207854,7 +207853,10 @@
 *.mozila-system.duckdns.org
 *.mozila123.duckdns.org
 *.mozilla.ai
+*.mozilla.com
+*.mozilla.net
 *.mozilla.org
+*.mozilla.us
 *.mozillademos.org
 *.mozillalabs.com
 *.mozillamaintenanceservice.duckdns.org
@@ -222403,7 +222405,6 @@
 *.normalround.com
 *.normanbi.over-blog.com
 *.normandcompany.com
-*.normandy.cdn.mozilla.net
 *.normandyabbreviate.com
 *.normandymoderately.com
 *.normanwebsignin-au234d.vignetasti.workers.dev
@@ -243598,7 +243599,6 @@
 *.push.heytapmobile.com
 *.push.house
 *.push.samsungosp.com.cn
-*.push.services.mozilla.com
 *.push1000.com
 *.push1001.com
 *.push1005.com
@@ -258484,7 +258484,6 @@
 *.sniply.in
 *.snippet.upviral.com
 *.snippetdata.api.swiftkey.com
-*.snippets.mozilla.com
 *.snippingtooldownload.com
 *.snippits-and-slappits.blogspot.com
 *.snippystowstool.com
