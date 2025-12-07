@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.11.29.0337                                                                                              |
+#| 2025.12.07.2210                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -200306,6 +200306,7 @@
 *.mfxspanking.com
 *.mfyavsmiha.com
 *.mfylalov.com
+*.mfymrypcirm.com
 *.mfypxtfqngxw.com
 *.mfysdpnu.page.link
 *.mg-bl.com
@@ -219826,6 +219827,7 @@
 *.nibavlifts.biz
 *.nibavlifts.net
 *.nibavlifts.org
+*.nibaz.com
 *.nibblebit.com
 *.niblewren.co
 *.nibo.it
@@ -240244,6 +240246,7 @@
 *.pchznf.xyz
 *.pci-34051inhibitor.com
 *.pcibfowzokc.com
+*.pcicifogr.com
 *.pcicupbcmx.com
 *.pcid.ca
 *.pcigraonica.com
@@ -244364,6 +244367,7 @@
 *.qushimeiti.com
 *.qut78r.tokyo
 *.qutvihlwup.com
+*.qutwryam.com
 *.quvzc.com
 *.quwenba.com
 *.quwiex-company-official.com
@@ -245866,6 +245870,7 @@
 *.ripplyearlier.digital
 *.riqhisfus.com
 *.riraconianstar.com
+*.rirki.com
 *.rirteelraibsou.net
 *.riscati.com
 *.risecodes.com
@@ -247376,6 +247381,7 @@
 *.schedulesrt.xyz
 *.scheinkman.xyz
 *.schemeamuse.com
+*.schemecontinuingwinning.com
 *.schemesfeud.com
 *.scheuter-ue.de
 *.schienasicura.com
@@ -300136,6 +300142,7 @@
 *.umahaty.com
 *.umalix.com
 *.umami.is
+*.umami.manjaro.org
 *.umami.nordiskehandel.cloud
 *.umami.servers.moe
 *.umancomunica.com.ar
