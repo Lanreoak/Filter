@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+--------------------------------------------------------------------------------------------------------------+
 #| VERSION:                                                                                                     |
-#| 2025.12.07.2210                                                                                              |
+#| 2025.12.09.1516                                                                                              |
 #+--------------------------------------------------------------------------------------------------------------+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -23592,6 +23592,7 @@
 *.aczridptoo.com
 *.ad-adapex.io
 *.ad-arrow.com
+*.ad-assets.futurecdn.net
 *.ad-back.net
 *.ad-balancer.net
 *.ad-bl.geoproximity.staging.rpay.roku.com
@@ -36752,6 +36753,7 @@
 *.analytics.msn.com
 *.analytics.msnbc.msn.com
 *.analytics.org.coveo.com
+*.analytics.python.org
 *.analytics.roku.com
 *.analytics.samsungedo.com
 *.analytics.samsungknox.com
@@ -42434,6 +42436,7 @@
 *.betimbur.com
 *.betissantos.com
 *.betjoltiktor.com
+*.betking.com
 *.betklefkior.com
 *.betkr.cc
 *.betlv.com
@@ -70870,6 +70873,7 @@
 *.d32z5ni8t5127x.cloudfront.net
 *.d32zx4lhje2crr.cloudfront.net
 *.d333p98mzatwjz.cloudfront.net
+*.d334591460.com
 *.d33fc9uy0cnxl9.cloudfront.net
 *.d33nui33dvl0el.cloudfront.net
 *.d33otidwg56k90.cloudfront.net
@@ -154097,6 +154101,7 @@
 *.jaavnacsdw.com
 *.jab88.com
 *.jababes.net
+*.jabackonf.com
 *.jabaljaisgroup.com
 *.jabarano.com
 *.jabarchives.com
@@ -167420,6 +167425,7 @@
 *.kingleyinternational.com
 *.kingluxuriantstern.com
 *.kingmaker4747.blogspot.com
+*.kingmakers.tech
 *.kingmakervn.blogspot.com
 *.kingman76.com
 *.kingmarti.com
@@ -244920,6 +244926,7 @@
 *.realtorlaporte.com
 *.realtorsaginaw.com
 *.realtyadvisers.in
+*.realuniverse24.com
 *.realvu.net
 *.realwebdappsfix.pages.dev
 *.realxavounow.com
@@ -248167,6 +248174,7 @@
 *.searchlnk.ru
 *.searchmarquis.com
 *.searchmulty.com
+*.searchpage.id
 *.searchresultsadblocker.com
 *.searchsecurer.com
 *.searchsoft.us
@@ -267558,6 +267566,7 @@
 *.storehaiyen.com
 *.storeify.app
 *.storeily.com
+*.storeintinfo.com
 *.storelikeme.net
 *.storelog.kode.co.kr
 *.storemallcomcom.blogspot.com
@@ -303093,6 +303102,7 @@
 *.usafunzone.com
 *.usafur.com
 *.usagc.org
+*.usageanalytics.coveo.com
 *.usagers-antaigouv.fr
 *.usagirl.com
 *.usagirlsnguys.com
@@ -340807,6 +340817,7 @@
 *k8win*
 *k8worldcup*
 *kamasutra*
+*kingmakers*
 *kinky*
 *labsda*
 *ladyboy*
