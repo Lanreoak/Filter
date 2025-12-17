@@ -1,25 +1,25 @@
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| TITLE:                                                                                                       |
 #| Lanre's domain blacklist                                                                                     |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| DESCRIPTION:                                                                                                 |
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2025.12.09.1516                                                                                              |
-#+--------------------------------------------------------------------------------------------------------------+
+#| 2025.12.17.1501                                                                                              |
+#+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| MAINTAINER:                                                                                                  |
 #| Kolade Ayomide                                                                                               |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| SOURCE:                                                                                                      |
 #| https://codeberg.org/lanre/filterlists/src/branch/master/blacklist-domains.txt                               |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 #| LICENSE:                                                                                                     |
 #| GPL-3.0-or-later.                                                                                            |
-#+--------------------------------------------------------------------------------------------------------------+
+#+==============================================================================================================+
 *.0--0.info
 *.0--4.com
 *.0--d.com
@@ -40224,6 +40224,7 @@
 *.askme4date.com
 *.askmebefore.biz
 *.askprivate.com
+*.askpython.com
 *.askresedueresedue.com
 *.asksquid.ai
 *.askstaxihope.com
@@ -40826,6 +40827,7 @@
 *.automaticside.com
 *.automaticturkey.com
 *.automaticwebui.com
+*.automizely-analytics.com
 *.automobiledeem.com
 *.automomo.win
 *.automxh05.info
@@ -67106,6 +67108,7 @@
 *.csrs.dynu.net
 *.csrun.ru
 *.csrworldwide.com
+*.css-load.cc
 *.css-load.com
 *.css.digestcolect.com
 *.css.gg
@@ -81580,6 +81583,7 @@
 *.directtrack.com
 *.directtrck.com
 *.directuklyecon.pics
+*.directunlocks.com
 *.directvanjecamperaf.nl
 *.directwebcamchat.com
 *.directwest.com
@@ -87649,6 +87653,7 @@
 *.e1386.com
 *.e19533834e.com
 *.e1d56c0a5f.com
+*.e2483707fc.com
 *.e24live.xyz
 *.e25b585b36.com
 *.e2ertt.com
@@ -118087,6 +118092,7 @@
 *.githucb.com
 *.giti.xyz
 *.gitikagarg.in
+*.gitlab.exherbo.org
 *.gitlabber.com
 *.gitmage.com
 *.gitmovies.com
@@ -139790,6 +139796,7 @@
 *.htmedia.in
 *.htmhellen12.blogspot.com
 *.html-5.me
+*.html-load.cc
 *.html-load.com
 *.html.696157.com
 *.html.atm.youku.com
@@ -199973,6 +199980,7 @@
 *.metrics.dt.dbankcloud.cn
 *.metrics.gocloudmaps.com
 *.metrics.icloud.com
+*.metrics.imdb.com
 *.metrics.io
 *.metrics.media-amazon.com
 *.metrics.mzstatic.com
@@ -222712,6 +222720,9 @@
 *.notebellsouth.weebly.com
 *.notebookbesiege.com
 *.notebookcasino.com
+*.notebookcheck.com
+*.notebookcheck.net
+*.notebookcheck.org
 *.notebookmedicine.com
 *.notebookr.com
 *.notecontent.gb.net
@@ -224104,6 +224115,7 @@
 *.ntxndbrdmj.com
 *.ntxviewsinterfu.info
 *.ntyhibosjsza.com
+*.ntyjrarija.com
 *.ntynikki.com
 *.ntzfly.cn
 *.nu-bay.com
@@ -246660,6 +246672,7 @@
 *.rusnews.biz
 *.russiacctv.com
 *.russianfreedom.com
+*.rust.housebutsoon.com
 *.rustdesk.co.nz
 *.rustdesk.io
 *.rustdesk.pl
@@ -340737,6 +340750,7 @@
 *craveu*
 *criteo-partners*
 *criteo-sync*
+*css-load*
 *cuckold*
 *cumshot*
 *curbminer*
@@ -340795,6 +340809,7 @@
 *hooker*
 *hookup*
 *horny*
+*html-load*
 *iesnare*
 *insights-collector*
 *javhd*
@@ -340845,6 +340860,7 @@
 *nairaland*
 *naughty*
 *newrelic*
+*notebookcheck*
 *nr-data*
 *octacdn*
 *octafx*
@@ -340937,7 +340953,7 @@
 *xlove*
 *xmovie*
 *xnxx*
-*xvideo*
+*xvideos*
 *xwzbpkku*
 *xxx*
 *yametric*
