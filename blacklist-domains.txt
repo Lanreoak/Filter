@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2025.12.17.1501                                                                                              |
+#| 2025.12.22.0735                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -17131,6 +17131,7 @@
 *.810031.com
 *.81015449c0.com
 *.810251.com
+*.8104863542.com
 *.8105bfd0ff.com
 *.810d32e51c.c7f39565a8.com
 *.810delicafe.com
@@ -64332,6 +64333,7 @@
 *.cpluv.com
 *.cplwrestling.com
 *.cpm.adbite.com
+*.cpm.appocean.media
 *.cpm.audience.media
 *.cpm.audiencedevelopers.com
 *.cpm.bidmyqps.xyz
@@ -90897,6 +90899,7 @@
 *.exchange.go-srv.com
 *.exchange.loyal.app
 *.exchange.nativeadshb.com
+*.exchange.omni-dex.io
 *.exchange.pbem.fr
 *.exchange4free.com
 *.exchangead.com
@@ -103911,7 +103914,10 @@
 *.fonsekasinsong.com
 *.fonshonorum.com
 *.fontanellesfeher.info
+*.fontawesome.com
 *.fontdeterminer.com
+*.fonts.googleapis.com
+*.fonts.gstatic.com
 *.fonts.timeinc.net
 *.fontsocketsleepover.com
 *.fontsowl.com
@@ -228528,6 +228534,7 @@
 *.ogetherefwukoul.info
 *.ogevideo.xyz
 *.ogeyut.cn
+*.ogfalhazm.com
 *.ogfap.com
 *.ogffa.net
 *.ogfga.net
@@ -241786,6 +241793,7 @@
 *.pixel-sync.trafficmanager.net
 *.pixel.demo.dsp.onetarget.ru
 *.pixel.disco.ott.showmax.com
+*.pixel.ipinfo.io
 *.pixel.legit.ng
 *.pixel.staging.web.roku.com
 *.pixel.web.roku.com
@@ -340985,6 +340993,8 @@ beacons[0-9].*
 cdnads.*
 collector.*
 error-tracking.*
+font.*
+fonts.*
 fpjs.*
 impressions.*
 jadserve.*
@@ -341029,5 +341039,7 @@ trck.*
 trk.*
 trk[0-9].*
 webanalyse.*
+webfont.*
+webfonts.*
 ww25.*
 xlog.*
