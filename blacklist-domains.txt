@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2025.12.22.0735                                                                                              |
+#| 2025.12.31.2048                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -36746,6 +36746,7 @@
 *.analytics.bunkr.by
 *.analytics.comalatech.io
 *.analytics.console.redhat.com
+*.analytics.example.com
 *.analytics.ff.avast.sec.miui.com
 *.analytics.githubassets.com
 *.analytics.ietf.org
@@ -42023,6 +42024,7 @@
 *.bebreloomr.com
 *.bebxbr.imirki27.com
 *.becametotalrepeat.com
+*.becausepishworth.com
 *.bechatotan.com
 *.bechirpbegem.rest
 *.becketcoffee.com
@@ -90915,6 +90917,7 @@
 *.exchangeratesapi.io
 *.exchangesolutions-labs.com
 *.exchangesolutions.com
+*.exchangetuts.com
 *.exchu.com
 *.excita.uk
 *.excitableknee.com
@@ -218900,6 +218903,7 @@
 *.newsletter2go.com
 *.newsletterinspectallpurpose.com
 *.newsletterleukemia.com
+*.newsletterwoot.com
 *.newslikemeds.com
 *.newslineaks.web.app
 *.newslinekhabar.com
@@ -232094,6 +232098,7 @@
 *.oofosshoeaustralia.com
 *.oofosskorsveriges.com
 *.oofosukstockists.com
+*.oofpalate.com
 *.ooftauchaud.net
 *.oofteonaft.work
 *.ooftounu.com
@@ -247476,6 +247481,7 @@
 *.scornful-idea.com
 *.scoutsdregs.com
 *.scovyautarky.digital
+*.scowlswitchmore.com
 *.scowpoppanasals.com
 *.scptp1.com
 *.scptpx.com
