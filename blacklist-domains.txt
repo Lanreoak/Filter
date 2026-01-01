@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2025.12.31.2048                                                                                              |
+#| 2026.01.01.0254                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -92947,6 +92947,7 @@
 *.f8e36bb73c.com
 *.f8u6z7.onl.onlinetrees.co.uk
 *.f91152.awicksin.com
+*.f921e4caa3.com
 *.f92j5.com
 *.f93.workupload.com
 *.f94864.eliteoftokens.com
@@ -312908,6 +312909,7 @@
 *.vivatube.com
 *.vivatube.net
 *.vivatubelive.com
+*.vivavgoxg.com
 *.vivavietnam.vn
 *.vivaxinternational.com
 *.vivaylien.com
