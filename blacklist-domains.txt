@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.07.0155                                                                                              |
+#| 2026.01.07.0300                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -44091,6 +44091,7 @@
 *.browser-api-us.heytapmobile.com
 *.browser-api-vn.heytapmobile.com
 *.browser-api-za.heytapmobile.com
+*.browser-intake-datadoghq.com
 *.browser-sdk-fr.heytapmobile.com
 *.browser-sdk-in.heytapmobile.com
 *.browser-sdk-ru.heytapmobile.com
@@ -58672,7 +58673,9 @@
 *.collector.azure.eaglex.ic.gov
 *.collector.azure.microsoft.cloud
 *.collector.azure.microsoft.scloud
+*.collector.bettermode.com
 *.collector.github.com
+*.collector.tribe.so
 *.collector1.afreecatv.com
 *.collector2c.zhihuishu.com
 *.collectorcommander.com
@@ -248169,7 +248172,6 @@
 *.sesprate-com.preview-domain.com
 *.sesquiterpene.live
 *.sessfetchio.com
-*.session-replay.browser-intake-datadoghq.com
 *.session.ebutudan.com
 *.session.timecommerce.net
 *.session722686.me
@@ -254239,6 +254241,7 @@
 *.sitegoto.com
 *.sitehublink.com
 *.siteid-1975243.univer.se
+*.siteimproveanalytics.com
 *.siteindex.com
 *.siteinfinity.com
 *.sitejab.com
