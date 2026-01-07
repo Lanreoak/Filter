@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.02.2239                                                                                              |
+#| 2026.01.07.0155                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -38060,6 +38060,7 @@
 *.ann9.com
 *.anna-and-layla.blogspot.com
 *.anna-angel.com
+*.anna-archive.org
 *.anna-aroma.co.uk
 *.anna-beauty.com
 *.anna-bi-paris.blogspot.com
@@ -38142,6 +38143,7 @@
 *.annasampurnbramha.com
 *.annasangels.co.uk
 *.annasanimaties.com
+*.annasarchive.org
 *.annasassets.com
 *.annaserotica.blogspot.com
 *.annasfunhouse.blogspot.com
@@ -48873,7 +48875,6 @@
 *.chatgirlslive.com
 *.chatgpt-service-yuzm.onrender.com
 *.chatgpt-service2.onrender.com
-*.chatgpt.com
 *.chatgpt4whatsapp.com
 *.chatgptbuddy.com
 *.chatgptbygoogle.com
@@ -143998,6 +143999,7 @@
 *.iinvesting.info
 *.iinzwyd.com
 *.iio5tja01w3w.com
+*.iionads.com
 *.iipostpolandpl.com
 *.iir.ai
 *.iirbs.com
@@ -184666,6 +184668,7 @@
 *.loopme.com
 *.loopme.me
 *.loopmedia.com
+*.loopmertb.com
 *.loopnet.ca
 *.looppay.com
 *.loopr.co
@@ -264362,6 +264365,7 @@
 *.stacklook.com
 *.stackmultiple.com
 *.stacknserve.com
+*.stackoom.com
 *.stackoverflow.xyz
 *.stackprotectnational.com
 *.stackspay.com
@@ -299466,6 +299470,7 @@
 *.umagic.net
 *.umahaty.com
 *.umalix.com
+*.umami.cs.odu.edu
 *.umami.is
 *.umami.manjaro.org
 *.umami.nordiskehandel.cloud
@@ -318190,6 +318195,7 @@
 *.webaloo.com
 *.webamadeh.ir
 *.webanalytic.info
+*.webanalytics.logitech.com
 *.webanalyzer.io
 *.webandcraft.com
 *.webanjo.com.br
@@ -340039,6 +340045,7 @@
 *horny*
 *html-load*
 *iesnare*
+*iionads*
 *insights-collector*
 *javhd*
 *javhub*
@@ -340237,6 +340244,7 @@ monitor.*
 new-sentry.*
 performance-data.*
 pixel.*
+prebid.*
 reporting.*
 rtstat.*
 sentry.*
