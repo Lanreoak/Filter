@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.07.0300                                                                                              |
+#| 2026.01.12.0410                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -41220,6 +41220,7 @@
 *.b808581.com
 *.b84f93087e.com
 *.b89.bet
+*.b8bd2d84d4.com
 *.b8bet.com
 *.b8inance.com
 *.b8pfulzbyj7h.com
@@ -103578,6 +103579,7 @@
 *.followerspromotion.com
 *.followersy.pl
 *.followhack.com
+*.followingbehold.com
 *.followingblinkedbeautiful.com
 *.followingexhaustedmicrowave.com
 *.followingflirtatious.com
@@ -114924,7 +114926,6 @@
 *.getbrowbeatgroup.com
 *.getbumptop.com
 *.getbutton.io
-*.getbynder.com
 *.getcake.com
 *.getcam4.com
 *.getcamgirls.com
@@ -139303,6 +139304,7 @@
 *.hrzuchetti.it
 *.hrzwedding.cn
 *.hrzzimbra0402.weebly.com
+*.hs-analytics.net
 *.hs-banner.com
 *.hs-data.com
 *.hs-video.xyz
@@ -215898,6 +215900,7 @@
 *.nci-management.nl
 *.ncibe.fr
 *.ncikugowxotj.com
+*.ncilhapmit.com
 *.ncipledeclinerybel.org
 *.nciscostore.com
 *.nciv.nl
@@ -241201,6 +241204,7 @@
 *.pilot88.com
 *.pilotignoranceitch.com
 *.pilotstracking.com
+*.pilotuntil.com
 *.piloussouffl.com
 *.pimajted.org
 *.pimplecarvetoe.com
@@ -256929,6 +256933,7 @@
 *.smetric.trulia.com
 *.smetrics-ieeexplore.ieee.org
 *.smetrics.elsevier.com
+*.smetrics.foxnews.com
 *.smetrics.nasdaq.com
 *.smetrics.nvidia.com
 *.smetrics.redhat.com
@@ -323046,6 +323051,7 @@
 *.windowsxi.com
 *.windowsxpserial10.blogspot.com
 *.windowteams.com
+*.windowthink.com
 *.windowuser.ddns.net
 *.windowylarvule.com
 *.windpowerexpert.com
@@ -323563,6 +323569,7 @@
 *.withoutcontrol.com
 *.withoutdres.com
 *.withoutdresses.com
+*.withouthuzzah.com
 *.withoutverification.com
 *.withrows.com
 *.withsophie.co
