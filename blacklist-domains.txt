@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.12.0410                                                                                              |
+#| 2026.01.16.2348                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -12437,6 +12437,7 @@
 *.421overland.com
 *.421s2pj.com
 *.422763.cyou
+*.42299b10ef.com
 *.422game.com
 *.422race.com
 *.423.ru
@@ -26151,6 +26152,7 @@
 *.adserverpub.com
 *.adservg.com
 *.adservi.com
+*.adservice.google.com
 *.adservices.roku.com
 *.adserving.autotrader.com
 *.adserving.unibet.com
@@ -40949,6 +40951,7 @@
 *.awcbi90m.com
 *.awcrpu.com
 *.awdeliverynet.com
+*.aweber.com
 *.awebmailaccount.wixsite.com
 *.awecomicsstove.com
 *.awecr.com
@@ -150969,6 +150972,7 @@
 *.ios.bugly.qcloud.com
 *.ios.bugly.qq.com
 *.ios.meiguoxiazai9.com
+*.ios94.com
 *.iosapphack.com
 *.iosdn.com
 *.iosfoister.cyou
@@ -183877,10 +183881,12 @@
 *.logs.gaana.com
 *.logs.hotstar.com
 *.logs.ifunny.co
+*.logs.infoedgeindia.com
 *.logs.ironsrc.mobi
 *.logs.locarta.co
 *.logs.n.xiaomi.com
 *.logs.nandu.com
+*.logs.naukri.com
 *.logs.netflix.com
 *.logs.ntvplus.tv
 *.logs.roku.com
@@ -199573,6 +199579,7 @@
 *.metrics.io
 *.metrics.media-amazon.com
 *.metrics.mzstatic.com
+*.metrics.washingtonpost.com
 *.metrics0.com
 *.metrics1-data-hicloud-com.ge.dbankedge.cn
 *.metrics1-data-hicloud-com.gere.dbankedge.cn
@@ -232020,7 +232027,6 @@
 *.openpantie.blogspot.com
 *.openprovider.nl
 *.openpussies.com
-*.openrate.aweber.com
 *.openrcv.baidu.com
 *.openreplay.com
 *.openrepo.org
@@ -243477,6 +243483,7 @@
 *.qhiacvgk.com
 *.qhigh.com
 *.qhohittw.com
+*.qhojziwmoav.com
 *.qhuhkiasbvaj.com
 *.qhurchaisrea.org
 *.qianhezhihui.com
@@ -247905,6 +247912,7 @@
 *.sentry.be.xiaomi.com
 *.sentry.com
 *.sentry.io
+*.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
 *.sentry.sec.miui.com
 *.senuti.org
@@ -256748,6 +256756,7 @@
 *.smartsites.com
 *.smartslide.hu
 *.smartsmith.com
+*.smartsmssolutions.com
 *.smartso.ru
 *.smartsociates.com
 *.smartsoft.duckdns.org
@@ -256939,6 +256948,7 @@
 *.smetrics.redhat.com
 *.smetrics.samsung.com
 *.smetrics.samsung.com.cn
+*.smetrics.tmz.com
 *.smetsys.net
 *.smetvonline.net
 *.smexy.ai
