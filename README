@@ -16,13 +16,12 @@ To contribute to the filterlists, create a pull request, or open a new issue wit
 to block or unblock. If you're making a pull request, annotate the commit message with:
 
 	CHANGE CATEGORY: DESCRIPTION
-		Example: "feat: Added <website> wildcard to domain blacklist."
+		Example: "Feat: Added <website> wildcard to domain blacklist."
 
 +=========+
 | LICENSE |
 +=========+
 
-The filterlists is this repo, blacklist-domains.txt, blacklist-ips.txt and whitelist-domains.txt are licensed
-under GPL-3.0-or-later. See the included LICENSE file for more information.
+The filterlists is this repo are licensed under GPL-3.0-or-later. See the included LICENSE file for more information.
 
-Copyright (C) 2025 Kolade Ayomide.
+Copyright (C) 2025-2026 Kolade Ayomide.
