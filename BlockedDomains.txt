@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.19.2157                                                                                              |
+#| 2026.01.21.1602                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -14213,6 +14213,7 @@
 *.57883.net
 *.5788vn.com
 *.579eede9ca.com
+*.57c7a916a6.com
 *.57d38e3023.com
 *.57d3e30e.duckdns.org
 *.57eb0805789.bakerstreet.uk.com
@@ -17030,6 +17031,7 @@
 *.800094.com
 *.8001win.com
 *.8002548.com
+*.800482112b.com
 *.8004print.com
 *.8008135.blogspot.com
 *.8008135brokenlinks.blogspot.com
@@ -145145,6 +145147,7 @@
 *.imgad0.pclady.com.cn
 *.imgad0.pconline.com.cn
 *.imgadpai.thepaper.cn
+*.imganalytics.com
 *.imgant.blogspot.com
 *.imgapp.yeyou.com
 *.imgata.com
@@ -174528,6 +174531,7 @@
 *.law88888.com
 *.lawaaike.nl
 *.lawandco.com
+*.lawandpolicyblog.com
 *.lawandtaxresearch-1318439371.cos.na-ashburn.myqcloud.com
 *.lawbee.net
 *.lawboplegs.com
@@ -192034,6 +192038,7 @@
 *.manojobtour.com
 *.manojobwebcams.com
 *.manojvashanava234.sytes.net
+*.manokskub.com
 *.manolo.design
 *.manomano.com
 *.manon-libertine.com
@@ -220770,6 +220775,7 @@
 *.nkbzxusrnd.duckdns.org
 *.nkcatering.pl
 *.nkcfhm.cn
+*.nkcigpi.com
 *.nkdairyequipment.com
 *.nkdkfx.id
 *.nke.pages.dev
@@ -220821,6 +220827,7 @@
 *.nkwcnlxh.page.link
 *.nkwintenc.biz
 *.nkybzumaqr.com
+*.nkycigpi.com
 *.nkydma.newbuild.studio
 *.nkzaadslikken.nl
 *.nkzgr.emotiondale.com
@@ -238490,6 +238497,7 @@
 *.partyprivate.net
 *.partypriveevideos.blogspot.com
 *.partyprovider.de
+*.partyrama.co.uk
 *.partyrental.pages.dev
 *.partyroll.xyz
 *.partyschlampen.net
