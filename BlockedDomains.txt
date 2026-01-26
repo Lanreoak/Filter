@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.21.1602                                                                                              |
+#| 2026.01.26.2313                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -201952,7 +201952,6 @@
 *.miraget.com
 *.miragetube.com
 *.miragrey.com
-*.miraheze.org
 *.mirahoneyed.com
 *.mirai-ek.com
 *.mirai-jc.jp
@@ -322449,7 +322448,6 @@
 *.wikismut.com
 *.wikisocials.com
 *.wikitetas.es
-*.wikitide.net
 *.wikitweak.com
 *.wikivito.com
 *.wikizimbra2024.weebly.com
