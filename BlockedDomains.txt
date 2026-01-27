@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.26.2313                                                                                              |
+#| 2026.01.27.1518                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -26154,6 +26154,7 @@
 *.adserverpub.com
 *.adservg.com
 *.adservi.com
+*.adservice.google.co.za
 *.adservice.google.com
 *.adservices.roku.com
 *.adserving.autotrader.com
@@ -36689,6 +36690,7 @@
 *.analytics.bunkr.by
 *.analytics.comalatech.io
 *.analytics.console.redhat.com
+*.analytics.dailytrust.com.ng
 *.analytics.example.com
 *.analytics.ff.avast.sec.miui.com
 *.analytics.githubassets.com
@@ -99008,6 +99010,7 @@
 *.fidesbusiness.net
 *.fidesconstantia.com
 *.fidgetbootscareer.com
+*.fidgetduh.com
 *.fidgethid.com
 *.fidiasapp.com
 *.fidlarmusic.com
@@ -231640,6 +231643,7 @@
 *.oodsoobe.com
 *.ooejkd.xyz
 *.ooeyewear.com
+*.oofamidst.com
 *.oofos-france.fr
 *.oofos-ireland.com
 *.oofosnorgeoutlet.com
@@ -247923,6 +247927,7 @@
 *.sentry.io
 *.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
+*.sentry.s.prn.takealot.io
 *.sentry.sec.miui.com
 *.senuti.org
 *.senzapudore.it
@@ -253358,6 +253363,7 @@
 *.sincams.com
 *.sincats.com
 *.since40th.com
+*.sincedialover.com
 *.sincenegatebout.com
 *.sincenturypro.org
 *.sincere-asian-brides.com
@@ -290684,6 +290690,7 @@
 *.tousatu.tv
 *.tousatudouga.me
 *.toushibao.com
+*.tousleoutbid.com
 *.tousmesbonsplans.com
 *.tousnus.fr
 *.touspermis.ch
