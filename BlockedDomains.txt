@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.27.1518                                                                                              |
+#| 2026.01.28.2120                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -19241,6 +19241,7 @@
 *.9c786ff5cd.com
 *.9c867e2056.com
 *.9c8b7403e9.com
+*.9c8c9909e1.com
 *.9ca976adbb.com
 *.9caef1c3.sibforms.com
 *.9cao.org
@@ -36709,6 +36710,7 @@
 *.analytics.tiktok.com
 *.analytics.trafficmanager.net
 *.analytics.us.tiktok.com
+*.analytics.wikitide.net
 *.analytics.yahoo.com
 *.analytics16-normal-alisg.tiktok.com
 *.analytics16-normal-useastred.tiktokw.eu
@@ -42658,6 +42660,7 @@
 *.bifa.tips
 *.bifenmao.com
 *.biffingmatina.com
+*.biftficc.com
 *.big-c88.pages.dev
 *.big-loads.com
 *.big567888.com
