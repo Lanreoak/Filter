@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.01.0736                                                                                              |
+#| 2026.02.02.2009                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -9808,6 +9808,7 @@
 *.26159-dot-custom-history-301500.appspot.com
 *.2615bff79f.com
 *.262604-dot-oaao-274308.uc.r.appspot.com
+*.262bdc3a5d.com
 *.262ku.com
 *.2630.yt
 *.2635712.cyou
@@ -42448,6 +42449,7 @@
 *.bfatools.com
 *.bfcfwmdeh.com
 *.bfdgdfg.com
+*.bfeagjnp.com
 *.bfelrujzia.com
 *.bfeohxlzuo.com
 *.bff789.com
