@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.02.2009                                                                                              |
+#| 2026.02.04.1734                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -12183,6 +12183,7 @@
 *.3xmovie.net
 *.3xmuscles.com
 *.3xmuscles.xyz
+*.3xnews.com
 *.3xnight.com
 *.3xnight.hu
 *.3xnudeart.com
@@ -18031,6 +18032,7 @@
 *.8erotica.com
 *.8ert.com
 *.8f.5fd25.cc
+*.8f17d89ec7.com
 *.8f42477f083d54553457248c6bb9be29.pltvs.pl
 *.8f4c607ea0.com
 *.8f6i.net
@@ -164726,6 +164728,7 @@
 *.kazoobranding.com
 *.kazopz.xyz
 *.kazrutaj.com
+*.kazstyquwxc.com
 *.kazukogstone.com
 *.kazuled.com.vn
 *.kazumilove.com
