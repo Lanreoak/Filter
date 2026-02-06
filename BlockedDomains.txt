@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.04.1734                                                                                              |
+#| 2026.02.06.0940                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -4972,7 +4972,6 @@
 *.123filmi.com
 *.123fixmypc.info
 *.123foody.com
-*.123formbuilder.com
 *.123found.com
 *.123fox.net
 *.123foxmovies.com
@@ -35310,6 +35309,7 @@
 *.amholistics.com
 *.amhousemovies.blogspot.com
 *.amhpbhyxfgvd.com
+*.amhrzucur.com
 *.amhtthom-cdohtm.firebaseapp.com
 *.ami-admin.com
 *.ami-d-une-maitresse-prof.over-blog.com
@@ -87876,6 +87876,7 @@
 *.ee-payment-method-issue.firebaseapp.com
 *.ee-pending-payment.firebaseapp.com
 *.ee-repayment-bill.web.app
+*.ee30f51e20.com
 *.ee567.live
 *.ee77.com
 *.ee88.com
