@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.08.2223                                                                                              |
+#| 2026.02.13.2355                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -13266,6 +13266,7 @@
 *.4nav4life.com
 *.4nbyme.blogspot.com
 *.4nic-bj.com
+*.4nicebets.org
 *.4njr3h.pulty.multiversemechanics.info
 *.4nmn.com
 *.4object.ws
@@ -39848,6 +39849,7 @@
 *.architectureagreeablecrouch.com
 *.architecturediscussdifferently.com
 *.architectureshoot.com
+*.archive.moe
 *.archiveofsins.com
 *.archivesbackpack.com
 *.archivescane.com
@@ -62280,7 +62282,6 @@
 *.copperegg.com
 *.coppermancer.com
 *.coppers.sytes.net
-*.coppersurfer.tk
 *.copperwing.com
 *.coppiablacksilk.blogspot.com
 *.coppmedia.com
@@ -145843,6 +145844,7 @@
 *.improbablecontest.com
 *.improbableengineering.com
 *.improbablefeignflask.com
+*.improbablehospital.com
 *.improbableshunplanes.com
 *.improfor.cl
 *.impromptublogger.blogspot.com
@@ -186749,6 +186751,7 @@
 *.lucky-star8.com
 *.lucky-stars.ca
 *.lucky-teens.blogspot.com
+*.lucky-throat.com
 *.lucky-voice-c257.zhupeiqi.workers.dev
 *.lucky-website.com
 *.lucky.appyboys.com
@@ -264868,6 +264871,7 @@
 *.starkdevicelocust.com
 *.starkers.com
 *.starkhousing.com
+*.starkknife.com
 *.starknet-launch.com
 *.starkov115.cz
 *.starland.net.cn
