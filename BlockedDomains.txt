@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.13.2355                                                                                              |
+#| 2026.02.16.1615                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -17964,6 +17964,7 @@
 *.8boobs.com
 *.8c22d403cf.com
 *.8c3fcf6b0d.com
+*.8c66b76e9b.com
 *.8c771f7ea1.com
 *.8c8.de
 *.8c814e6744.com
@@ -41691,6 +41692,7 @@
 *.battle-gate.com
 *.battle.enentmax.com
 *.battlebalance.com
+*.battleickhope.com
 *.baucheedoa.net
 *.baudrafters.com
 *.baumiereosinic.com
@@ -75397,6 +75399,7 @@
 *.decreeinabilityrowing.com
 *.decrolyschool.be
 *.decrypt.co
+*.decryptionjunior.com
 *.decryptwolf.com
 *.dectionalproduras.com
 *.ded2603.inmotionhosting.com
@@ -108451,6 +108454,7 @@
 *.fromru.su
 *.fromsmash.co
 *.fromsport.fr
+*.fromsunny.com
 *.fromtheboat.us
 *.fromtj.com
 *.fromtofor.ca
@@ -122443,6 +122447,7 @@
 *.gramli.com
 *.grammaracorn.com
 *.grammariaggp.blogspot.com
+*.grammarist.com
 *.grammarlyaws.com
 *.grammarphobia.com
 *.grammarrouse.com
@@ -162204,6 +162209,7 @@
 *.jupitersailing.com
 *.juponrerope.com
 *.jupudo.com
+*.juqzuljruojt.com
 *.jura-rencontre.com
 *.jurabetta.net
 *.juraforum.de
@@ -196596,6 +196602,7 @@
 *.medianetworks.ru
 *.medianews.ge
 *.medianewsonline.com
+*.mediangr.com.ng
 *.medianord.de
 *.mediaoaktree.com
 *.mediaocean.com
@@ -229915,6 +229922,7 @@
 *.omitembarrassexternal.com
 *.omitpollenending.com
 *.omjsunlu.com
+*.omjtwaaxtdc.com
 *.omkachfudwa.com
 *.omkarcreative.co.in
 *.omkarvelonde.github.io
@@ -244584,6 +244592,7 @@
 *.recreationimpel.com
 *.recruit-gold.com
 *.recruitjobrecommon.com
+*.recruitngr.com
 *.recruitresidebitterness.com
 *.rectangular-junior.com
 *.rectangularfoundation.com
