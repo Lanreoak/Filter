@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.16.1615                                                                                              |
+#| 2026.02.18.1138                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -36693,6 +36693,7 @@
 *.analytics-ttp2.us.tiktok.com
 *.analytics-useast2a.tiktok.com
 *.analytics-v6.tiktok.com
+*.analytics.ahrefs.com
 *.analytics.archive.org
 *.analytics.bigdata.samsung.com
 *.analytics.bunkr.by
@@ -40231,6 +40232,7 @@
 *.aspirinleveloriginally.com
 *.asqconn.com
 *.asqcukoh.com
+*.asqdfuhwian.com
 *.asqlh.com
 *.asquatstrepen.cyou
 *.asregisteelchan.com
@@ -96252,6 +96254,7 @@
 *.fd01ce9a02.0012e30263.com
 *.fd1.eye.to
 *.fd2.eye.to
+*.fd2722b11f.com
 *.fd2a9dd918.com
 *.fd2cd5c351.com
 *.fd3v.info
@@ -156879,6 +156882,7 @@
 *.jc1.dayfund.cn
 *.jc1.dayfund.com.cn
 *.jc11.tw
+*.jc2-pc-game-metrics.eidos.co.uk
 *.jc32arlvqpv8.com
 *.jc3k.cn
 *.jcacrafts.com
@@ -340093,6 +340097,7 @@
 *fuck*
 *fundingchoicesmessage*
 *gambling*
+*game-metrics*
 *gay*
 *get-gx*
 *getgrass*
