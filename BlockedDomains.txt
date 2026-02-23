@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.18.1138                                                                                              |
+#| 2026.02.23.0110                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -142564,6 +142564,7 @@
 *.iciynrkldrhmk.com
 *.icjhjoe.studio
 *.ickersanthine.com
+*.ickfinallyonly.com
 *.ickydinner.com
 *.ickygrade.com
 *.ickyrustle.com
@@ -147893,6 +147894,7 @@
 *.information-usps-address.com
 *.information-usps.com
 *.information.com
+*.information.rapid7.com
 *.information3413.cloud
 *.informationcompte.fr
 *.informationer.nu
@@ -260379,6 +260381,7 @@
 *.soundelktemper.com
 *.sounderotica.com
 *.soundestlink.com
+*.soundfrankcoke.com
 *.soundgarden.app
 *.soundgoddess.com
 *.soundingometersecosasporlapolla.blogspot.com
@@ -321350,6 +321353,7 @@
 *.whenimind.com
 *.whenirenetalksi7.blogspot.com
 *.wheniscomingout.com
+*.whenmehany.com
 *.whenolri.com
 *.whensewing.com
 *.whensmyferry.com
@@ -323594,6 +323598,7 @@
 *.with.2-on-line.com
 *.with.oncapeservices.com
 *.withapassion.co.uk
+*.witharound.com
 *.withatukhyistk.org
 *.withcabin.com
 *.withcarsickhatred.com
