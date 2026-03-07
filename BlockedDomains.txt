@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.02.28.1323                                                                                              |
+#| 2026.03.07.0115                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -9081,6 +9081,7 @@
 *.224gei.com
 *.225.kansas-11rh15rt.mo.dial-access.att.net
 *.225.vn
+*.2250c8daae.com
 *.2253qq.xyz
 *.2257compliance.org
 *.2257content.com
@@ -217442,7 +217443,6 @@
 *.ngex.com
 *.ngexcelelernodyde.org
 *.ngfew3.gq
-*.ngfiles.com
 *.ngforanoppor.org
 *.ngfruitiesmatc.info
 *.ngfycrwwd.com
