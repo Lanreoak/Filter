@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.03.19.2154                                                                                              |
+#| 2026.03.26.1123                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -1943,6 +1943,7 @@
 *.0798ls.com
 *.079e158914.com
 *.079mm.com
+*.07b5ec4fa6.com
 *.07bux.net
 *.07c6b39b80.com
 *.07c8b4.com
@@ -62925,7 +62926,6 @@
 *.counselnederadicate.com
 *.counselschambers.co.uk
 *.count-all.com
-*.count-server.sharethis.com
 *.count.612.com
 *.count.7m.com.cn
 *.count.candou.com
@@ -64350,6 +64350,7 @@
 *.craveonline.com
 *.cravess.org
 *.cravethecock.com
+*.craveu.ai
 *.craving4development.org
 *.cravingcarmen.co.uk
 *.cravingcarmen.net
@@ -72811,7 +72812,6 @@
 *.data.queryly.com
 *.data.sec.intl.miui.com
 *.data.sec.miui.com
-*.data.sharethis.com
 *.data.softwareadvice.co.uk
 *.data.streamtape.com
 *.data.supportithelp.com
@@ -109106,6 +109106,7 @@
 *.funsafetab.com
 *.funsciencegroup.com
 *.funscripts.net
+*.funsdata.com
 *.funseduction.com
 *.funservsorocaba.sp.gov.br
 *.funsgirl.cc
@@ -112664,7 +112665,6 @@
 *.gdnmobilelab.com
 *.gdom.org
 *.gdpf168.com
-*.gdpr-api.sharethis.com
 *.gdpr.api.bcdn.jp
 *.gdpr.internetbrands.com
 *.gdpumper.blogspot.com
@@ -118848,7 +118848,6 @@
 *.go.searchlock.com
 *.go.sellaction.net
 *.go.shareaholic.com
-*.go.sharethis.com
 *.go.siftscience.com
 *.go.sohu.com
 *.go.stripchat.beeg.com
@@ -144151,7 +144150,6 @@
 *.img.mediaplex.com.edgesuite.net
 *.img.moppy.jp
 *.img.prohardver.hu
-*.img.sharethis.com
 *.img.side.mythiell.com
 *.img.sn00.net
 *.img.softmedal.com
@@ -160591,6 +160589,7 @@
 *.juicycammodels.com
 *.juicycams.com
 *.juicycash.net
+*.juicychat.ai
 *.juicychicks.com
 *.juicycleavage.blogspot.com
 *.juicycontext.com
@@ -170197,7 +170196,6 @@
 *.l.niiblo.jp
 *.l.osakazine.net
 *.l.sagafan.jp
-*.l.sharethis.com
 *.l.tamaliver.jp
 *.l.tenkomori.tv
 *.l.ti-da.net
@@ -170221,7 +170219,6 @@
 *.l2-g.blogspot.com
 *.l2.io
 *.l2.l.qq.com
-*.l2.sharethis.com
 *.l221cb7kjqawh4-9546owwzt.work
 *.l23jhjfasd.xyz
 *.l24.im
@@ -181502,7 +181499,6 @@
 *.loader-cdn.azureedge.net
 *.loader.fmkorea.com
 *.loader.netzwelt.de
-*.loader.sharethis.com
 *.loadgirls.com
 *.loadglobal.com
 *.loading-connection-in-action.firebaseapp.com
@@ -211889,7 +211885,6 @@
 *.nahsun.blogspot.com
 *.nahtizi.ru
 *.nai.outbrain.com
-*.nai.sharethis.com
 *.naiaresidences.com
 *.naicoapt.com
 *.naiduter-online.preview-domain.com
@@ -238142,7 +238137,6 @@
 *.pd.ebutudan.com
 *.pd.luddismloukoum.com
 *.pd.rillybikinis.com
-*.pd.sharethis.com
 *.pd.topprogit.xyz
 *.pd.wanchuangjt.com
 *.pd.yookpaniolo.com
@@ -244375,7 +244369,9 @@
 *.rutor.eu.org
 *.rutors.tk
 *.rutpunishsnitch.com
+*.rutracker.com
 *.rutracker.eu
+*.rutracker.ru
 *.rutstubborn.com
 *.rutthe-mpos.com
 *.rutthempos-vn.com
@@ -247614,6 +247610,7 @@
 *.sharestudio.net
 *.sharetally.co
 *.sharethatboy.com
+*.sharethis.com
 *.sharethrough.com
 *.sharethru.com
 *.sharethuthuat.com
@@ -261947,7 +261944,6 @@
 *.ss.lotiummethane.com
 *.ss.mongolannerre.com
 *.ss.realgreen.com
-*.ss.sharethis.com
 *.ss.sonshiplevesel.com
 *.ss.ting55.com
 *.ss.tiscali.it
@@ -262480,7 +262476,6 @@
 *.stagetruck.co.za
 *.stageunprofessional.com
 *.stagevids.com
-*.stagewp.sharethis.com
 *.staggconsultingservices.com
 *.staggereddam.com
 *.staggeredravehospitality.com
@@ -271387,7 +271382,6 @@
 *.sync.programmatica.com
 *.sync.pulseradius.com
 *.sync.quantumdex.io
-*.sync.sharethis.com
 *.sync.shinobi.jp
 *.sync.tv
 *.sync.userreport.com
@@ -272107,7 +272101,6 @@
 *.t.senaldos.com
 *.t.senaluno.com
 *.t.sgc.io
-*.t.sharethis.com
 *.t.signaletre.com
 *.t.signauxdeux.com
 *.t.sih-db.com
@@ -272616,7 +272609,6 @@
 *.tags.mobsmart.net
 *.tags.op-palvelut.fi
 *.tags.refinery89.com
-*.tags.sharethis.com
 *.tags1.adsafety.net
 *.tags11.adsafety.net
 *.tags12.adsafety.net
@@ -272972,7 +272964,6 @@
 *.talendis.com
 *.talent-applications.com
 *.talent-manager.com
-*.talent.sharethis.com
 *.talentbroker.net
 *.talentclub2nd.com
 *.talentedme.ru
@@ -286404,6 +286395,7 @@
 *.tolstie.com
 *.tolstolob.ru
 *.tolstye.cc
+*.tolt.io
 *.tolvb.com
 *.tolxdc.blogspot.com
 *.toly-blog.ru
@@ -313250,8 +313242,6 @@
 *.w.nessus.org
 *.w.online-verlag-freiburg.de
 *.w.pandora.xiaomi.com
-*.w.sharethis.com
-*.w.staging.sharethis.com
 *.w.usabilla.com
 *.w.zenback.jp
 *.w0.cx
@@ -315262,13 +315252,10 @@
 *.wczesniej.pl
 *.wczpllwwwjoi.com
 *.wd-bj8.pages.dev
-*.wd-edge.sharethis.com
 *.wd-verse.com
 *.wd.adcolony.xyz
 *.wd.killigentropy.com
 *.wd.palmerymazama.com
-*.wd.sharethis.com
-*.wd.staging.sharethis.com
 *.wd210.com
 *.wda.com
 *.wdads.sx.atl.publicus.com
@@ -319731,7 +319718,6 @@
 *.widget.promoqui.it
 *.widget.searchschoolsnetwork.com
 *.widget.sellwild.com
-*.widget.sharethis.com
 *.widget.shopstyle.com
 *.widget.shopstyle.com.au
 *.widget.solarquotes.com.au
