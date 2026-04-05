@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.03.26.1123                                                                                              |
+#| 2026.04.06.0026                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -44538,6 +44538,7 @@
 *.c81cd15a01.com
 *.c888bet.com
 *.c888bet.net
+*.c8aae076f1.com
 *.c8be05e5a0.com
 *.c8d9e11a82.031dcf857c.com
 *.c8y.crazyporn.xxx
@@ -75441,6 +75442,7 @@
 *.degeilegids.nl
 *.degeilsteverhalen.nl
 *.degenerateabackjaguar.com
+*.degeneratebasket.com
 *.degeneratesevere.com
 *.degenlabs.org
 *.degeronium.com
@@ -197248,6 +197250,7 @@
 *.meritmarketinginc.com
 *.meritoflife.com
 *.merittrading.com.ph
+*.meritvainlydarn.com
 *.merkendigital.cl
 *.merketworkar.blogspot.com
 *.merkezibesleme.com
@@ -321149,6 +321152,7 @@
 *.withnominimumorder.com
 *.without-clothes.blogspot.com
 *.withoutabox.com
+*.withoutandwhich.com
 *.withoutastar.com
 *.withoutcontrol.com
 *.withoutdres.com
@@ -329933,6 +329937,7 @@
 *.yaksgame.com
 *.yaksofcoalbankcreek.com
 *.yakubovskiar.blogspot.com
+*.yakunitfall.com
 *.yakuplucilingir.com
 *.yakusihimahokensyotyou.blogspot.com
 *.yakutsk-dd.com
