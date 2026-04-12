@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.06.0026                                                                                              |
+#| 2026.04.12.1514                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -34532,6 +34532,7 @@
 *.amazinglyclimb.com
 *.amazinglyperception.com
 *.amazinglyprogramswilfrid.com
+*.amazingmeaning.com
 *.amazingmovies.com
 *.amazingnudegirls.com
 *.amazingonline.com
@@ -180898,6 +180899,7 @@
 *.llmwzj.happydatte.com
 *.llmwzj.meetgirlfor.com
 *.llmxmm.dream4love.com
+*.llnbumix.com
 *.llndex.net
 *.llnewlink.duckdns.org
 *.llnko.xyz
@@ -242680,6 +242682,7 @@
 *.rebukeirresistiblesubstitute.com
 *.rebukemusclesshark.com
 *.rec-house.de
+*.recacwfsjsmzyj.com
 *.recaneslangi.digital
 *.recantfunny.com
 *.recastdeclare.com
@@ -334550,6 +334553,7 @@
 *.zealous-notice.com
 *.zealous-shannon-2696de.netlify.app
 *.zealousfield.com
+*.zealousimage.com
 *.zealousinquiriesgovernment.com
 *.zealousmeteortuesday.com
 *.zealousminor.com

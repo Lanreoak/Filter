@@ -3,10 +3,10 @@
 #| Lanre's domain name whitelist                                                                                |
 #+==============================================================================================================+
 #| DESCRIPTION:                                                                                                 |
-#| Whitelist domains otherwise blocked by 'BlacklistDomains.txt'                                                |
+#| Whitelist domains otherwise blocked by 'BlockedDomains.txt'                                                  |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.01.19.2157                                                                                              |
+#| 2026.04.12.1514                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -38,23 +38,28 @@
 #+==============================================================================================================+
 =bt.xxx-tracker.com
 =opentracker.i2p.rocks
+=tr.nyacat.pw
 =tracker-zhuqiy.dgj055.icu
 =tracker.1337x.org
 =tracker.bittor.pw
 =tracker.coppersurfer.tk
+=tracker.cutie.dating
+=tracker.dhitechnical.com
+=tracker.dler.org
 =tracker.gcrenwp.top
+=tracker.moeblog.cn
+=tracker.mywaifu.best
+=tracker.pmman.tech
+=tracker.renfei.net
+=tracker.waaa.moe
+=tracker.yemekyedim.com
+=tracker.zhuqiy.com
 
 #+==============================================================================================================+
 #| .store TLD.                                                                                                  |
 #+==============================================================================================================+
 =androeed.store
 images[0-9].androeed.store
-
-#+==============================================================================================================+
-#| .online TLD.                                                                                                 |
-#+==============================================================================================================+
-=prod.hackster-cdn.online
-=www.cartographer.online
 
 #+==============================================================================================================+
 #| .site TLD.                                                                                                   |
