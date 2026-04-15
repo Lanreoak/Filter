@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.12.1514                                                                                              |
+#| 2026.04.15.0143                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -11060,6 +11060,7 @@
 *.3575e2d4e6.com
 *.3579.yt
 *.358.fi
+*.3582c977a8.com
 *.3586.fr
 *.3588vn.com
 *.358ead.xyz
@@ -19928,6 +19929,7 @@
 *.a460.cell.phone.ringtone.samsung.sms13.de
 *.a46d7a5579.com
 *.a47b.com
+*.a48300d8ed.com
 *.a4alig.com
 *.a4alive.com
 *.a4b-tracking.com
@@ -35148,6 +35150,7 @@
 *.amiddespair.com
 *.amidinezemeism.com
 *.amidoxypochard.com
+*.amidsttruly.com
 *.amidsystem.ir
 *.amieebeestories.blogspot.com
 *.amieerichards.blogspot.com
@@ -199749,6 +199752,7 @@
 *.milkycammodels.com
 *.milkycat.com
 *.milkyenema.com
+*.milkyepic.com
 *.milkygoodness.xyz
 *.milkyourbone.com
 *.milkyperu.com
@@ -322177,6 +322181,7 @@
 *.wootled.com
 *.wootmedia.net
 *.wootric-demo.wootric.com
+*.wootscratch.com
 *.wootwood.com
 *.woovirtual.com
 *.woovoree.net
