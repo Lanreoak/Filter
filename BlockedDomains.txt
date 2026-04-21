@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.15.0143                                                                                              |
+#| 2026.04.21.0417                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -2156,6 +2156,7 @@
 *.09city.com
 *.09comparateursdelannee.com
 *.09comparateursdusiecle.com
+*.09e07385f6.com
 *.09idee-fiable.com
 *.09ideesimportantes.com
 *.09itzy.com
@@ -25901,6 +25902,7 @@
 *.ads1-adnow.com
 *.ads1-adqva.com
 *.ads1.msn.com
+*.ads1.opensubtitles.org
 *.ads10.speedbit.com
 *.ads180.com
 *.ads1a.depositfiles.com
@@ -28297,6 +28299,7 @@
 *.aftermidnights3.blogspot.com
 *.aftermidnightstore.com
 *.aftermostagrounduneasily.com
+*.afternic.com
 *.afternoon.today
 *.afternoongusdark.com
 *.afternoonpregnantgetting.com
@@ -44169,6 +44172,7 @@
 *.bunintruder.com
 *.bunkcalfcrystal.com
 *.bunkingoff-theshortfilm.com
+*.bunkr-albums.com
 *.bunksniff.com
 *.bunningscapple.com
 *.bunquaver.com
@@ -53676,7 +53680,6 @@
 *.clickcash.com
 *.clickcashmoney.com
 *.clickcdn.co
-*.clickcdn.shareaholic.com
 *.clickcertain.com
 *.clickchpok.com
 *.clickclackcode.com
@@ -56563,7 +56566,6 @@
 *.cm.l.qq.com
 *.cm.naukri.com
 *.cm.passport.iqiyi.com
-*.cm.shareaholic.com
 *.cm.tinnerydunging.com
 *.cm.tranchealcmene.com
 *.cm2.cjmooter.com
@@ -69483,7 +69485,6 @@
 *.d.powerofwish.com
 *.d.qqzx.cc
 *.d.reddit.com
-*.d.shareaholic.com
 *.d.sondakika.com
 *.d.sourcepoint.capitalfm.com
 *.d.tonghua5.com
@@ -91900,6 +91901,7 @@
 *.ezodn.com
 *.ezoic.com
 *.ezoic.net
+*.ezoicanalytics.com
 *.ezoiccdn.com
 *.ezojs.com
 *.ezoliniawrozby.com
@@ -118853,7 +118855,6 @@
 *.go.scmagazine.com
 *.go.searchlock.com
 *.go.sellaction.net
-*.go.shareaholic.com
 *.go.siftscience.com
 *.go.sohu.com
 *.go.stripchat.beeg.com
@@ -121487,7 +121488,6 @@
 *.grace-charis.pics
 *.grace-ministry.us
 *.grace-pot.com
-*.grace.shareaholic.com
 *.grace123.rapiddns.ru
 *.grace13041.editorx.io
 *.graceandwayne.blogspot.com
@@ -183292,6 +183292,7 @@
 *.lookme-devillersjj.blogspot.com
 *.lookmellowclub.de
 *.lookmommynohands.com
+*.lookmovie.pn
 *.lookmy.info
 *.lookmycam.com
 *.lookngreat.com
@@ -194814,6 +194815,7 @@
 *.mechaelpaceway.com
 *.mechanicalcardiac.com
 *.mechanicalink.com
+*.mechanicallydrug.com
 *.mechanicengagementdelivering.com
 *.mechanicladenthereby.com
 *.mechanicmaniacrimpycrimpy.com
@@ -230336,6 +230338,7 @@
 *.openstat.net
 *.openstat.ru
 *.openstudioarchitectjustinjustintowartarchitectc12m.weebly.com
+*.opensubtitles.net
 *.opentable.ca
 *.opentable.com
 *.opentech.com
@@ -236580,7 +236583,6 @@
 *.partner.pelikan.cz
 *.partner.premiumdomains.com
 *.partner.schalke04.de
-*.partner.shareaholic.com
 *.partner.simplytel.de
 *.partner.streetinteractive.com
 *.partner.tagscreator.com
@@ -238967,6 +238969,7 @@
 *.perky-method.com
 *.perkyawaitingmammoth.com
 *.perkyexcitedlyscenario.com
+*.perlikewiseamid.com
 *.permanentadvertisebytes.com
 *.permanentillnessclever.com
 *.permanentlyvulture.com
@@ -242394,6 +242397,7 @@
 *.rampblossomcredential.com
 *.rampcreeper.com
 *.rampdefinition.com
+*.rampfat.com
 *.rampmention.com
 *.rampmodelmgt.com
 *.ranch-1and.com
@@ -245105,6 +245109,7 @@
 *.sckexing.cn
 *.sclimcertif.com
 *.sclub88.com
+*.scmetrics.shell.com
 *.scnd-tr.com
 *.scnv.jp
 *.scogginslipe.com
@@ -247518,6 +247523,7 @@
 *.share2online.blogspot.com
 *.shareadspace.com
 *.shareaghettogaggers.com
+*.shareaholic.com
 *.shareaholic.net
 *.shareallmylinks.blogspot.com
 *.shareasale.com
@@ -261596,6 +261602,7 @@
 *.squashvegetableoccult.com
 *.squashwithholdcame.com
 *.squatny.com
+*.squattymaidly.com
 *.squawkydeseret.com
 *.squeaklithe.com
 *.squeaky-trouble.com
@@ -289451,7 +289458,6 @@
 *.traffic.outbrain.com
 *.traffic.pink
 *.traffic.ru
-*.traffic.shareaholic.com
 *.traffic.styria.hr
 *.traffic.vietnhan.co
 *.traffic.wdc.center
