@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.21.0417                                                                                              |
+#| 2026.04.30.0731                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -17594,6 +17594,7 @@
 *.876358540441643-dot-wetransfer-auth-file-343.appspot.com
 *.876545332156rcvry.rf.gd
 *.87654678.weebly.com
+*.87665c98df.com
 *.8767-5463.rf.gd
 *.876847weryfikacja.soulcar.pl
 *.87690mercftokli990.firebaseapp.com
@@ -24468,6 +24469,7 @@
 *.adexchangeguru.com
 *.adexchangemachine.com
 *.adexchangeprediction.com
+*.adexchangerapid.com
 *.adexchangetracker.com
 *.adexcite.com
 *.adexelaz.live
@@ -24853,6 +24855,7 @@
 *.adjuka.com
 *.adjunct-creative.com
 *.adjungle.com
+*.adjust-pc-install-tracking-641964651818.us-central1.run.app
 *.adjust.com
 *.adjustbedevilsweep.com
 *.adjustlearned.com
@@ -275117,6 +275120,7 @@
 *.techain.baidu.com
 *.techandgadgets.net
 *.techandtrendy.edu.np
+*.techartful.com
 *.techavela.com
 *.techbay.tech
 *.techblogs.cc
@@ -302463,6 +302467,7 @@
 *.v1and1-ionos-info-2hyeo.ondigitalocean.app
 *.v1bwdoexd1lj9stgmwip.pages.dev
 *.v1d305.com
+*.v1p.ai
 *.v1v-g1ft-o7.com
 *.v1y0l.codesandbox.io
 *.v2-app-lido-finance.cc
@@ -337588,6 +337593,7 @@
 *iesnare*
 *iionads*
 *insights-collector*
+*install-tracking*
 *javhd*
 *javhub*
 *jbib-hxyf*
