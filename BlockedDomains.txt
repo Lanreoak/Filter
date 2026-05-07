@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.30.0731                                                                                              |
+#| 2026.05.07.0155                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -25893,6 +25893,7 @@
 *.ads.roku.com
 *.ads.sexier.com
 *.ads.staging.roku.com
+*.ads.thesun.co.uk
 *.ads.tiktok.com
 *.ads.tiktok.tv
 *.ads.tmdlead.com
@@ -36521,6 +36522,7 @@
 *.analytics.snssdk.com
 *.analytics.tiktok.com
 *.analytics.trafficmanager.net
+*.analytics.twitter.com
 *.analytics.us.tiktok.com
 *.analytics.wikitide.net
 *.analytics.yahoo.com
@@ -40992,6 +40994,7 @@
 *.b567.live
 *.b58ncoa1c07f.com
 *.b595.com
+*.b612-font.com
 *.b6258477a335c17eb914531238342ea2cc845de297ea4daeab74d5de.com
 *.b62adecab1.907ac1b61e.com
 *.b69b92742d.com
@@ -43378,6 +43381,7 @@
 *.bootstraplugin.com
 *.bootswishesdisappointment.com
 *.bootvolleyball.com
+*.boowithout.com
 *.bop-bop-bam.com
 *.bop.vin
 *.bopako.com
@@ -103106,6 +103110,7 @@
 *.fontanellesfeher.info
 *.fontawesome.com
 *.fontdeterminer.com
+*.fonts.google.com
 *.fonts.googleapis.com
 *.fonts.gstatic.com
 *.fonts.timeinc.net
@@ -232771,6 +232776,7 @@
 *.outclaydola.com
 *.outcomefriendlysurname.com
 *.outcomeowl.com
+*.outcomes.net
 *.outcreate.io
 *.outcullstrook.com
 *.outdilateinterrupt.com
@@ -239550,6 +239556,7 @@
 *.pixazza.com
 *.pixel-see.com
 *.pixel-sync.trafficmanager.net
+*.pixel.byspotify.com
 *.pixel.demo.dsp.onetarget.ru
 *.pixel.disco.ott.showmax.com
 *.pixel.ipinfo.io
@@ -240912,6 +240919,7 @@
 *.proverbcarpersuasive.com
 *.proverbrecent.com
 *.provid--------esupport.com
+*.providedwell.com
 *.provisionskiss.com
 *.provocationreduction.com
 *.provokecloudless.com
@@ -241461,6 +241469,7 @@
 *.puzna.com
 *.puzogjaqnom.com
 *.puzzle-free.com
+*.puzzledrally.com
 *.puzzlepursued.com
 *.puzzlingcurrent.com
 *.puzzlinggame.com
@@ -245793,6 +245802,7 @@
 *.sda.seesaa.jp
 *.sdafo.xyz
 *.sdafregfdgv1.com
+*.sdc.prod.communities.salesforce.cdn.edgekey.net
 *.sdczpz.com
 *.sddan.com
 *.sdfdgf.com
@@ -273151,6 +273161,7 @@
 *.tamcb.com
 *.tamdamads.com
 *.tame-airline.com
+*.tamealongpast.com
 *.tameandsassy.com
 *.tamebonus.com
 *.tamedhusbandliberatedwife.blogspot.com
