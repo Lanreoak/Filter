@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.05.07.0155                                                                                              |
+#| 2026.05.12.2027                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -140785,6 +140785,7 @@
 *.i1-defurcapitals-co.firebaseapp.com
 *.i1-defurcapitals-co.web.app
 *.i1.go2yd.com
+*.i1.hdslb.com
 *.i1.pm
 *.i1.services.social.microsoft.com
 *.i1218.photobucket.com
@@ -144184,6 +144185,7 @@
 *.img1.qqwangming6.com
 *.img1.ysts8.com
 *.img11.biyan8.com
+*.img12.360buyimg.com
 *.img16.diyifanwen.com
 *.img18.com
 *.img2.static.9xiu.com
@@ -202488,6 +202490,7 @@
 *.mobilestrikecheats.com
 *.mobiletheory.com
 *.mobiletracking.ru
+*.mobileunlocks.com
 *.mobileverifikationen.com
 *.mobileverify.net
 *.mobileview.page
@@ -244020,6 +244023,7 @@
 *.route7ind.com
 *.routeinventory.com
 *.routenex.xyz
+*.routerunlocks.com
 *.routes.name
 *.routeserve.info
 *.rouwhapt.com
@@ -299404,6 +299408,7 @@
 *.uponrimking.live
 *.uponsurskita.com
 *.upontogeticr.com
+*.upos-sz-mirrorcosov.bilivideo.com
 *.upostaiolk.com
 *.upostvcgdi.com
 *.upostvdrew.com
