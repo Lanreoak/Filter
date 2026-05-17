@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.05.12.2027                                                                                              |
+#| 2026.05.17.0857                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -24557,7 +24557,6 @@
 *.adforum.com
 *.adfound.com
 *.adfox.net
-*.adfox.yandex.ru
 *.adfpoint.com
 *.adframesrc.com
 *.adfree-stat.p3g.hu
@@ -24573,7 +24572,6 @@
 *.adfs-senate.services
 *.adfs.udtgov.pl
 *.adfssd334.weebly.com
-*.adfstat.yandex.ru
 *.adfun.ru
 *.adfunds.org
 *.adfunky.com
@@ -26020,7 +26018,6 @@
 *.adsdk.microsoft.com
 *.adsdk.trafficmanager.net
 *.adsdk.vivo.com.cn
-*.adsdk.yandex.ru
 *.adsdklead.com
 *.adsdkpreprod.afd.azureedge.net
 *.adsdkpreprod.azureedge.net
@@ -34791,7 +34788,6 @@
 *.ambyverce.com
 *.amc-fc.net
 *.amc.swiss
-*.amc.yandex.ru
 *.amcamon.com
 *.amcarebank.com
 *.amcclinics.com
@@ -35898,7 +35894,6 @@
 *.an.reflektion.com
 *.an.reversachaque.com
 *.an.xemvtv.net
-*.an.yandex.ru
 *.an0nym0s.ddns.net
 *.an1build.com
 *.an3999.com
@@ -40634,6 +40629,8 @@
 *.aviary.amazon.co.jp
 *.aviary.amazon.com
 *.aviary.amazon.de
+*.aviasales.com
+*.aviasales.ru
 *.avic1968.com
 *.aviditycantily.cyou
 *.avietcombank.com
@@ -40658,6 +40655,7 @@
 *.avpmp3.cc
 *.avpmp3.com
 *.avrrhodabbk.com
+*.avs.io
 *.avsahvhupacv.com
 *.avspceadfb.com
 *.avtb2263.com
@@ -66323,6 +66321,7 @@
 *.cs-on.ru
 *.cs-op.douyucdn.cn
 *.cs-pzb.pl
+*.cs-rin.ru
 *.cs-serva.net
 *.cs-sgs.com
 *.cs-ulet.ru
@@ -66596,6 +66595,7 @@
 *.csqunarw.com
 *.csqwjepy.page.link
 *.csrajapandian.com
+*.csrin.ru
 *.csro2seg4eayw7-04t5zr.work
 *.csromania.ro
 *.csrrxwd.com
@@ -138722,6 +138722,7 @@
 *.httpwwwyoujizzcom.com
 *.httsysk.klsd.my.id
 *.htttp-www-you-jizz-com.com
+*.htttrack.com
 *.htub4b.zero.hillsharvest.com
 *.htube.cc
 *.htube.com
@@ -190032,7 +190033,6 @@
 *.mamitatube.com
 *.mamiya-club.com
 *.mamj.ru
-*.mamka.aviasales.ru
 *.mamkifoto.ru
 *.mamkineb.xyz
 *.mamkitraxaut.com
@@ -194052,7 +194052,6 @@
 *.mc.tvzhe.com
 *.mc.weather.com.cn
 *.mc.yandex.com
-*.mc.yandex.ru
 *.mc0099.com
 *.mc3logistiquesas.fr
 *.mc622.com
@@ -198156,7 +198155,6 @@
 *.metrika.lookmovie2.to
 *.metrika.myseldon.com
 *.metrika.yandex.com.tr
-*.metrika.yandex.ru
 *.metrilo.com
 *.metrisesikhs.com
 *.metrix.behtarino.com
@@ -245968,6 +245966,7 @@
 *.security-suggestion.com
 *.security-u.com
 *.securityantifurti.net
+*.securityboulevard.com
 *.securitycheckonline.com
 *.securtelligent.com
 *.sed.kjh69sa99.jp
@@ -295791,7 +295790,6 @@
 *.ua12316.com
 *.uaadi.com
 *.uaaftpsy.com
-*.uaas.yandex.ru
 *.uab-substance-use-study.org
 *.uab-toss-study.org
 *.uabcancercenter.org
@@ -330064,6 +330062,7 @@
 *.yanchevskaya.com
 *.yander.re
 *.yanderesimulator.com
+*.yandex.ru
 *.yandexadexchange.net
 *.yandexmetrica.com
 *.yandexr.sellclassics.com
@@ -334775,7 +334774,6 @@
 *.zen-core-us.allawnos.com
 *.zen-indonesia.com
 *.zen-minsky-ef5931.netlify.app
-*.zen-test.yandex.ru
 *.zen.mozillaupdates.us
 *.zen2garden.com
 *.zenadservices.net
@@ -337832,4 +337830,5 @@ webanalyse.*
 webfont.*
 webfonts.*
 ww25.*
+ww38.*
 xlog.*
