@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.05.17.0857                                                                                              |
+#| 2026.05.19.0047                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -241009,6 +241009,7 @@
 *.psouwhideen.com
 *.psozoult.net
 *.psp-haxors.com
+*.psstentice.com
 *.pssy.xyz
 *.pstreetma.com
 *.psulrushe.net
@@ -242456,6 +242457,7 @@
 *.rapt.com
 *.raptive.com
 *.raptive.net
+*.raptivecdn.com
 *.rare-control.com
 *.rare-reveal.com
 *.rarelyslogan.com
@@ -255061,6 +255063,7 @@
 *.smetotrea.xyz
 *.smetric.trulia.com
 *.smetrics-ieeexplore.ieee.org
+*.smetrics.autodesk.com
 *.smetrics.elsevier.com
 *.smetrics.foxnews.com
 *.smetrics.nasdaq.com
