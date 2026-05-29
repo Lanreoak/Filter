@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.05.19.0047                                                                                              |
+#| 2026.05.29.2035                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -19273,6 +19273,7 @@
 *.9fa67c2dc3.54a73dbcb6.com
 *.9fbdae5525.042108fc0c.com
 *.9fd5c29a.cftvpinheiro.com.br
+*.9fe32291ce.com
 *.9fe538916e.com
 *.9fe84e92a1.com
 *.9ferl0.com
@@ -41656,6 +41657,7 @@
 *.beachfront.com
 *.beachinfinitegag.com
 *.beachvolleyballleague.org
+*.beacon.cdn.qq.com
 *.beacon.shazam.com
 *.beacon.walmart.com
 *.beacon.wikia-services.com
@@ -103897,6 +103899,7 @@
 *.forms-hypesquad-events.com
 *.forms.formium.io
 *.forms.kyano.app
+*.forms.people.com
 *.forms.sendpulse.com
 *.formsassistanceclassy.com
 *.formsite.com
@@ -244656,6 +244659,7 @@
 *.safe-connection21.com
 *.safebed.com
 *.safebrowsdv.com
+*.safebrowsing.googleapis.com
 *.safeglimmerlongitude.com
 *.safeguardflex.com
 *.safehandling.com
@@ -262269,6 +262273,7 @@
 *.sssvalve.org
 *.sssvd.china.com
 *.sst1h.fr
+*.sstats.investors.com
 *.ssteeraa.net
 *.sstings.blogspot.com
 *.sstour.net
@@ -289268,6 +289273,7 @@
 *.trade-edge-ai.org
 *.trade-edge-ai.pl
 *.trade-gpt.app
+*.trade-ideas.com
 *.trade-invest.pl
 *.trade-iq-option-2021.blogspot.com
 *.trade-kanga-exchange-account.blogspot.com
@@ -315070,6 +315076,7 @@
 *.waynuevoscarrosok.live
 *.wayofhome.com
 *.wayofthemaster.com
+*.wayofthepie.dev
 *.wayofthesnake.com
 *.waypestcontrol.com
 *.waypoint.la
