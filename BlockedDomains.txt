@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.05.29.2035                                                                                              |
+#| 2026.06.02.2354                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -103112,10 +103112,6 @@
 *.fontanellesfeher.info
 *.fontawesome.com
 *.fontdeterminer.com
-*.fonts.google.com
-*.fonts.googleapis.com
-*.fonts.gstatic.com
-*.fonts.timeinc.net
 *.fontsocketsleepover.com
 *.fontsowl.com
 *.foo.cosmocode.de
@@ -159516,6 +159512,7 @@
 *.jovial-subject.com
 *.jovial-villani.79-133-56-170.plesk.page
 *.jovialdisappoint.com
+*.joviallysafely.com
 *.jovinanps.blogspot.com
 *.jovkar.com
 *.jowat.academy
@@ -178769,6 +178766,7 @@
 *.linuxpark.adtech.fr
 *.linuxpark.adtech.us
 *.linuxsalt.org
+*.linuxvox.com
 *.linvillefallsestates.net
 *.linwoodsmithshopnow.blogspot.com
 *.linzhangxian.com
@@ -258402,6 +258400,7 @@
 *.soundcloud-pax.pandora.com
 *.soundclouddownloader.info
 *.soundculture.pl
+*.soundcy.com
 *.sounddaft.com
 *.sounddelegate.com
 *.soundelktemper.com
@@ -262273,6 +262272,7 @@
 *.sssvalve.org
 *.sssvd.china.com
 *.sst1h.fr
+*.sstats.adobe.com
 *.sstats.investors.com
 *.ssteeraa.net
 *.sstings.blogspot.com
@@ -337790,8 +337790,6 @@ beacons[0-9].*
 cdnads.*
 collector.*
 error-tracking.*
-font.*
-fonts.*
 fpjs.*
 impressions.*
 jadserve.*
