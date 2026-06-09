@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.02.2354                                                                                              |
+#| 2026.06.09.0256                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -103894,6 +103894,7 @@
 *.formpaymoney.xyz
 *.forms-hypesquad-events.com
 *.forms.formium.io
+*.forms.investopedia.com
 *.forms.kyano.app
 *.forms.people.com
 *.forms.sendpulse.com
@@ -166274,6 +166275,7 @@
 *.kisgard-xyz.preview-domain.com
 *.kishido.com
 *.kishimo.com
+*.kishorenewton.com
 *.kishorsiva.com
 *.kishuverse.kishu.com
 *.kishvandnews.ir
@@ -219644,7 +219646,6 @@
 *.nocondomzone.com
 *.noconversationh.com
 *.nocter.com
-*.noctua.at
 *.noctuamurreai9.blogspot.com
 *.nocturnal-minimum.com
 *.nocturnalaverage.com
@@ -242077,6 +242078,7 @@
 *.quietknowledge.com
 *.quietlakeview.com
 *.quietleaffield.com
+*.quietlythough.com
 *.quietriverlight.com
 *.quietstonewalk.com
 *.quilladot.org
