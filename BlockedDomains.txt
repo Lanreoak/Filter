@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.09.0256                                                                                              |
+#| 2026.06.12.0752                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -219826,6 +219826,7 @@
 *.noiselessplough.com
 *.noisesperusemotel.com
 *.noisewithoutsound.com
+*.noisilyinstantly.com
 *.noisseurlin.org
 *.noisy-art-7f8f.updatelogaccountprogramedrfwerwrdhsoffice.workers.dev
 *.noisy-block-aa73.oauth-convercaation.workers.dev
