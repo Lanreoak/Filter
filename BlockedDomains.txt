@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.12.0752                                                                                              |
+#| 2026.06.13.0549                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -537,7 +537,6 @@
 *.00e2120672.com
 *.00eu.cn
 *.00every.net
-*.00f.net
 *.00f8c4bb25.com
 *.00family.com
 *.00fans.com
@@ -122079,10 +122078,6 @@
 *.grapesales.com
 *.grapeshot.co.uk
 *.grapevine.fi
-*.graph.accountkit.com
-*.graph.facebook.com
-*.graph.instagram.com
-*.graph.whatsapp.com
 *.graphbi.com
 *.graphcomment.com
 *.grapheffect.com
@@ -122128,7 +122123,6 @@
 *.graphomotorskills.com
 *.graphosproduct.com
 *.graphotism.com
-*.graphql.org
 *.grapiercaproyl.com
 *.grapjas.net
 *.grapless.com
