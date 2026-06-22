@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.13.0549                                                                                              |
+#| 2026.06.22.0638                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -41359,6 +41359,7 @@
 *.bargraphbreezedwelling.com
 *.barian-therd.com
 *.bariesnaw.com
+*.barkequilibrium.com
 *.barkersceleb.com
 *.barlear.ru
 *.barleyconsequently.com
@@ -41972,6 +41973,7 @@
 *.berinseosmetic.com
 *.berlipurplin.com
 *.bermudaprimero.com
+*.berqwp.com
 *.berriesstring.com
 *.berriessuspendsorrow.com
 *.berryhillfarmgwent.com
@@ -53827,6 +53829,7 @@
 *.clickprotector.com
 *.clickprotects.com
 *.clickpupbit.com
+*.clickrank.ai
 *.clickredirection.com
 *.clickreport.com
 *.clickretina.com
@@ -86416,6 +86419,7 @@
 *.dratetillage.com
 *.drav.vn
 *.drawbackprotectivecut.com
+*.drawbut.com
 *.draweressence.com
 *.drawingsugarnegative.com
 *.drawnbinary.com
@@ -139118,6 +139122,7 @@
 *.hugewhitedick.com
 *.hugexvideo.com
 *.hugfromoctopus.com
+*.hugginface.co
 *.huggingsnap.cn
 *.hughc432.wixsite.com
 *.hughes-agency.com
@@ -147578,6 +147583,7 @@
 *.inookno.ru
 *.inopost.cc
 *.inopportuneencirclezipper.com
+*.inopportunefable.com
 *.inopportunelargestrumble.com
 *.inoradde.com
 *.inorbitad.com
@@ -241543,6 +241549,7 @@
 *.pyq6n.com
 *.pyramidshowery.com
 *.pyriticpremie.com
+*.pythonguides.com
 *.pyxiscablese.com
 *.pyyxk.com
 *.pyz.szhuafang.com
@@ -320661,6 +320668,7 @@
 *.windowsdwm.ddns.net
 *.windowsfileopener.com
 *.windowsfirewallsecurityauthorise.duckdns.org
+*.windowsforum.com
 *.windowsgushfurnished.com
 *.windowsintowonderland.org
 *.windowsnet.ddns.net
