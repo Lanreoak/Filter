@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.22.0638                                                                                              |
+#| 2026.06.28.1209                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -19419,7 +19419,6 @@
 *.9zipai.net
 *.9znn.net
 *.9zpo.com
-*._xmpp-client._tcp.managed.xmpp.foxtel.com.au
 *.a-0011.a-msedge.net
 *.a-2.de
 *.a-24.ch
@@ -36503,6 +36502,7 @@
 *.analytics.example.com
 *.analytics.ff.avast.sec.miui.com
 *.analytics.githubassets.com
+*.analytics.google.com
 *.analytics.ietf.org
 *.analytics.live.com
 *.analytics.mpay.samsung.com
@@ -39455,6 +39455,7 @@
 *.apptap.com
 *.apptjmp.com
 *.apptquitesouse.com
+*.apptracer.ru
 *.appunification.net
 *.appvaytien.vn
 *.appvaytienuytin.com
@@ -86714,6 +86715,7 @@
 *.dufterferny.digital
 *.dugfairfaxgait.com
 *.dugothitachan.com
+*.duhrawhide.com
 *.duiionogen.com
 *.duili-mtp.com
 *.dukandinar.com
@@ -88341,6 +88343,7 @@
 *.ero-labs.gold
 *.erocm.com
 *.erodiumvodums.com
+*.erogarga.com
 *.erogazopple.com
 *.eroge.com
 *.eroidere.com
@@ -93655,6 +93658,7 @@
 *.fandeq62.over-blog.com
 *.fandis.co
 *.fandmo.com
+*.fandom.com
 *.fandom.re
 *.fandommetrics.com
 *.fandoras.com
@@ -102814,7 +102818,6 @@
 *.fobeetch.net
 *.fobpro.com
 *.fobproductions.com
-*.fobswiki.fandom.com
 *.focale31.com
 *.focalex.com
 *.focalink.com
@@ -121754,6 +121757,7 @@
 *.grandhaus.at
 *.grandhouses.co.uk
 *.grandinvestingwebinar.com
+*.grandiose-object.com
 *.grandiosedigitalmedia.com
 *.grandiosefire.com
 *.grandioseguide.com
@@ -194717,6 +194721,7 @@
 *.meantimesubside.com
 *.meantscarlet.com
 *.meanwhilecertainly.com
+*.meanwhilelest.com
 *.meanwifecams.com
 *.meanworld.com
 *.meapk.com
@@ -218169,6 +218174,7 @@
 *.nifracomtra.com
 *.niftease.io
 *.nifty-erotic-stories-blog.blogspot.com
+*.nifty-feature.com
 *.nifty-handle.com
 *.nifty-pie.com
 *.nifty-transportation.com
@@ -256610,6 +256616,7 @@
 *.sockourg.net
 *.socks5.duckdns.org
 *.sockshock.com
+*.socksince.com
 *.sockslaves.com
 *.socksonclick.com
 *.socktailor.com
@@ -286567,6 +286574,7 @@
 *.tomsbigblog.blogspot.com
 *.tomscheats.com
 *.tomsdeutschland.de
+*.tomshardware.com
 *.tomshobbies.com
 *.tomshuette-hohwacht.de
 *.tomsitalia.it
@@ -329610,6 +329618,7 @@
 *.xzhxyxc.com
 *.xzillarationnation.blogspot.com
 *.xzipper.com
+*.xzist.org
 *.xzit.duckdns.org
 *.xzitkavani.duckdns.org
 *.xzitkavani.hopto.org
@@ -335155,7 +335164,6 @@
 *.zg8.cn
 *.zg999.com.cn
 *.zgalaxytee.com
-*.zgarniij_vouchher.skroc.pl
 *.zgarnij-nagrode.com
 *.zgbfvip.com
 *.zgbxnz.com
