@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.06.28.1209                                                                                              |
+#| 2026.07.05.1334                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -39812,6 +39812,7 @@
 *.articlewhistle.com
 *.artistestate.com
 *.artistic-employer.com
+*.artisticsway.com
 *.artistictastesn.org
 *.artlesscontagionseated.com
 *.artlessspaceship.com
@@ -66528,6 +66529,7 @@
 *.cshve.hu
 *.cshwhy.cn
 *.cshxjcjs.com
+*.csi.gstatic.com
 *.csiacommunique.com
 *.csibroker.it
 *.csikszentmihaly.ro
@@ -196695,6 +196697,7 @@
 *.memorizematch.com
 *.memorizeneck.com
 *.memorizingmedicine.com
+*.memory-pillow.com
 *.memory-storage.net
 *.memory-store.com
 *.memorycarenet.com
@@ -220621,6 +220624,7 @@
 *.notebellsouth.weebly.com
 *.notebookbesiege.com
 *.notebookcasino.com
+*.notebookchat.com
 *.notebookcheck.com
 *.notebookcheck.net
 *.notebookcheck.org
@@ -245979,6 +245983,7 @@
 *.securities88.com
 *.security-suggestion.com
 *.security-u.com
+*.securityannex.net
 *.securityantifurti.net
 *.securityboulevard.com
 *.securitycheckonline.com
@@ -255076,10 +255081,12 @@
 *.smetric.trulia.com
 *.smetrics-ieeexplore.ieee.org
 *.smetrics.autodesk.com
+*.smetrics.bestbuy.com
 *.smetrics.elsevier.com
 *.smetrics.foxnews.com
 *.smetrics.nasdaq.com
 *.smetrics.nvidia.com
+*.smetrics.ray-ban.com
 *.smetrics.redhat.com
 *.smetrics.samsung.com
 *.smetrics.samsung.com.cn
@@ -313808,6 +313815,7 @@
 *.walla.link
 *.wallaby.legendkeeper.com
 *.wallaby.short1.link
+*.wallabyhusky.com
 *.wallacams.com
 *.wallacecollisioncenter.com
 *.wallacegroup.com
