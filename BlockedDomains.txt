@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.05.1334                                                                                              |
+#| 2026.07.08.1756                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -16819,6 +16819,7 @@
 *.7ed58b948f.com
 *.7ee7484ba9.com
 *.7ee9924215.com
+*.7eer.net
 *.7ek.net
 *.7epta7.com
 *.7era.ru
@@ -43779,6 +43780,7 @@
 *.brillante-etoile.com
 *.brilliant.ohana-pilina.com
 *.brilliantclosingcancel.com
+*.brilliantfaronly.com
 *.brilliantoverhaulunshaken.com
 *.brilliantpiece.com
 *.brimmallow.com
@@ -191824,7 +191826,6 @@
 *.marlonmedia.de
 *.marloo.net
 *.marlot-sklep.pl
-*.marlowpillow.sjv.io
 *.marlui2.blogspot.com
 *.marlyn-manson-nude.blogspot.com
 *.marm0o0lak.persiangig.com
@@ -235986,7 +235987,6 @@
 *.parachutecourtyardgrid.com
 *.parachuteeffectedotter.com
 *.parachutegustheory.com
-*.parachutehome.sjv.io
 *.parachutemedia.co
 *.parachutiste.com
 *.paradaglbtfrancasp.blogspot.com
@@ -244530,6 +244530,7 @@
 *.s.bussyhunter.com
 *.s.click.aliexpress.com
 *.s.everydayporn.co
+*.s.lenovo.com
 *.s0-gr3at3.com
 *.s0-gr3at3.net
 *.s0-great3.com
@@ -252796,6 +252797,7 @@
 *.sjtankers.com
 *.sjtbhdeakgsgr.com
 *.sjteyeztnf.com
+*.sjv.io
 *.sjwcult.info
 *.sjwoe.com
 *.sjwxsxgfszkxtq.com
@@ -323127,7 +323129,6 @@
 *.wpshsdk.com
 *.wpsity.com
 *.wpsquared.xyz
-*.wpssoftwarepteltd.sjv.io
 *.wpsuo.com
 *.wptcd.com
 *.wpu.sh
