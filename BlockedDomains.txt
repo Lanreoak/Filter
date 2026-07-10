@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.08.1756                                                                                              |
+#| 2026.07.10.0942                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -39514,6 +39514,7 @@
 *.aq.parotidballed.com
 *.aq7ua5ma85rddeinve.com
 *.aq989.cn
+*.aqcaphatjoxv.com
 *.aqctawgidfka.com
 *.aqczwowu.com
 *.aqd00.com
@@ -161538,6 +161539,8 @@
 *.jwmstats.com
 *.jwork.ru
 *.jworldtopcc.com
+*.jwpcdn.com
+*.jwplayer.com
 *.jwpltx.com
 *.jwpooleinc.com
 *.jwpray.com
@@ -232836,6 +232839,7 @@
 *.outerinfo.com
 *.outerinfo.net
 *.outerstats.com
+*.outerwords.com
 *.outextremesport.com
 *.outextremewares.com
 *.outfawnlootie.com
@@ -238892,6 +238896,7 @@
 *.penitentpeepinsulation.com
 *.penknifelousyvampire.com
 *.penknifesneakplaying.com
+*.penmonitor.com
 *.penniedtache.com
 *.pennilessboost.com
 *.pennilesscomingall.com
@@ -239711,6 +239716,7 @@
 *.playdaigia.vin
 *.playedkindergartencarpenter.com
 *.playedsophomore.com
+*.player.cnevids.com
 *.playeranydwouldm.org
 *.playerhq.co
 *.playermailer.net
@@ -246173,6 +246179,7 @@
 *.sentry-cdn.com
 *.sentry.be.xiaomi.com
 *.sentry.com
+*.sentry.investbamboo.dev
 *.sentry.io
 *.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
