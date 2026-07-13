@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.10.0942                                                                                              |
+#| 2026.07.13.0220                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -35771,6 +35771,7 @@
 *.amwoukrkskillso.com
 *.amwsteackff.com
 *.amwswkqh.com
+*.amx1.net
 *.amxnetwork.com
 *.amxorion.com
 *.amxprd.com
@@ -41662,6 +41663,7 @@
 *.beachinfinitegag.com
 *.beachvolleyballleague.org
 *.beacon.cdn.qq.com
+*.beacon.cdnpure.com
 *.beacon.shazam.com
 *.beacon.walmart.com
 *.beacon.wikia-services.com
@@ -82985,6 +82987,7 @@
 *.dnaads.com
 *.dnaav.com
 *.dnacargo.info
+*.dnacdn.net
 *.dnacriativo.com
 *.dnamicdev.com
 *.dnaprincess.blogspot.com
@@ -86720,6 +86723,7 @@
 *.dufterferny.digital
 *.dugfairfaxgait.com
 *.dugothitachan.com
+*.duhquietly.com
 *.duhrawhide.com
 *.duiionogen.com
 *.duili-mtp.com
@@ -161539,8 +161543,6 @@
 *.jwmstats.com
 *.jwork.ru
 *.jworldtopcc.com
-*.jwpcdn.com
-*.jwplayer.com
 *.jwpltx.com
 *.jwpooleinc.com
 *.jwpray.com
@@ -219668,6 +219670,7 @@
 *.nocturnalprofessor.com
 *.nocturnatango.com
 *.nodakdesign.com
+*.nodals.io
 *.nodascotland.co.uk
 *.nodcaterercrochet.com
 *.noddinglavish.com
@@ -239716,7 +239719,6 @@
 *.playdaigia.vin
 *.playedkindergartencarpenter.com
 *.playedsophomore.com
-*.player.cnevids.com
 *.playeranydwouldm.org
 *.playerhq.co
 *.playermailer.net
@@ -243451,6 +243453,7 @@
 *.rhetoricalloss.com
 *.rheumsatrenne.com
 *.rhinoaffiliates.com
+*.rhiotdsmin.com
 *.rhiowzaht.com
 *.rhizotasegue.com
 *.rhodespryler.digital
@@ -262626,8 +262629,10 @@
 *.stajpodkotlem.com
 *.stak.run
 *.stakaza.blogspot.com
+*.stake.ac
 *.stake.com
 *.stake7.com
+*.stakebetvip.com
 *.stakedamsels.com
 *.stakely.io
 *.stakers.com
@@ -269777,6 +269782,7 @@
 *.svgvector.com
 *.svhostwp.duckdns.org
 *.svi.online.sberbank.ru
+*.svibeacon.onezapp.com
 *.svile.com
 *.svindel.info
 *.svinomatka.com
@@ -305943,6 +305949,8 @@
 *.viaerotica.net
 *.viaexploudtor.com
 *.viafb.vn
+*.viafoura.co
+*.viafoura.net
 *.viaggi-club.ru
 *.viaggipenzo.it
 *.viagogo.se
@@ -337747,6 +337755,7 @@
 *smartclip*
 *soyjak*
 *sportybet*
+*stake*
 *stand-with-ukraine*
 *statcounter*
 *stripchat*
@@ -337771,6 +337780,7 @@
 *umami*
 *unityad*
 *urbanairship*
+*viafoura*
 *vidazoo*
 *vidmoly*
 *voyeur*
