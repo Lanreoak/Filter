@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.13.0220                                                                                              |
+#| 2026.07.19.2335                                                                                             |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -36966,6 +36966,7 @@
 *.androidbattle.com
 *.androidbests.com
 *.androidblender.com
+*.androidcentral.com
 *.androidcure.com
 *.androiddetection.com
 *.androiddownload.net
@@ -39752,6 +39753,7 @@
 *.aroundcommoditysway.com
 *.aroundpayslips.com
 *.aroundveinfixed.com
+*.aroundwhoever.com
 *.arousalx.com
 *.arousedfate.com
 *.arousedimitateplane.com
@@ -44157,6 +44159,7 @@
 *.bulrev.com
 *.bulrovufaiphi.com
 *.bulserv.com
+*.bulsis.net
 *.bulyiel.com
 *.bum68.games
 *.bum79.vin
@@ -53381,6 +53384,7 @@
 *.clearblueshore.com
 *.clearblueskydigital.com
 *.clearbrasie.blogspot.com
+*.clearbuy.com
 *.clearcabbage.com
 *.clearcall.com
 *.clearchannel.ie
@@ -94332,6 +94336,7 @@
 *.faqempleojoven.com
 *.faqiju.com
 *.faqlikbid.com
+*.faqninokdl.com
 *.faqserv.com
 *.faqspace.com
 *.faqthelaw.com
@@ -198143,6 +198148,7 @@
 *.metrics.brightcove.com
 *.metrics.dt.dbankcloud.cn
 *.metrics.gocloudmaps.com
+*.metrics.haiku-os.org
 *.metrics.icloud.com
 *.metrics.imdb.com
 *.metrics.io
@@ -239584,6 +239590,7 @@
 *.pixel.ipinfo.io
 *.pixel.legit.ng
 *.pixel.staging.web.roku.com
+*.pixel.watch
 *.pixel.web.roku.com
 *.pixel.wp.com
 *.pixelhere.com
@@ -242637,6 +242644,7 @@
 *.reachmode.com
 *.reactx.com
 *.read369.com
+*.readcomiconline.ru
 *.readcomicsonline.li
 *.readingguilt.com
 *.readingpdfs.com
@@ -246187,6 +246195,7 @@
 *.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
 *.sentry.s.prn.takealot.io
+*.sentry.sc-prod.net
 *.sentry.sec.miui.com
 *.senuti.org
 *.senzapudore.it
@@ -271507,6 +271516,7 @@
 *.syndication.gcdnanalytics.com
 *.syndication.twimg.com
 *.syndication.twitter.com
+*.syndication.x.com
 *.syndicpop.com
 *.syndigo.com
 *.syndigonetworks.com
