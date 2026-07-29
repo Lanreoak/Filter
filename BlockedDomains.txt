@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.19.2335                                                                                             |
+#| 2026.07.29.1234                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -117450,6 +117450,7 @@
 *.gladius.ws
 *.gladly.com
 *.gladlyconceitcucumbers.com
+*.gladlythattoady.com
 *.gladthereis.org
 *.gladysansaldi.com
 *.gladyscacerescoach.com
@@ -121219,6 +121220,9 @@
 *.goviralglobal.net
 *.goviralll.com
 *.govirtxue.com
+*.govisibl.io
+*.govisible.ai
+*.govisible.io
 *.govisitx.com
 *.govkunming.cn
 *.govmetric.com
@@ -124668,6 +124672,7 @@
 *.gujaratrojgar.org
 *.gujojbavdoh.com
 *.guk.me
+*.gukahdbam.com
 *.guke.name
 *.gukmodukuleqasfo.com
 *.gukmodukuleqasfors.org
@@ -165608,6 +165613,7 @@
 *.kimhollandlive.nl
 *.kimhollandmobiel.nl
 *.kimhollandsites.nl
+*.kimi-ai.chat
 *.kimia.es
 *.kimia.mobi
 *.kimiko-dreams.com
@@ -194317,6 +194323,7 @@
 *.mcs-ie.tiktokw.eu
 *.mcs-ie2.tiktokw.eu
 *.mcs-normal-sg.capcutapi.com
+*.mcs-sg.tiktokv.com
 *.mcs-tiktok.byteoversea.net
 *.mcs-ttp2.tiktokv.us
 *.mcs-ttp2.us.tiktok.com
@@ -337651,6 +337658,7 @@
 *googletagmanager*
 *googletagservices*
 *gooner*
+*govisibl*
 *gx-browser*
 *gxbrowser*
 *gyazo*
