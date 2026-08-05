@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.07.29.1234                                                                                              |
+#| 2026.08.05.0956                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -22806,6 +22806,7 @@
 *.acknowledgedigital.com
 *.acknowledgedlatest.com
 *.acknowledgepronounablaze.com
+*.ackprovided.com
 *.ackville.blogspot.com
 *.aclampet.com
 *.aclaracionessat.com
@@ -45315,6 +45316,7 @@
 *.cdn-tr-pit-02.xcr.comcast.net
 *.cdn-tr-sfb-02.xcr.comcast.net
 *.cdn-uk.widgetsfordeploy.com
+*.cdn-vitals.com
 *.cdn-webcartop.com
 *.cdn-website.com
 *.cdn-wfs-nspod.com
@@ -108174,6 +108176,7 @@
 *.fsr.lenovomm.com
 *.fsrtqexvtshh.com
 *.fsruipeng.com
+*.fsrv.io
 *.fssfamily.com
 *.fsshengyuan.cn
 *.fsslg.com
@@ -190763,6 +190766,7 @@
 *.manthrikamadom.com
 *.manties.net
 *.mantini.duckdns.org
+*.mantis-intelligence.com
 *.mantis-x.net
 *.mantis.quick.net.pl
 *.mantisadnetwork.com
@@ -245155,6 +245159,7 @@
 *.scientific-doubt.com
 *.scientific-husband.com
 *.scientificdisk.com
+*.scientificfor.com
 *.scientificshirt.com
 *.scificatholic.com
 *.scinnovation-aus.com
@@ -246201,6 +246206,7 @@
 *.sentry.io
 *.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
+*.sentry.rumble.work
 *.sentry.s.prn.takealot.io
 *.sentry.sc-prod.net
 *.sentry.sec.miui.com
