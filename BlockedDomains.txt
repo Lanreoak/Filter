@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.05.0956                                                                                              |
+#| 2026.08.11.2122                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -23538,7 +23538,6 @@
 *.ad.intl.xiaomi.com.ksyna.net
 *.ad.lgappstv.com
 *.ad.lgsmartad.com
-*.ad.linksynergy.com
 *.ad.mail.ru
 *.ad.mi.com
 *.ad.mobnv.com
@@ -36504,6 +36503,7 @@
 *.analytics.dailytrust.com.ng
 *.analytics.example.com
 *.analytics.ff.avast.sec.miui.com
+*.analytics.freetubeapp.io
 *.analytics.githubassets.com
 *.analytics.google.com
 *.analytics.ietf.org
@@ -53568,7 +53568,6 @@
 *.clgvlvbc.xyz
 *.clgyjd.anlianweb.com
 *.cli.co
-*.cli.linksynergy.com
 *.cli2020.com
 *.clic-douaisis.fr
 *.clic-ici.com
@@ -60618,7 +60617,6 @@
 *.consent.comply-app.com
 *.consent.economist.com
 *.consent.jobs24.co.uk
-*.consent.linksynergy.com
 *.consent.podplay.com
 *.consent.prismamedia.com
 *.consent.radiotimes.com
@@ -126493,6 +126491,7 @@
 *.haksaigho.com
 *.hakuba.janis.or.jp
 *.hal2l.com
+*.halabtech.com
 *.haladata.com
 *.halakapinayscandals.blogspot.com
 *.halal-kodzoev.ru
@@ -178711,6 +178710,7 @@
 *.linksummary.com
 *.linksumuthokirtp.info
 *.linkswaper.com
+*.linksynergy.com
 *.linkszia.co
 *.linkt.ronter.cc
 *.linktarget.com
@@ -198165,6 +198165,7 @@
 *.metrics.io
 *.metrics.media-amazon.com
 *.metrics.mzstatic.com
+*.metrics.rapidedge.io
 *.metrics.washingtonpost.com
 *.metrics0.com
 *.metrics1-data-hicloud-com.ge.dbankedge.cn
@@ -242429,6 +242430,7 @@
 *.rakiblinger.com
 *.raklzawacadl.com
 *.rakuten-vips.com
+*.rakutenadvertising.com
 *.rakutenadvertising.io
 *.rakutenll.com
 *.rakutenrr.com
@@ -242615,7 +242617,6 @@
 *.rcyaqsopwmut.com
 *.rd.catwisekusan.com
 *.rd.laijiuye.com
-*.rd.linksynergy.com
 *.rd.topcaphdbk.com
 *.rddissisifigifidi.net
 *.rddywd.com
@@ -319063,6 +319064,7 @@
 *.whichcom.com
 *.whichdoyouprefer.blogspot.com
 *.whichfansite.com
+*.whichfreely.com
 *.whichmeu.com
 *.whickerkarates.com
 *.whidistarinous.com
