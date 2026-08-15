@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.11.2122                                                                                              |
+#| 2026.08.15.0318                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -25888,6 +25888,7 @@
 *.ads.msn.com
 *.ads.oppomobile.com
 *.ads.planetwin365affiliate.com
+*.ads.rmbl.ws
 *.ads.roku.com
 *.ads.sexier.com
 *.ads.staging.roku.com
@@ -25912,6 +25913,7 @@
 *.ads2.msn.com
 *.ads20.wwe-media.de
 *.ads2004.treiberupdate.de
+*.ads234.com
 *.ads24.tipps24-netzwerk.de
 *.ads24h.net
 *.ads2ads.net
@@ -25919,6 +25921,7 @@
 *.ads2native.com
 *.ads2srv.com
 *.ads3-adnow.com
+*.ads345.com
 *.ads360.cn
 *.ads360.com
 *.ads4c.com
@@ -35153,6 +35156,7 @@
 *.amiddespair.com
 *.amidinezemeism.com
 *.amidoxypochard.com
+*.amidstdeploy.com
 *.amidsttruly.com
 *.amidsystem.ir
 *.amieebeestories.blogspot.com
@@ -40478,6 +40482,7 @@
 *.aurumaruba.com
 *.aurumsspaced.com
 *.aurymoore.net
+*.aus5.mozilla.org
 *.ausoafab.net
 *.ausomsup.net
 *.auspeed.vn
@@ -44017,6 +44022,7 @@
 *.btled.com
 *.btloader.com
 *.btlt.net
+*.btmessage.com
 *.btniubi.com
 *.btoocntasspi.com
 *.btpnav.com
@@ -66595,6 +66601,7 @@
 *.csolution.jp
 *.csotd.com
 *.csoxbkscuflef.com
+*.csp-reporting.cloudflare.com
 *.cspacesol.com
 *.cspasz.com
 *.cspb1.5w5w.com
@@ -83924,6 +83931,7 @@
 *.doingitbloggystyle.blogspot.com
 *.doingporteddispose.com
 *.doingsoon.com
+*.doingsupposing.com
 *.doingthinningwizard.com
 *.doirmicroupdamail.weebly.com
 *.doisabores.blogspot.com
@@ -93671,7 +93679,6 @@
 *.fandeq62.over-blog.com
 *.fandis.co
 *.fandmo.com
-*.fandom.com
 *.fandom.re
 *.fandommetrics.com
 *.fandoras.com
@@ -100237,7 +100244,6 @@
 *.fireflysdream.org
 *.firefoo.app
 *.firefox-updater.com
-*.firefox.com
 *.firefoxflicks.com
 *.firegat.com
 *.firegfs.com
@@ -205964,11 +205970,6 @@
 *.mozihardware.com
 *.mozila-system.duckdns.org
 *.mozila123.duckdns.org
-*.mozilla.ai
-*.mozilla.com
-*.mozilla.net
-*.mozilla.org
-*.mozilla.us
 *.mozillademos.org
 *.mozillalabs.com
 *.mozillamaintenanceservice.duckdns.org
@@ -220649,10 +220650,6 @@
 *.notebellsouth.weebly.com
 *.notebookbesiege.com
 *.notebookcasino.com
-*.notebookchat.com
-*.notebookcheck.com
-*.notebookcheck.net
-*.notebookcheck.org
 *.notebookmedicine.com
 *.notebookr.com
 *.notecontent.gb.net
@@ -239594,6 +239591,7 @@
 *.pix.pub
 *.pix73.com
 *.pixazza.com
+*.pixel-config.reddit.com
 *.pixel-see.com
 *.pixel-sync.trafficmanager.net
 *.pixel.byspotify.com
@@ -246323,6 +246321,7 @@
 *.servicegetbook.net
 *.servicemailorange25.wixsite.com
 *.serviceplat.com
+*.services.addons.mozilla.org
 *.serviceshortmeg.com
 *.servicesmaid.com
 *.servicesoffresclient.fr
@@ -246624,6 +246623,7 @@
 *.settingfb63.webnode.com
 *.settings-sandbox.data.microsoft.com
 *.settings.clashlytics.com
+*.settings.services.mozilla.com
 *.settingsbomi.weebly.com
 *.settingsbucket.s3.amazonaws.com
 *.settingsppup.com
@@ -337649,7 +337649,6 @@
 *fetish*
 *fileplaneta*
 *firebaselogging*
-*firefox*
 *firewallinsight*
 *fleshlight*
 *fuck*
@@ -337721,14 +337720,12 @@
 *mistress*
 *moatads*
 *moonlive*
-*mozilla*
 *msportbet*
 *mxsharepoint*
 *naijabet*
 *nairabet*
 *naughty*
 *newrelic*
-*notebookcheck*
 *nr-data*
 *octacdn*
 *octafx*
