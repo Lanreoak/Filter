@@ -6,7 +6,7 @@
 #| Whitelist domains otherwise blocked by 'BlockedDomains.txt'                                                  |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.04.30.0731                                                                                              |
+#| 2026.08.15.0143                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -42,6 +42,7 @@
 =tracker-zhuqiy.dgj055.icu
 =tracker.1337x.org
 =tracker.bittor.pw
+=tracker.bluefrog.pw
 =tracker.coppersurfer.tk
 =tracker.cutie.dating
 =tracker.dhitechnical.com
@@ -49,8 +50,11 @@
 =tracker.gcrenwp.top
 =tracker.moeblog.cn
 =tracker.mywaifu.best
+=tracker.opentorrent.top
 =tracker.pmman.tech
+=tracker.qingwa.pro
 =tracker.renfei.net
+=tracker.skynetcloud.site
 =tracker.waaa.moe
 =tracker.yemekyedim.com
 =tracker.zhuqiy.com
@@ -68,3 +72,8 @@ images[0-9].androeed.store
 =fitgirl-repacks.site
 =www.dodi-repacks.site
 =www.fitgirl-repacks.site
+
+#+==============================================================================================================+
+#| Hugging face.                                                                                                |
+#+==============================================================================================================+
+*.hf.space
