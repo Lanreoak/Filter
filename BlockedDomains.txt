@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.15.0318                                                                                              |
+#| 2026.08.16.1046                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -45424,7 +45424,6 @@
 *.cdn.pandora.tv
 *.cdn.perfdrive.com
 *.cdn.pic.crooz.jp
-*.cdn.playwire.com
 *.cdn.popupsmart.com
 *.cdn.ppdownload.com
 *.cdn.pranmcpkx.com
@@ -138478,6 +138477,7 @@
 *.hscnnet.com
 *.hscollectedforms.net
 *.hscollegedegree.com
+*.hscoscdn10.net
 *.hscsfoundation.com
 *.hscta.net
 *.hsctech.biz
@@ -236597,6 +236597,7 @@
 *.partlytrouble.com
 *.partner-ab374.web.app
 *.partner-academy.com
+*.partner-ads.com
 *.partner-dateconnects.com
 *.partner-more.co
 *.partner-point.com
@@ -239787,6 +239788,7 @@
 *.playv8.com
 *.playvideoclub.com
 *.playvideodirect.com
+*.playwire.com
 *.playx8.group
 *.plaza-l1o0nni-p1aza.com
 *.plbusiness.samsung.com
@@ -261996,6 +261998,7 @@
 *.srvads.argentina.com
 *.srvadsnew.argentina.com
 *.srvakun.elementor.cloud
+*.srvb1.com
 *.srvbm.com
 *.srvd2204.com
 *.srvdns.de
@@ -329962,6 +329965,7 @@
 *.yahooincdepartment.weebly.com
 *.yahooinfocentre.weebly.com
 *.yahooip.net
+*.yahoolock.com
 *.yahoolteam.varkucemli.workers.dev
 *.yahoomaiilliyamailcom.weebly.com
 *.yahoomail.jurkosesto.workers.dev
