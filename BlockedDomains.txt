@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.16.1046                                                                                              |
+#| 2026.08.19.0548                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -91197,6 +91197,7 @@
 *.expressslichidator.ro
 *.expresstimes24.com
 *.expresstracking-gls.com
+*.expressunlocks.com
 *.expresswayautopr.com
 *.expreszo.nl
 *.exprimetoi.net
@@ -149706,7 +149707,6 @@
 *.invinciblepickup.com
 *.invinciblerussia.com
 *.invinciblesemicolonrancorous.com
-*.invisible-island.net
 *.invisibleartists.com
 *.invisiblecreations.nl
 *.invisibleip.com
@@ -254298,7 +254298,6 @@
 *.slow-page-loading-1658e.firebaseapp.com
 *.slow-page-loading-1658e.web.app
 *.slow-piercer.com
-*.slow.pics
 *.slowbreezefield.com
 *.slowdeath.net
 *.slowdn.net
@@ -337741,7 +337740,6 @@
 *ogads-pa*
 *online-metrix*
 *onlyvpn*
-*opera*
 *operamini*
 *optimizely*
 *parsely*
