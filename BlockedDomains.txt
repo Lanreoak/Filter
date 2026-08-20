@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.19.0548                                                                                              |
+#| 2026.08.20.2304                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -25180,6 +25180,7 @@
 *.admiredeterioratesinner.com
 *.admiredexcrete.com
 *.admiredfreakishgraveyard.com
+*.admiredjumper.com
 *.admiredmortgage.com
 *.admiredprototypebegins.com
 *.admiredtrick.com
@@ -40587,6 +40588,7 @@
 *.avacecoin.com
 *.avads.co.uk
 *.avads.live
+*.avaenapjp.com
 *.availablediningshowcase.com
 *.availableforester.com
 *.availableshove.com
@@ -43964,7 +43966,6 @@
 *.bscedge.com
 *.bscgslb.com
 *.bschuyenkhoamat.biz
-*.bsclink.cn
 *.bsclink.com
 *.bscstorage.cn
 *.bscstorage.com
@@ -64318,6 +64319,7 @@
 *.craneviewedmonsters.com
 *.cranfordco.com
 *.craniaendoubt.com
+*.cranialhubbed.com
 *.craniolgozzan.com
 *.craniumagency.com
 *.crankandpump.com
@@ -103028,6 +103030,7 @@
 *.follow-girls-directory.com
 *.follow-ship.com
 *.follow-sv.com
+*.follow.it
 *.follow.vnay.vn
 *.follow247.xyz
 *.follow2me.com
@@ -165184,6 +165187,7 @@
 *.kiaa-deaddollxxi7.blogspot.com
 *.kiabie.fr
 *.kiabongo.ru
+*.kiackhaulmy.com
 *.kianafrooz.com
 *.kiandraghettogaggers.com
 *.kiannadior.com
@@ -191607,6 +191611,7 @@
 *.marketing-page.de
 *.marketing-strategic.com
 *.marketing-tracker.babbel.com
+*.marketing.dropbox.com
 *.marketing.etouch.cn
 *.marketing.hub-js.com
 *.marketing.mangacopy.com
@@ -205960,9 +205965,6 @@
 *.mozazbnat.com
 *.mozebyctwoje.com
 *.mozello.com
-*.mozgcp.com
-*.mozgcp.net
-*.mozgcp.org
 *.mozgi.ua
 *.mozgvya.com
 *.mozhaysk-dd.com
@@ -208985,6 +208987,7 @@
 *.my77741.com
 *.my7love.xyz
 *.my92av.com
+*.my9jarocks.bz
 *.my9jarocks.wf
 *.mya5.ru
 *.myaarpmwdocare.com
@@ -215658,6 +215661,8 @@
 *.netmonitor.fi
 *.netmovie69.com
 *.netmoviesite.com
+*.netnaija.com
+*.netnaija.net
 *.netnatives.com
 *.netne.net
 *.netnet44.net
@@ -219162,6 +219167,8 @@
 *.nkhuu.yt
 *.nkiaje.com
 *.nkiiojud.elementor.cloud
+*.nkiri.com
+*.nkiri.net
 *.nkis.nikkei.com
 *.nkitwkuouldhu.com
 *.nkjxhawr.page.link
@@ -220331,6 +220338,7 @@
 *.noriasiankitchen.com
 *.norient.com
 *.norilsk-dd.com
+*.norimoncremes.com
 *.norlux.duckdns.org
 *.norma-ai.com
 *.norma-external-collect.meizu.com
@@ -220492,6 +220500,7 @@
 *.northumberland-singles.co.uk
 *.northunemployedplanning.com
 *.northwalesluxurycottages.co.uk
+*.northwavepoint.com
 *.northwavestudio.com
 *.northwestbeauties.com
 *.northwestbeauties.net
@@ -222021,6 +222030,7 @@
 *.ntvpwpush.com
 *.ntvsporbet888.com
 *.ntvsw.com
+*.ntwkbc21.com
 *.ntwrencesprin.org
 *.ntxfk.gdn
 *.ntxiru.com
@@ -228838,6 +228848,7 @@
 *.online-marketing-consultant.net
 *.online-marketing-russland.de
 *.online-meeting.team
+*.online-metrix.net
 *.online-mexos.efortuna.pl
 *.online-moviesearch.com
 *.online-net.de
@@ -246203,6 +246214,7 @@
 *.sentry-cdn.com
 *.sentry.be.xiaomi.com
 *.sentry.com
+*.sentry.gitcode.com
 *.sentry.investbamboo.dev
 *.sentry.io
 *.sentry.opayweb.com
@@ -255126,6 +255138,7 @@
 *.smetrics.redhat.com
 *.smetrics.samsung.com
 *.smetrics.samsung.com.cn
+*.smetrics.three.co.uk
 *.smetrics.tmz.com
 *.smetsys.net
 *.smetvonline.net
@@ -263428,6 +263441,7 @@
 *.statistic-data.com
 *.statistic.audima.co
 *.statistic.batdongsan.com.vn
+*.statistic.csdn.net
 *.statistiche-free.com
 *.statistiche-web.com
 *.statistiche.it
@@ -289262,6 +289276,7 @@
 *.trackr-deal.com
 *.trackrc.com
 *.trackref.net
+*.trackrelaypoint.com
 *.tracks-coli.fr
 *.tracks.arubamediamarketing.it
 *.tracks20.com
@@ -289658,6 +289673,7 @@
 *.trafflict.com
 *.trafflo.com
 *.traffmaster.ru
+*.traffmovie.com
 *.trafforsrv.com
 *.traffprofit.com
 *.traffprogo20.com
@@ -331016,6 +331032,7 @@
 *.yfcredit.vn
 *.yfdiet.com
 *.yfdpco.com
+*.yfdpcono.com
 *.yfest.ru
 *.yfetyg.com
 *.yffuk.yt
