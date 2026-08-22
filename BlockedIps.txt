@@ -15,7 +15,7 @@
 #| Kolade Ayomide                                                                                               |
 #+==============================================================================================================+
 #| SOURCE:                                                                                                      |
-#| https://codeberg.org/Lanre/Filterlists/src/branch/master/BlockedIps.txt                                      |
+#| https://codeberg.org/Lanre/Filter/src/branch/master/BlockedIps.txt                                           |
 #+==============================================================================================================+
 #| LICENSE:                                                                                                     |
 #| GPL-3.0-or-later.                                                                                            |
