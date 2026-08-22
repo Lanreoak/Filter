@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.20.2304                                                                                              |
+#| 2026.08.22.2346                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -43835,6 +43835,7 @@
 *.broadtoolchannel.com
 *.brobarrett.com
 *.brocardcored.com
+*.brochureclear.com
 *.brochuregradual.com
 *.brochureshown.com
 *.brockerreceptivo.com
@@ -242903,6 +242904,7 @@
 *.redirekted.com
 *.redisdoc.com
 *.redistedi.com
+*.redkiwiapp.com
 *.redonetype.com
 *.redoutcomecomfort.com
 *.redpillvn.com
@@ -269594,6 +269596,7 @@
 *.susypro.com
 *.susyrocks.com
 *.sutbong123.com
+*.sutbongtv.io
 *.sutcliffe4mayor.com
 *.sutda.kr
 *.sutean.com
@@ -327995,6 +327998,7 @@
 *.xoilac.live
 *.xoilac6.tv
 *.xoilactv123.gdn
+*.xoilaczzqipxt.tv
 *.xoimmmhfha.com
 *.xojav.tv
 *.xojepxhvvan.com
