@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.22.2346                                                                                              |
+#| 2026.08.26.1625                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -26934,6 +26934,7 @@
 *.advertising.amazon.sa
 *.advertising.apple.com
 *.advertising.com
+*.advertising.downcode.co.uk
 *.advertising.jp.msn.com
 *.advertising.microsoft.com
 *.advertising.qa.us-east-1.dev.msc.roku.com
@@ -64237,6 +64238,7 @@
 *.cradobitemerde.blogspot.com
 *.craft-holdings.duckdns.org
 *.craft-opia.me
+*.craft.cloud
 *.craft.hu
 *.craftbeer.com
 *.craftchocolateusa.com
@@ -103057,6 +103059,7 @@
 *.followingpicklehysterical.com
 *.followingpreparedminefield.com
 *.followingthephotographer.com
+*.followlike.net
 *.followmalnutritionjeanne.com
 *.followman.over-blog.com
 *.followmaterial.com
@@ -144284,7 +144287,6 @@
 *.imgr.eu
 *.imgred.blogspot.com
 *.imgsafe.org
-*.imgsaver.com
 *.imgsize.ph.126.net
 *.imgsmail.ru
 *.imgsniper.com
@@ -262994,6 +262996,7 @@
 *.starnue.fr
 *.starnues.fr
 *.starnxdomain.net
+*.staroceans.org
 *.staroil.info
 *.staroil.pl
 *.starok.com
@@ -294526,6 +294529,7 @@
 *.tutorialecke.org
 *.tutorialjungle.com
 *.tutorials.girandolashutkindconstruction.com
+*.tutorialspoint.com
 *.tutorialtolife.com
 *.tutorthing.com
 *.tutou.wang
