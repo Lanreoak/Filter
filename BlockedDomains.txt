@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.26.1625                                                                                              |
+#| 2026.08.29.0446                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -58403,6 +58403,7 @@
 *.collector.azure.microsoft.scloud
 *.collector.bettermode.com
 *.collector.github.com
+*.collector.githubapp.com
 *.collector.tribe.so
 *.collector1.afreecatv.com
 *.collector2c.zhihuishu.com
@@ -103991,6 +103992,7 @@
 *.forrepresentzen.com
 *.forrerri.com
 *.forrestandblake.com
+*.forrester.com
 *.forrestspace.com
 *.forroerotika.hu
 *.forrokalandok.com
@@ -129440,6 +129442,7 @@
 *.hdsf.com
 *.hdsheets.com
 *.hdsk.yt
+*.hdslb.com
 *.hdsnet.hu
 *.hdsolovids.com
 *.hdsouls.com
@@ -140824,7 +140827,6 @@
 *.i1-defurcapitals-co.firebaseapp.com
 *.i1-defurcapitals-co.web.app
 *.i1.go2yd.com
-*.i1.hdslb.com
 *.i1.pm
 *.i1.services.social.microsoft.com
 *.i1218.photobucket.com
@@ -143476,6 +143478,7 @@
 *.ilkwork.com
 *.ilkyardimakademisi.net
 *.ilkyardimdukkani.com
+*.ill-fatedodd.com
 *.illaboratoriosrl.it
 *.illad-75-inclus-settin.delauneyviel.com
 *.illapublicitat.com
@@ -158982,6 +158985,7 @@
 *.joinvilleseguranca.com.br
 *.joinwa.gets5.com
 *.joinwhatsgroup.com
+*.joinwit.com
 *.joipanties.com
 *.joiparadise.com
 *.joipolloi.com
@@ -275433,6 +275437,7 @@
 *.techtradigital.com
 *.techtrendstown.com
 *.techtris.com
+*.techunlockhub.com
 *.techupd.com
 *.techupolazorra.blogspot.com
 *.techuseof.com
@@ -291894,8 +291899,6 @@
 *.trozzolo.com
 *.trp.red
 *.trpartners.io
-*.trpcdn.com
-*.trpcdn.net
 *.trpool.org
 *.trpop.xyz
 *.trpsrl.com
@@ -298724,6 +298727,7 @@
 *.unlockgarena.com
 *.unlockhack.com
 *.unlockiosnow.com
+*.unlocklocks.com
 *.unlockmastermind.com
 *.unlockon.com
 *.unlocksimphone.com
@@ -337879,6 +337883,10 @@ beacons[0-9].*
 cdnads.*
 collector.*
 error-tracking.*
+fls-cn.*
+fls-eu.*
+fls-fe.*
+fls-in.*
 fpjs.*
 impressions.*
 jadserve.*
