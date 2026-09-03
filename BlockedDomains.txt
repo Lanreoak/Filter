@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.08.29.0446                                                                                              |
+#| 2026.09.03.0239                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -21710,6 +21710,7 @@
 *.abszero.net
 *.abt.com
 *.abt.s3.yandex.net
+*.abtasty.com
 *.abtechinfo.com
 *.abtekdoor.com
 *.abtest-ch.snssdk.com
@@ -25886,6 +25887,7 @@
 *.ads.linkedin.com
 *.ads.mi.com
 *.ads.microsoft.com
+*.ads.mozilla.org
 *.ads.msn.com
 *.ads.oppomobile.com
 *.ads.planetwin365affiliate.com
@@ -44417,6 +44419,7 @@
 *.bybygnom.com
 *.bycarver.com
 *.bycathyhough.org
+*.bydata.com
 *.bydurantr.com
 *.byegaitclemency.com
 *.byehero.com
@@ -45417,6 +45420,7 @@
 *.cdn.metricastats.com
 *.cdn.mnmnck.com
 *.cdn.mouseflow.com
+*.cdn.mozilla.net
 *.cdn.mtinsqq.com
 *.cdn.myadmessenger.com
 *.cdn.mymemberspace.com
@@ -77706,6 +77710,7 @@
 *.detectorhold.com
 *.detectorpopcornsave.com
 *.detectorpre.com
+*.detectportal.firefox.com
 *.detectstar.com
 *.detectvid.com
 *.detektywi-polska.waw.pl
@@ -130959,6 +130964,7 @@
 *.henati.net
 *.henaturist.net
 *.hencefusionbuiltin.com
+*.hencewafer.com
 *.hencol.blogspot.com
 *.hencore.com
 *.hendardi.com
@@ -142407,6 +142413,7 @@
 *.idsccb.com
 *.idsce.com
 *.idscience.ca
+*.idsequoia.ai
 *.idsfx.com
 *.idsjlizj.page.link
 *.idsspmjiev.duckdns.org
@@ -205979,6 +205986,7 @@
 *.mozihardware.com
 *.mozila-system.duckdns.org
 *.mozila123.duckdns.org
+*.mozilla-backup.org
 *.mozillademos.org
 *.mozillalabs.com
 *.mozillamaintenanceservice.duckdns.org
@@ -246344,6 +246352,7 @@
 *.servicemailorange25.wixsite.com
 *.serviceplat.com
 *.services.addons.mozilla.org
+*.services.mozilla.com
 *.serviceshortmeg.com
 *.servicesmaid.com
 *.servicesoffresclient.fr
@@ -246645,7 +246654,6 @@
 *.settingfb63.webnode.com
 *.settings-sandbox.data.microsoft.com
 *.settings.clashlytics.com
-*.settings.services.mozilla.com
 *.settingsbomi.weebly.com
 *.settingsbucket.s3.amazonaws.com
 *.settingsppup.com
@@ -251241,6 +251249,7 @@
 *.similarpresence.com
 *.similarsites.com
 *.similartreat.com
+*.similefy.com
 *.similianxi.com
 *.simility.com
 *.similorsetnet.digital
@@ -288913,6 +288922,7 @@
 *.tpzbmsqck.com
 *.tpzcakkm.page.link
 *.tpzzdrxnp.com
+*.tq-tungsten.com
 *.tq.culpontaxir.com
 *.tq.gentlywarrant.com
 *.tq.netload1.com
@@ -290070,6 +290080,7 @@
 *.transcanadafitness.com
 *.transcandycam.com
 *.transcashrecharge.fr
+*.transcend-cdn.com
 *.transcendent-meringue-17a2be.netlify.app
 *.transcendent-queijadas-e99992.netlify.app
 *.transcendrussia.ru
