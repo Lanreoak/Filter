@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.03.0239                                                                                              |
+#| 2026.09.07.0600                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -39866,6 +39866,7 @@
 *.asce.xyz
 *.ascenddigress.com
 *.ascendedmaster.directory
+*.ascendeum-hb-urbandictionary.pages.dev
 *.ascendexpedientbeware.com
 *.ascensiondigestioncypress.com
 *.ascensionnoosebra.com
@@ -138578,7 +138579,6 @@
 *.hsux.com
 *.hsvidsss.blogspot.com
 *.hswgs.com
-*.hswstatic.com
 *.hsxuanyuanhotel.com
 *.hsxxjc.com
 *.hsych.com
@@ -217938,6 +217938,7 @@
 *.nicelyclangbitterness.com
 *.nicelyclone.com
 *.nicelydesignaterefrigerate.com
+*.nicelyfrom.com
 *.nicelygoldfish.com
 *.nicelyinformant.com
 *.nicelylatherrestless.com
@@ -235867,6 +235868,7 @@
 *.panuwap.net
 *.panvimanresortkohphangan.com
 *.panvy.com
+*.panxo-sys.com
 *.panyarbafyot.cyou
 *.panyflay.me
 *.panyinadiin.xyz
@@ -240566,6 +240568,7 @@
 *.prepositionhip.com
 *.prepositionpeelflight.com
 *.prerogativeducksbroke.com
+*.presage.io
 *.prescottdrugrehabcenters.com
 *.prescribescallion.com
 *.prescriptionadulatorylimelight.com
@@ -244637,7 +244640,6 @@
 *.s699.com
 *.s6efjh7rh.xyz
 *.s777.mom
-*.s81c.com
 *.s88611.com
 *.s88622.com
 *.s88677.com
@@ -298243,7 +298245,6 @@
 *.unighecematoms.com
 *.unignorable.media
 *.unigrow.biz
-*.unihertz.com
 *.unihustle.ng
 *.unii.it
 *.unijokes.com
