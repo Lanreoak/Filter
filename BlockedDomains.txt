@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.07.0600                                                                                              |
+#| 2026.09.10.0736                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -19861,6 +19861,7 @@
 *.a2z-smartshop.us
 *.a2z-smartstore.us
 *.a2z-store.co.uk
+*.a2z.com
 *.a2zcelebwallpapers.blogspot.com
 *.a2zfortextile.com
 *.a2zlinks.com
@@ -20762,6 +20763,7 @@
 *.abadit5rckd.com
 *.abadocs.com
 *.abae.us
+*.abaftwetly.com
 *.abagifts.com
 *.abahah.com
 *.abakan-dd.com
@@ -26916,7 +26918,6 @@
 *.advertising-v3-qa.us-east-1.dev.msc.roku.com
 *.advertising-v3.roku.com
 *.advertising-v3.us-east-1.msc.roku.com
-*.advertising.a2z.com
 *.advertising.amazon.ae
 *.advertising.amazon.ca
 *.advertising.amazon.co.jp
@@ -40112,6 +40113,7 @@
 *.astonishlandmassnervy.com
 *.astonishmentfuneral.com
 *.astonwin.org
+*.astoopolitet.org
 *.astrack.ru
 *.astralhustle.com
 *.astralplaneonline.com
@@ -41679,6 +41681,7 @@
 *.beacon.cdn.qq.com
 *.beacon.cdnpure.com
 *.beacon.shazam.com
+*.beacon.take2games.com
 *.beacon.walmart.com
 *.beacon.wikia-services.com
 *.beaconadnetwork.com
@@ -44112,9 +44115,6 @@
 *.bugs.firebat.prime-video.amazon.dev
 *.bugs2022.com
 *.bugscrawled.com
-*.bugsnag-event.monitor.core.app.alexa.a2z.com
-*.bugsnag-session.monitor.core.app.alexa.a2z.com
-*.bugsnag.appstore.a2z.com
 *.bugsnag.com
 *.bugsnag.shopbop.amazon.dev
 *.bugturkey.com
@@ -103665,7 +103665,6 @@
 *.forestclim.eu
 *.forestcountymunnar.com
 *.forestcremate.com
-*.forester.a2z.com
 *.foresterorientationstudying.com
 *.forestfootprints.ca
 *.forestfreak.dk
@@ -131062,6 +131061,7 @@
 *.hentayyi.blogspot.com
 *.hentech.com.hk
 *.hentedoor.com
+*.hentheautumnca.org
 *.henthouse.com
 *.henti-night.com
 *.hentia-zq5x.blogspot.com
@@ -200134,7 +200134,6 @@
 *.minero.cc
 *.minerpro.live
 *.miners-gold.com
-*.minerva.devices.a2z.com
 *.minervaafoods.com
 *.minervaco.com
 *.minervadigitalgroup.com
@@ -204784,6 +204783,7 @@
 *.moonlightcreative.com
 *.moonlightdreamswingerclub.com
 *.moonlightfriends.com
+*.moonlighthathel.org
 *.moonlightproshop.com
 *.moonlightrainbowserenadesky.page.link
 *.moonlightskyband.com
@@ -211620,7 +211620,6 @@
 *.na.cretalessen.com
 *.na.gmtdmp.com
 *.na.lockedvases.com
-*.na.prod.pdss.paladin.a2z.com
 *.na0z0thlap.com
 *.na1ver.com
 *.na2-docusign-net-envelope-benefit-assessment-pacakge-review.nyc3.digitaloceanspaces.com
@@ -277020,6 +277019,7 @@
 *.telemetry-lcp.trafficmanager.net
 *.telemetry.eastus.trafficmanager.net
 *.telemetry.microsoft.com
+*.telemetry.mozilla.org
 *.telemetry.urs.microsoft.com
 *.telemetry.visualstudio.microsoft.com
 *.telemetrycollector.microsoft.com
@@ -306462,7 +306462,6 @@
 *.video-adblock.com
 *.video-adblocker.com
 *.video-ads-module.ad-tech.nbcuni.com
-*.video-ads.a2z.com
 *.video-allopass.blogspot.com
 *.video-anal.over-blog.com
 *.video-annunci.it
@@ -306598,7 +306597,6 @@
 *.video-zapis.ru
 *.video-zoophilie-gratuite.com
 *.video-zoophilie.biz
-*.video.a2z.com
 *.video.blog
 *.video.cynogage.com
 *.video.dispatch.tc.qq.com
