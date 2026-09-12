@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.10.0736                                                                                              |
+#| 2026.09.12.1600                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -16744,7 +16744,6 @@
 *.7b763dbdf3.com
 *.7b88c6e918a358125752bb3fc0d01786.pltvs.pl
 *.7b91f8c7a4.com
-*.7ba3f64df98de730df38846b54ecfbdf7f61f80f.cws.conviva.com
 *.7ba3fa4259.com
 *.7ballnew.com
 *.7ballone.com
@@ -23540,7 +23539,6 @@
 *.ad.intl.xiaomi.com.edgesuite.net
 *.ad.intl.xiaomi.com.ksyna.net
 *.ad.lgappstv.com
-*.ad.lgsmartad.com
 *.ad.mail.ru
 *.ad.mi.com
 *.ad.mobnv.com
@@ -29505,7 +29503,6 @@
 *.aibuildingtechnologies.com
 *.aibvlvplqwkq.com
 *.aibyoutou.com
-*.aic.ads.lgtvcommon.com
 *.aica.co.jp
 *.aicabsix.net
 *.aicactus.io
@@ -40860,6 +40857,7 @@
 *.axieinfinisty.com
 *.axilfroisse.digital
 *.axillovely.com
+*.axiom.co
 *.axiomaticalley.com
 *.axiomaticanger.com
 *.axios-macro.com
@@ -45727,7 +45725,6 @@
 *.cdp.asia
 *.cdpa.pl
 *.cdpantyhose.blogspot.com
-*.cdpbeacon.lgtvcommon.com
 *.cdpjcar.cn
 *.cdpl2021-f3a20.web.app
 *.cdpommmy.com
@@ -61550,6 +61547,7 @@
 *.convio.net
 *.convious-app.com
 *.conviteyament.com
+*.conviva.com
 *.conviviocm.pt
 *.conviviox.pt
 *.convoiturage.fr
@@ -68770,8 +68768,6 @@
 *.cwrdigital.com
 *.cwrlnhyfheafllk.xyz
 *.cwrwhaivdyy.com
-*.cws-cctv.conviva.com
-*.cws-hulu.conviva.com
 *.cws.net
 *.cwt.citywire.info
 *.cwtvembeds.com
@@ -87578,7 +87574,6 @@
 *.eiagus.com
 *.eic-ngfts.lge.com
 *.eic-ngfts.lge.com.edgekey.net
-*.eic.ads.lgtvcommon.com
 *.eiden4u.de
 *.eidersalias.com
 *.eidersrettory.com
@@ -112404,7 +112399,6 @@
 *.gb.digital
 *.gb.gnomonsgashly.com
 *.gb.harpertearage.com
-*.gb.info.lgsmartad.com
 *.gb.ligninkeftiu.com
 *.gb.octavechicles.com
 *.gb.seamewrelay.com
@@ -134758,7 +134752,6 @@
 *.homepik.net
 *.homeplex.org
 *.homeprivatevids.com
-*.homeprv.lgtvcommon.com
 *.homeremodelingdepot.com
 *.homerenewprime.com
 *.homerest.co
@@ -159727,7 +159720,6 @@
 *.jp.dorpshexyls.com
 *.jp.gp
 *.jp.imonitorsoft.com
-*.jp.info.lgsmartad.com
 *.jp.lgtvsdp.com
 *.jp.mercariuser.edr888.com
 *.jp.rdx2.lgtvsdp.com
@@ -176633,10 +176625,12 @@
 *.lgs3ctypw.com
 *.lgsa501c3.org
 *.lgse.com
+*.lgsmartad.com
 *.lgsrecords.net
 *.lgt-cs.com
 *.lgt-online.com
 *.lgtdkpfnor.com
+*.lgtvcommon.com
 *.lgutloyenx.xyz
 *.lgvedrtv.page.link
 *.lgviqkrimvmy.xyz
@@ -208690,7 +208684,6 @@
 *.mwzwro.amourconnects.com
 *.mx-go.kelkoogroup.net
 *.mx.gp
-*.mx.lgsmartad.com
 *.mx.theblindgardener.com
 *.mx01.net
 *.mx1.freemail.ne.jp
@@ -223266,7 +223259,6 @@
 *.nudezipsetstore.com
 *.nudezz.com
 *.nudezzers.pt
-*.nudge.lgtvcommon.com
 *.nudgesplityowza.com
 *.nudgewink.com
 *.nudgeworry.com
@@ -242651,7 +242643,6 @@
 *.rderstartirrelea.com
 *.rdfencing.com
 *.rdg.today
-*.rdl.lgtvcommon.com
 *.rdrctgoweb.com
 *.rdreamsofcryin.com
 *.rdroot.com
@@ -252889,7 +252880,6 @@
 *.sk.fapnow.xxx
 *.sk.faptor.com
 *.sk.ifuckedyourgf.com
-*.sk.info.lgsmartad.com
 *.sk.nunkicurtals.com
 *.sk.rainblow.xxx
 *.sk.thepornstar.com
@@ -269947,7 +269937,6 @@
 *.swaip-poocoin-app.blogspot.com
 *.swalessidi.com
 *.swallow-bay.com
-*.swallow.axiom.co
 *.swallow.pelias.io
 *.swallowaccidentdrip.com
 *.swallowbay.com
@@ -286658,7 +286647,6 @@
 *.tomsbigblog.blogspot.com
 *.tomscheats.com
 *.tomsdeutschland.de
-*.tomshardware.com
 *.tomshobbies.com
 *.tomshuette-hohwacht.de
 *.tomsitalia.it
@@ -300209,7 +300197,6 @@
 *.us.js2.yimg.com
 *.us.justtoo.net
 *.us.l.qq.com
-*.us.lgsmartad.com
 *.us.muchnow.net
 *.us.nf
 *.us.othis.co
@@ -310865,7 +310852,6 @@
 *.vn.gp
 *.vn.grab-credit4u.com
 *.vn.homeffarm.com
-*.vn.info.lgsmartad.com
 *.vn.jaygeepigs.com
 *.vn.metheneinwale.com
 *.vn001.com
@@ -321144,7 +321130,6 @@
 *.wisebarcelona.com
 *.wisebrownfox.com
 *.wisecall.co.uk
-*.wiseconfig.lgtvcommon.com
 *.wisecou34.wixsite.com
 *.wisedownloads.com
 *.wiseeworld.com
