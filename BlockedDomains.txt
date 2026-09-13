@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.12.1600                                                                                              |
+#| 2026.09.13.1406                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -188372,6 +188372,7 @@
 *.magecmoon.com
 *.magedsafwat.com
 *.magegals.com
+*.magellan.ai
 *.magellan.wayfair.com
 *.magelord.com
 *.magemath.com
@@ -198584,6 +198585,7 @@
 *.mgl.xyz
 *.mgladla.lat
 *.mgladthereisso.com
+*.mgln.ai
 *.mgm166.com
 *.mgm24gold.net
 *.mgm3u8-player.com
@@ -299364,9 +299366,11 @@
 *.upegy.com
 *.upervisofosev.xyz
 *.upeya.org
+*.upf.ai
 *.upfile16.mediaphim.com
 *.upfiles.eu
 *.upfleeacraze.com
+*.upfluence.co
 *.upforit.com
 *.upforshare.blogspot.com
 *.upfrontconsultants.com
