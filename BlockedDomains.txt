@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.13.1406                                                                                              |
+#| 2026.09.24.0408                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -39628,7 +39628,6 @@
 *.architecturediscussdifferently.com
 *.architectureshoot.com
 *.archive.moe
-*.archiveofsins.com
 *.archivesbackpack.com
 *.archivescane.com
 *.archlymoody.com
@@ -242945,6 +242944,7 @@
 *.refens.refensdosexo.com
 *.referredrender.com
 *.referredwings.com
+*.referwhen.com
 *.reffpa.com
 *.refillcompelling.com
 *.refinancecash.us
@@ -255140,6 +255140,7 @@
 *.smetrics-ieeexplore.ieee.org
 *.smetrics.autodesk.com
 *.smetrics.bestbuy.com
+*.smetrics.cisco.com
 *.smetrics.elsevier.com
 *.smetrics.foxnews.com
 *.smetrics.nasdaq.com
