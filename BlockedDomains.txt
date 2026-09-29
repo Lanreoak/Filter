@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.24.0408                                                                                              |
+#| 2026.09.29.0245                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -39627,6 +39627,7 @@
 *.architectureagreeablecrouch.com
 *.architecturediscussdifferently.com
 *.architectureshoot.com
+*.archive.b-stats.org
 *.archive.moe
 *.archivesbackpack.com
 *.archivescane.com
@@ -40776,6 +40777,7 @@
 *.aweptjmp.com
 *.aweqr.com
 *.aweresolve.com
+*.awesome-bassi-b6270a.netlify.app
 *.awesome-blocker.com
 *.awesome-meeting.jp
 *.awesomediscountsporting.com
@@ -148775,6 +148777,7 @@
 *.intentmedia.net
 *.intentoassociates.com
 *.intentresolvedresponded.com
+*.intentsify.io
 *.intentsuntune.casa
 *.intepigo.com
 *.inter-agire.com
@@ -206434,6 +206437,7 @@
 *.mrhappysgloryhole.com
 *.mrhmfund.com
 *.mrhou.cn
+*.mri-center.com
 *.mricossoftmanager.info
 *.mride.ca
 *.mridevteam.com
@@ -224179,6 +224183,7 @@
 *.nyaaleaks.com
 *.nyadmcncserve-05y06a.com
 *.nyadra.com
+*.nyafuu.org
 *.nyag.byethost24.com
 *.nyagan-dd.com
 *.nyagwasergj.firebaseapp.com
@@ -241977,6 +241982,7 @@
 *.qualienquan-trian.com
 *.qualificationsomehow.com
 *.qualified-sweet.com
+*.qualified.com
 *.qualifiedact.com
 *.qualifiedbillion.com
 *.qualifiedcomputer.com
@@ -244793,6 +244799,7 @@
 *.salesboat.com
 *.salesconsult-group.de
 *.salesforce.com
+*.salesforceliveagent.com
 *.salesleadsdesign.com
 *.salesmate.ir
 *.salesprep.tips
@@ -279500,7 +279507,6 @@
 *.thebanyan.com
 *.thebarbarycoastnews.com
 *.thebarbershopmarketing.com
-*.thebarchive.com
 *.thebarebottom.com
 *.thebarewenchproject.com
 *.thebarkfirm.com
@@ -290312,6 +290318,7 @@
 *.transparentlucidity.com
 *.transparentpredicament.com
 *.transparentrevmtg.com
+*.transparenttextures.com
 *.transparty.net
 *.transpassions.com
 *.transpassword.com
@@ -291677,6 +291684,7 @@
 *.trk-vod.com
 *.trk-web.com
 *.trk.pinterest.com
+*.trk.prnewswire.com
 *.trk.roller.ad
 *.trk023.com
 *.trk1.17admob.com
@@ -296793,6 +296801,7 @@
 *.uk-flashers.net
 *.uk-glamourgirls.com
 *.uk-go.kelkoogroup.net
+*.uk-gov.org
 *.uk-hotels-vip.com
 *.uk-k8.com
 *.uk-naked-guys.blogspot.com
@@ -313800,6 +313809,7 @@
 *.wakandamusic.com
 *.wakandatravel.com
 *.wakanetwork.com
+*.wakarimasen.moe
 *.wakawasha.com
 *.wakefulcook.com
 *.wakegreenafc.net
@@ -331044,6 +331054,7 @@
 *.yfcredit.vn
 *.yfdiet.com
 *.yfdpco.com
+*.yfdpco7.com
 *.yfdpcono.com
 *.yfest.ru
 *.yfetyg.com
