@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.09.29.0245                                                                                              |
+#| 2026.10.01.2206                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -250181,6 +250181,7 @@
 *.shrillbighearted.com
 *.shrillprofit.com
 *.shrillspoon.com
+*.shrillypants.com
 *.shrimamashri.com
 *.shrimp.bdoncloud.com
 *.shrimpexclusive.com
@@ -285006,6 +285007,7 @@
 *.titanads4.com
 *.titanads5.com
 *.titanbet.com
+*.titanboostlabs.com
 *.titancasino.com
 *.titanclip.com
 *.titanford.com
