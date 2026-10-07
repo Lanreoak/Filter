@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.10.01.2206                                                                                              |
+#| 2026.10.07.0437                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -90182,6 +90182,7 @@
 *.exceptionlog.kugou.com
 *.exceptionsoda.com
 *.exceptionweakerboring.com
+*.exceptlone.com
 *.excessgirlz.com
 *.excessive-sparkling-cauliflower.glitch.me
 *.excessive.com
@@ -137956,6 +137957,7 @@
 *.howoldisshe.net
 *.howonline.com
 *.howoverlapsuspicious.com
+*.howphooey.com
 *.howploymope.com
 *.howsliferightnow.com
 *.howsquirt.blogspot.com
@@ -240170,6 +240172,7 @@
 *.poppedgorble.com
 *.poppedundone.com
 *.poppypatch.com
+*.poppyrimpace.com
 *.poppysol.com
 *.poprtb.com
 *.popsads.net
@@ -242160,6 +242163,7 @@
 *.quirky-international.com
 *.quirky-seat.com
 *.quirkyask.com
+*.quitcertify.com
 *.quitefullofeedshe.com
 *.quitelliot.com
 *.quiteloner.com
