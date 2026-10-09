@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.10.07.0437                                                                                              |
+#| 2026.10.09.0745                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -63773,6 +63773,7 @@
 *.cpaokhfmaccu.com
 *.cpapace.com
 *.cpapperu.com
+*.cpatracking.ru
 *.cpatrendreklam.com
 *.cpatrk.net
 *.cpav08.com
@@ -76067,6 +76068,7 @@
 *.deltaofvenus.net
 *.deltaprojects.se
 *.deltapublicity.com
+*.deltarockme.com
 *.deltasdhoop.com
 *.deltasecurityandlossprevention.ca
 *.deltasierrahotel.net
@@ -198909,6 +198911,7 @@
 *.micechillyorchard.com
 *.miceelectricitysubdued.com
 *.micekraft.com
+*.miceonme.com
 *.micepabovaqoru.blogspot.com
 *.micfkbeljacob.com
 *.micghiga2n7ahjnnsar0fbor.com
@@ -284429,6 +284432,7 @@
 *.tillermediagroup.com
 *.tillertag-a.akamaihd.net
 *.tilleyassociates.com
+*.tilljoyfully.com
 *.tillmans-toasty.dk
 *.tillstayhereab.org
 *.tillt.fr
