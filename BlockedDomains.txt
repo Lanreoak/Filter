@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.10.09.0745                                                                                              |
+#| 2026.10.11.2110                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -25889,6 +25889,7 @@
 *.ads.microsoft.com
 *.ads.mozilla.org
 *.ads.msn.com
+*.ads.nypost.com
 *.ads.oppomobile.com
 *.ads.planetwin365affiliate.com
 *.ads.rmbl.ws
@@ -64310,6 +64311,7 @@
 *.cramfinalizesluice.com
 *.cramgrasshopperfasten.com
 *.cramlastfasten.com
+*.cramminion.com
 *.crampcrossroadbaptize.com
 *.crampformationparticularly.com
 *.crampincompetent.com
@@ -217940,6 +217942,7 @@
 *.nicelyclangbitterness.com
 *.nicelyclone.com
 *.nicelydesignaterefrigerate.com
+*.nicelyeven.com
 *.nicelyfrom.com
 *.nicelygoldfish.com
 *.nicelyinformant.com
