@@ -6,7 +6,7 @@
 #| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
 #+==============================================================================================================+
 #| VERSION:                                                                                                     |
-#| 2026.10.11.2110                                                                                              |
+#| 2026.10.14.0058                                                                                              |
 #+==============================================================================================================+
 #| SYNTAX:                                                                                                      |
 #| Domains (wildcards)                                                                                          |
@@ -36520,6 +36520,7 @@
 *.analytics.msnbc.msn.com
 *.analytics.org.coveo.com
 *.analytics.python.org
+*.analytics.qualcomm.com
 *.analytics.roku.com
 *.analytics.samsungedo.com
 *.analytics.samsungknox.com
@@ -43546,6 +43547,7 @@
 *.bowgevyingly.com
 *.bowlbaker.com
 *.bowldescended.com
+*.bowlingpish.com
 *.bowlingremind.com
 *.bowlingtime.com
 *.bowlingunauthorized.com
@@ -77867,6 +77869,7 @@
 *.deuxdoitsdelavictoire.firebaseapp.com
 *.deuxdoitsdelavictoire.web.app
 *.deuxpointneuf.over-blog.com
+*.deuxseethe.com
 *.deuxtek.com
 *.deuzebranaweb.com.br
 *.dev-6byd9.firebaseapp.com
@@ -239299,6 +239302,7 @@
 *.pharmacygermany.eu
 *.pharmcash.com
 *.pharteewhi.xyz
+*.phaseostentatious.com
 *.phastoag.com
 *.phastustoo.net
 *.phat-tai.cn
@@ -241980,6 +241984,7 @@
 *.quagfa.com
 *.quaggacoopt.com
 *.quahe-lienminh.ga
+*.quahowever.com
 *.quaint-repeat.com
 *.quaintanywhere.com
 *.quaintbitter.com
@@ -242459,6 +242464,7 @@
 *.raisedtrial.com
 *.raisedtributeefficacious.com
 *.raisestatusinstance.com
+*.raisinggrannyexplode.com
 *.raisingporous.com
 *.raisinthiefouter.com
 *.raisx.com
@@ -322905,6 +322911,7 @@
 *.worshipstubborn.com
 *.worshipthewolfe.com
 *.worslemoo-karennovac789762.codeanyapp.com
+*.worstcommon.com
 *.worstgoodnightrumble.com
 *.worstideatum.com
 *.worstvoice.com
