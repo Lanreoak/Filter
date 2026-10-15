@@ -1,24 +1,14 @@
 #+==============================================================================================================+
-#| TITLE:                                                                                                       |
-#| Lanre's domain name blacklist                                                                                |
-#+==============================================================================================================+
-#| DESCRIPTION:                                                                                                 |
-#| Blocks domains that serve ads, malware, analytics, trackers, NSFW content...                                 |
-#+==============================================================================================================+
-#| VERSION:                                                                                                     |
-#| 2026.10.14.0058                                                                                              |
-#+==============================================================================================================+
-#| SYNTAX:                                                                                                      |
-#| Domains (wildcards)                                                                                          |
+#| This file is part of Filter: <https://codeberg.org/Lanre/Filter/>.                                           |
 #+==============================================================================================================+
 #| MAINTAINER:                                                                                                  |
 #| Kolade Ayomide                                                                                               |
 #+==============================================================================================================+
-#| SOURCE:                                                                                                      |
-#| https://codeberg.org/Lanre/Filter/src/branch/master/BlockedDomains.txt                                       |
-#+==============================================================================================================+
 #| LICENSE:                                                                                                     |
 #| GPL-3.0-or-later.                                                                                            |
+#+==============================================================================================================+
+#| LAST UPDATE:                                                                                                 |
+#| 2026-10-15 10:48 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -45218,6 +45208,7 @@
 *.cbrchanle.com
 *.cbro.win
 *.cbtcswap.com
+*.cc.cc
 *.cc.perditbastard.com
 *.cc.surinamcupless.com
 *.cc.sys.miui.com
@@ -66918,6 +66909,7 @@
 *.cu-tv.co.uk
 *.cu.awaiterovey.com
 *.cu.bepityetheric.com
+*.cu.cc
 *.cu.ma
 *.cu.pycniumalamort.com
 *.cu.santirbecurse.com
@@ -71452,6 +71444,7 @@
 *.dainikhelp.com
 *.dainmex.com
 *.dainouluph.net
+*.daintilyrare.com
 *.dainty-salmiakki-72a152.netlify.app
 *.daintylittlesecretspermanentjewelry.com
 *.daintynotice.com
@@ -246250,6 +246243,7 @@
 *.sentry.gitcode.com
 *.sentry.investbamboo.dev
 *.sentry.io
+*.sentry.noones.com
 *.sentry.opayweb.com
 *.sentry.pay.xiaomi.com
 *.sentry.rumble.work
