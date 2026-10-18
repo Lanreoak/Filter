@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-16 06:46 UTC.                                                                                        |
+#| 2026-10-18 08:46 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -44028,6 +44028,7 @@
 *.browsiprod.com
 *.browsobsolete.com
 *.browswimminglucidly.com
+*.brrindeed.com
 *.brs.bi09aso-yo.xyz
 *.brs.vacat81-best.tokyo
 *.brsohioattorneys.com
@@ -63526,6 +63527,7 @@
 *.courses.frp-vessel.com
 *.coursestiffenjealous.com
 *.coursewimplongitude.com
+*.coursiv.io
 *.courtagefrei.de
 *.courtcowardly.com
 *.courteneycoxbiography.blogspot.com
@@ -216540,6 +216542,7 @@
 *.neverthelessdamagingmakes.com
 *.neverthelessdepression.com
 *.neverthelessprovisionalsuspension.com
+*.neverveto.com
 *.neves.com.pl
 *.nevest.net
 *.nevhangunduz.biz
@@ -252002,6 +252005,7 @@
 *.similarlyperjury.com
 *.similarlyrelicrecovery.com
 *.similarmarriage.com
+*.similaroof.com
 *.similarphotocleaner.com
 *.similarpresence.com
 *.similarsabine.com
