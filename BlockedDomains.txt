@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-18 08:46 UTC.                                                                                        |
+#| 2026-10-22 05:34 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -21322,6 +21322,7 @@
 *.aboardkettle.com
 *.aboardlevel.com
 *.aboardstepbugs.com
+*.aboardyahoo.com
 *.aboarea.com
 *.abochro.com
 *.abode-dashboard-media.s3.ap-south-1.amazonaws.com
@@ -25875,6 +25876,7 @@
 *.ads.adfox.ru
 *.ads.beta.roku.com
 *.ads.bing.com
+*.ads.bloomberg.com
 *.ads.cc
 *.ads.cloud.huawei.com
 *.ads.dailymail.co.uk
@@ -89697,6 +89699,7 @@
 *.evenuewasadi.xyz
 *.evenussspl.com
 *.evenweb.com
+*.evenyippee.com
 *.evenyumbroadlywitharmoire.com
 *.evenyw.xyz
 *.eveo.com
@@ -93116,6 +93119,7 @@
 *.factoryvideosinc.com
 *.factoryvideostheater.com
 *.factosphere.com
+*.factotum196p963.m-w.com
 *.factquicker.com
 *.facts-on-plastic312.blogspot.com
 *.factsaboutmumps.com
@@ -141436,7 +141440,6 @@
 *.iab.mk
 *.iab.net
 *.iabargentina.com.ar
-*.iabeurope.eu
 *.iabgniy.cc
 *.iabgqd.cn
 *.iabmap.evidon.com
@@ -279867,6 +279870,7 @@
 *.thatmarketingagency.sg
 *.thatmarketingguy.sg
 *.thatmonkeybites3.com
+*.thatopenly.com
 *.thatparkplace.com
 *.thatrealatt.weebly.com
 *.thats.im
@@ -290082,6 +290086,7 @@
 *.tracking.actualidad.es
 *.tracking.americas.business.samsung.com
 *.tracking.apac.business.samsung.com
+*.tracking.bloomberg.com
 *.tracking.donnemagazine.it
 *.tracking.eu.miui.com
 *.tracking.europe.business.samsung.com
@@ -304294,6 +304299,8 @@
 *.vanieroti.blogspot.com
 *.vanilin-separation.com
 *.vanilla-japan.net
+*.vanilla.futurecdn.net
+*.vanilla.tools
 *.vanilla1forums.gb.net
 *.vanillaactive.com
 *.vanillaandcream.com
