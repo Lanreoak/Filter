@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-22 05:34 UTC.                                                                                        |
+#| 2026-10-22 06:07 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -24997,6 +24997,7 @@
 *.admaji.com
 *.admamsterdam.net
 *.admamsterdam.org
+*.adman.es
 *.adman.gr
 *.adman.otenet.gr
 *.adman.se
@@ -25323,7 +25324,6 @@
 *.adnext.pl
 *.adnexus.net
 *.adngin.com
-*.adngin.outbrain.com
 *.adnico.jp
 *.adnigma.com
 *.adnimation.com
@@ -26645,6 +26645,7 @@
 *.adutucixukuz.blogspot.com
 *.aduu.cn
 *.adux.com
+*.adux.io
 *.aduxwrk.xyz
 *.aduzz.com
 *.adv-adserver.com
@@ -30839,6 +30840,7 @@
 *.alaza.co
 *.alazarsart.com
 *.alazarswomen.com
+*.alb.reddit.com
 *.alba-marketing.hr
 *.albakh.ru
 *.albamargroup.com
@@ -32167,7 +32169,6 @@
 *.alldayallinone.com
 *.alldaycheats.com
 *.alldayhosting.com
-*.alldcs.outbrain.com
 *.alldeepfake.com
 *.alldente.de
 *.alldesktopentertainment.com
@@ -34860,7 +34861,6 @@
 *.amelatrina.com
 *.ameli-assrance.cba.pl
 *.amelia-james.com
-*.amelia.outbrain.com
 *.ameliaandananisghettogaggers.com
 *.ameliaclaireblog.com
 *.ameliadire.com
@@ -35585,14 +35585,11 @@
 *.amplifiedresults.com
 *.amplifinder.biz
 *.amplifoninternal.com
-*.amplify-imp.outbrain.com
 *.amplify.ai
 *.amplify.ng
-*.amplify.outbrain.com
 *.amplifyapp.com
 *.amplifyinteractions.com
 *.amplifymoot.com
-*.amplifypixel.outbrain.com
 *.amplifysocialmedia.co
 *.amplifyxaudio.com
 *.amplimed.com.br
@@ -35611,7 +35608,6 @@
 *.amplusagency.com
 *.amplusmarketing.com
 *.amplyxpharma.com
-*.ampm.outbrain.com
 *.ampmarketinginc.com
 *.ampmremotesupport.com
 *.ampmsearch.com
@@ -40429,6 +40425,7 @@
 *.audiencegarret.com
 *.audienceinsights.net
 *.audiencerun.com
+*.audiencesolutions.com
 *.audienciad.com
 *.audiensi.com
 *.audiindex.com
@@ -41492,6 +41489,7 @@
 *.basilfish.com
 *.basiliv.net
 *.basinhomosexualprepare.com
+*.basis.net
 *.basketballbelieve.com
 *.basketballshameless.com
 *.basketballstars.app
@@ -41857,6 +41855,7 @@
 *.beesparliament.com
 *.beespoultry.com
 *.beestark.com
+*.beeswax.io
 *.beetledriest.cyou
 *.beetleend.com
 *.beetlestaircaselobster.com
@@ -42510,8 +42509,10 @@
 *.bidscape.it
 *.bidscraper.com
 *.bidster.net
+*.bidswitch.com
 *.bidswitch.net
 *.bidsxchange.com
+*.bidtellect.com
 *.bidtheatre.com
 *.bidtimize.com
 *.bidv.me
@@ -45042,6 +45043,7 @@
 *.captainbicycle.com
 *.captainsuccessornoisy.com
 *.captchafine.live
+*.captify.com
 *.captionconjecture.com
 *.captivatepinedisappointment.com
 *.captivatingcanyon.com
@@ -50123,8 +50125,6 @@
 *.chi-jp.net
 *.chi-photography.com
 *.chi-yo-1807chiyo.com
-*.chi.outbrain.com
-*.chi2only.outbrain.com
 *.chiacchiere.org
 *.chiahuiming.com
 *.chiakikuriyamanaked.blogspot.com
@@ -54170,7 +54170,6 @@
 *.clientlog.music.163.com
 *.clientlog3.music.163.com
 *.clientmetrics-pa.googleapis.com
-*.clientmetrics.outbrain.com
 *.clients-access.com
 *.clients-cdnnow.ru
 *.clients-support.fr
@@ -60614,6 +60613,7 @@
 *.connect4webdesign.com
 *.connect5364.com
 *.connecta.si
+*.connectad.com
 *.connectad.io
 *.connectadrealtime.com
 *.connectaserver.de
@@ -78172,7 +78172,6 @@
 *.developedse.info
 *.developer-link.com
 *.developer.kuveytturk.com.tr
-*.developer.outbrain.com
 *.developer.team1global.com.au
 *.developercoherentbaseball.com
 *.developerdotstar.com
@@ -80249,6 +80248,7 @@
 *.digitalasesores.pe
 *.digitalassetsfactory.com
 *.digitalaudience.io
+*.digitalaudience.nl
 *.digitalauthorspotlight.blogspot.com
 *.digitalbarn.tv
 *.digitalbarographs.com
@@ -81631,7 +81631,6 @@
 *.discover-fantasy.net
 *.discover-path.com
 *.discover-tech.io
-*.discover.outbrain.com
 *.discoverbdsm.com
 *.discoverbdsmslavetraining.com
 *.discoverbooth.com
@@ -83732,7 +83731,6 @@
 *.doctorteen.com
 *.doctorvideos.net
 *.doctorvj.com
-*.doctorwho.outbrain.com
 *.doctorww.com
 *.doctossimo.fr
 *.doctrinekettleworsening.com
@@ -86611,7 +86609,6 @@
 *.dr.bensheacling.com
 *.dr.deemsunways.com
 *.dr.ejoorep.com
-*.dr.outbrain.com
 *.dr.serenadislive.com
 *.dr.soso.com
 *.dr0.biz
@@ -87182,6 +87179,7 @@
 *.dynasty.com.vn
 *.dynastyaccents.com
 *.dynastypilldocumentation.com
+*.dynata.com
 *.dynatrace.com
 *.dyncdn.me
 *.dynpaa.com
@@ -88196,6 +88194,7 @@
 *.emlsend.com
 *.emmartsmall.com
 *.emmedia-asia.com
+*.emodo.com
 *.emojiisland.com
 *.emojk.shlningdates.net
 *.emonduplajifreefile.monster
@@ -88576,6 +88575,7 @@
 *.epom.com
 *.epotok.com
 *.epreswsentativ.com
+*.epsilon.com
 *.epsilon.financial
 *.eptwm.com
 *.epu.sh
@@ -88598,6 +88598,7 @@
 *.equalitywouldbrew.com
 *.equallyobviouslint.com
 *.equation-of-happiness.com
+*.equativ.com
 *.equatorspitefulbilliards.com
 *.equatorstayslang.com
 *.equilibriumfestive.com
@@ -89606,7 +89607,6 @@
 *.eventllys.tibet.org
 *.eventlog.inspsearchapi.com
 *.eventlog.jackpot.de
-*.eventlog.outbrain.com
 *.eventlq2021.com
 *.eventlqvn.com
 *.eventlucky-spinff8bk8.infoxyz1.my.id
@@ -102011,7 +102011,6 @@
 *.fliedridgin.com
 *.fliegender-lotusbaum-bdsm-kaufen.pages.dev
 *.flierabaculi.com
-*.flight-manager.outbrain.com
 *.flight-school-europe.com
 *.flight-wego.com
 *.flight.beehiiv.net
@@ -112522,7 +112521,6 @@
 *.gateimmenselyprolific.com
 *.gateio.com.mx
 *.gateiq.net
-*.gatekeeper.outbrain.com
 *.gateperfectly.com
 *.gatepetro.com
 *.gatesleeds.com
@@ -144344,7 +144342,6 @@
 *.images.it.business.samsung.com
 *.images.netcomvad.com
 *.images.newsx.cc
-*.images.outbrain.com
 *.images.partnersupport.samsung.com
 *.images.people2people.com
 *.images.revtrax.com
@@ -145048,7 +145045,6 @@
 *.imp.korea.com
 *.imp.laget.se
 *.imp.mgronline.com
-*.imp.outbrain.com
 *.imp.pvnsolutions.com
 *.imp.xmax.jp
 *.imp.zdnet.com.cn
@@ -148398,7 +148394,6 @@
 *.inside.baidu.com
 *.inside.bitcomet.com
 *.inside.chat
-*.inside.outbrain.com
 *.inside3d.com
 *.insideall.com
 *.insideconnectionsprinting.com
@@ -152302,7 +152297,6 @@
 *.itstore.my
 *.itstuffnews.com
 *.itsumo24.ru
-*.itsupport.outbrain.com
 *.itsvfputpvsqnb.com
 *.itswabluon.com
 *.itswebcams.com
@@ -171974,6 +171968,7 @@
 *.lamarinaswingers.com
 *.lamarinerecute.fr
 *.lamarisoluta.blogspot.com
+*.lamarkmedia.com
 *.lamarq.com
 *.lamartinaparis.fr
 *.lambangcap3giare.net
@@ -177505,7 +177500,6 @@
 *.librodecata.com
 *.librosbenjamin.com
 *.librprograms.xyz
-*.libs.outbrain.com
 *.libs.tvmao.cn
 *.libsolutions.net
 *.libstat.com
@@ -182581,7 +182575,6 @@
 *.log-in-de-pos-tb-ankde-validation-de.nicolaubertran.com
 *.log-in-home-pl-panel-id6423.servidoriespmercedes.net
 *.log-in-naz-wa-pl-pane-lo.asesorescantabria.es
-*.log-ird.outbrain.com
 *.log-kienthucnet.epicdn.me
 *.log-kienthucnet.zadn.vn
 *.log-lb.skyperfectv.co.jp
@@ -185321,7 +185314,6 @@
 *.lp.matchtobies.com
 *.lp.mkt-email.samsungsds.com
 *.lp.optionsxo.com
-*.lp.outbrain.com
 *.lp.pactsnodical.com
 *.lp.sa-baba.co.il
 *.lp.shoopadoo.com
@@ -192094,7 +192086,6 @@
 *.marketing.net.brillen.de
 *.marketing.nyi.net
 *.marketing.osijek031.com
-*.marketing.outbrain.com
 *.marketing.services.apple
 *.marketing.turkiyefinans.com.tr
 *.marketing.xineurope.com
@@ -194652,7 +194643,6 @@
 *.mcdote.com
 *.mcdougallduval.com
 *.mcdowelljewett.com
-*.mcdp.outbrain.com
 *.mcdpartners.com
 *.mcdreamconcept.ng
 *.mcdynamicart2.blogspot.com
@@ -200954,6 +200944,7 @@
 *.miputesmisoumises.blogspot.com
 *.mipview.com
 *.mipwm.com
+*.miq.com
 *.miqaqbpu.com
 *.miqdad.net
 *.miqiks.com
@@ -208962,7 +208953,6 @@
 *.mv-wallern-pamhagen.at
 *.mv.geishastending.com
 *.mv.gomartintruso.com
-*.mv.outbrain.com
 *.mv.palliondout.com
 *.mv.semihotspece.com
 *.mv.yuitvr.com
@@ -209445,7 +209435,6 @@
 *.my.mambasscious.com
 *.my.mspyonline.com
 *.my.nativeforms.com
-*.my.outbrain.com
 *.my.putlocker.to
 *.my.sharnytacker.com
 *.my.snoopza.com
@@ -212444,7 +212433,6 @@
 *.nahro.com
 *.nahsun.blogspot.com
 *.nahtizi.ru
-*.nai.outbrain.com
 *.naiaresidences.com
 *.naicoapt.com
 *.naiduter-online.preview-domain.com
@@ -217784,6 +217772,7 @@
 *.nextproconstruction.com
 *.nextrelative.com
 *.nextright.co
+*.nextroll.com
 *.nextscoring.com
 *.nextstat.com
 *.nextstep210.com
@@ -217821,6 +217810,7 @@
 *.nexx.cloud
 *.nexx360.io
 *.nexxacorporates.com
+*.nexxen.com
 *.nexxt.cm
 *.nexxtech.fr
 *.nexxtv-events.servicebus.windows.net
@@ -224684,7 +224674,6 @@
 *.ny.foonerne.com
 *.ny.junctlyamalaka.com
 *.ny.kayasthsercom.com
-*.ny.outbrain.com
 *.ny.sneapacoma.com
 *.nya2.com
 *.nya5.com
@@ -224720,7 +224709,6 @@
 *.nycdentalimplantscenter.com
 *.nycgirls.xyz
 *.nycguys.com
-*.nychi2.outbrain.com
 *.nychocolatemodels.com
 *.nyckeypass.app
 *.nyckickcoronavirusass.com
@@ -226086,7 +226074,6 @@
 *.odatomarketing.com
 *.odawaaas.de
 *.odayango.com
-*.odb.outbrain.com
 *.odbierz-bony.ovp.pl
 *.odbierzdarmowedoladowanie.wordpress.com
 *.odbierzkod.pl
@@ -232531,6 +232518,7 @@
 *.osdeusesmortos.blogspot.com
 *.osdkjdsfhd.com
 *.osdncoligjzi.com
+*.osds.com
 *.osdsoft.com
 *.oseanwave.mightcode.com
 *.osegredodoscortes.com.br
@@ -233334,6 +233322,7 @@
 *.outboundadvantage.com
 *.outboundlink.me
 *.outboxbd.com
+*.outbrain.com
 *.outbrain.org
 *.outbrainimg.com
 *.outbraixenr.com
@@ -233530,7 +233519,6 @@
 *.outlookyamsday.weebly.com
 *.outlool0fkdropqboxbackupcinadsboxpdf.weebly.com
 *.outloomanagement.weebly.com
-*.outloud.outbrain.com
 *.outloudvisuals.com
 *.outlpok.fr
 *.outlukmailupdating.netlify.app
@@ -235256,7 +235244,6 @@
 *.paicheerouz.net
 *.paicosoftware.com
 *.paid-to-promote.net
-*.paid.outbrain.com
 *.paid4.link
 *.paid4link.com
 *.paid4link.net
@@ -239581,6 +239568,7 @@
 *.permittedpolity.com
 *.permittedrearstub.com
 *.permitwarmer.com
+*.permodo.com
 *.permutive.app
 *.permutive.com
 *.perpetrateabsolute.com
@@ -241959,6 +241947,7 @@
 *.pulseadnetwork.com
 *.pulsemgr.com
 *.pulseonclick.com
+*.pulsepoint.com
 *.pultosteduardo.com
 *.pulverizefighting.com
 *.puma44.vn
@@ -243774,6 +243763,7 @@
 *.rememberdiscussion.com
 *.remembergirl.com
 *.rememberroute.com
+*.remerge.com
 *.reminders-infraction-account.netlify.app
 *.remindripprecaution.com
 *.remindwage.com
@@ -245933,6 +245923,7 @@
 *.scooterdearlyshoes.com
 *.scootersupplies.com
 *.scootloor.com
+*.scope3.com
 *.scopemarkets.com
 *.scorchads.com
 *.scorchobservedsow.com
@@ -246794,6 +246785,7 @@
 *.seed2tag.com
 *.seedlingneurotic.com
 *.seedscissors.com
+*.seedtag.ai
 *.seedtag.com
 *.seehewasde.org
 *.seehuseveeps.com
@@ -246890,6 +246882,7 @@
 *.seltlacks.com
 *.selwrite.com
 *.semantiqo.com
+*.semasio.com
 *.semasio.net
 *.sementfannell.com
 *.semi87.com
@@ -251458,6 +251451,7 @@
 *.sifpos.com
 *.sift.co
 *.sift.co.uk
+*.siftmedia.com
 *.siftpedestrianclown.com
 *.sifuglie.com
 *.sifugu.cn
@@ -252311,7 +252305,6 @@
 *.sims4skins.blogspot.com
 *.simschool.com
 *.simsekmetal.com
-*.simsite.outbrain.com
 *.simsolocphat.net
 *.simsus.de
 *.simtorrents.com
@@ -253888,6 +253881,7 @@
 *.skim.pornproxy.app
 *.skim.yt
 *.skimaniya.ru
+*.skimbit.com
 *.skimcams.com
 *.skimemberaol.weebly.com
 *.skimpycams.com
@@ -256964,7 +256958,6 @@
 *.snoopstack.org
 *.snoopundesirable.com
 *.snoopy-sklep.pl
-*.snoopytool.outbrain.com
 *.snooze.de
 *.snoozeminidachshundaustralia.com
 *.snoozesleuths.com
@@ -261112,9 +261105,7 @@
 *.sphcams.net
 *.sphera.lv
 *.spheralfreres.com
-*.sphere-dev.outbrain.com
 *.sphere.com
-*.sphere.outbrain.com
 *.spheredkapas.com
 *.sphereup.com
 *.spherical-brilliant.com
@@ -263380,7 +263371,6 @@
 *.staffingsouls.com
 *.stafforddrivertraining.org
 *.staffordforest.com
-*.staffpicks.outbrain.com
 *.staffsolut.nichost.ru
 *.stafina.over-blog.com
 *.stagathas.net
@@ -264057,7 +264047,6 @@
 *.starzcaptioncontests.blogspot.com
 *.starzfilm.com
 *.starzhunter.com
-*.stas.outbrain.com
 *.stascdnuuar.com
 *.stash-to-treasure.net
 *.stash.by
@@ -264225,7 +264214,6 @@
 *.static.zongheng.com
 *.static1.f.itc.cn
 *.static1.searchbox.baidu.com
-*.static2.outbrain.com
 *.static4.emoticonize.com
 *.staticad.thethao247.vn
 *.staticadm.leju.sina.com.cn
@@ -265859,7 +265847,6 @@
 *.storage-shelf.com
 *.storage-svc.com
 *.storage.mcwnow.co
-*.storage.outbrain.com
 *.storage.softure.com
 *.storageimagedisplay.com
 *.storagelassitudeblend.com
@@ -267123,6 +267110,7 @@
 *.stroeerdigitalmedia.de
 *.stroeerdp.de
 *.stroeerws.de
+*.stroer.com
 *.strogino-expo.ru
 *.strohwitwen.de
 *.stroimeh.ru
@@ -267688,7 +267676,6 @@
 *.styledeluxe.com
 *.styledrops.hu
 *.stylegift.co.uk
-*.styleguide.outbrain.com
 *.stylehaq.com
 *.styleiconbd.com
 *.stylelabs.ca
@@ -267901,6 +267888,7 @@
 *.sublimanal.com
 *.sublimatransfer.com
 *.sublime-rencontre.com
+*.sublimead.com
 *.sublimecam.com
 *.sublimecamera.com
 *.sublimecommunications.com
@@ -272350,7 +272338,6 @@
 *.sync.euserv.cloud
 *.sync.getpublica.com
 *.sync.opendsp.ru
-*.sync.outbrain.com
 *.sync.programmatica.com
 *.sync.pulseradius.com
 *.sync.quantumdex.io
@@ -272472,6 +272459,7 @@
 *.synspad.web.app
 *.syntaxaboriginalsaxophone.com
 *.syntaxtruckspoons.com
+*.syntech.com
 *.syntechsys.com
 *.syntelex.com
 *.syntellect.co.uk
@@ -274202,7 +274190,6 @@
 *.tampoprintuae.com
 *.tamprc.com
 *.tampurunrig.com
-*.tams.outbrain.com
 *.tamsart2011.blogspot.com
 *.tamsin.info
 *.tamsu9x.com
@@ -278563,6 +278550,7 @@
 *.ternikol-website.preview-domain.com
 *.terningpail.com
 *.ternity.net
+*.teroa.com
 *.terolink.com.uy
 *.terpay.net
 *.terpenosclub.org
@@ -289852,7 +289840,6 @@
 *.tr.mobilciyiz.net
 *.tr.n2.hk
 *.tr.namu.wiki
-*.tr.outbrain.com
 *.tr.pitapatcalloo.com
 *.tr.project-ad.jp
 *.tr.samoresim.ru
@@ -290443,7 +290430,6 @@
 *.traffic.hyteck.de
 *.traffic.marketbiz.net
 *.traffic.name
-*.traffic.outbrain.com
 *.traffic.pink
 *.traffic.ru
 *.traffic.styria.hr
@@ -295459,7 +295445,6 @@
 *.tuvenganza.com
 *.tuvergon.blogspot.com
 *.tuveterinariaencasa.com
-*.tuvia.outbrain.com
 *.tuvidaprdigital.com
 *.tuvids.com
 *.tuvixr.xyz
@@ -296630,7 +296615,6 @@
 *.u.meizu.com
 *.u.o0bc.com
 *.u.oppomobile.com
-*.u.outbrain.com
 *.u.piii.net
 *.u.qxen.com
 *.u.sl.iciba.com
@@ -304565,7 +304549,6 @@
 *.vast.filmnet.ir
 *.vast1.aniview.com
 *.vasta-images-books.blogspot.com
-*.vastcdn.outbrain.com
 *.vastcountry.blogspot.com
 *.vastdxi.com
 *.vasteeds.net
@@ -305301,6 +305284,7 @@
 *.vdw6.cc
 *.vdwgj.blogspot.fi
 *.vdwytwpcu.com
+*.vdx.tv
 *.vdxh.com
 *.vdzossvc.com
 *.vdztnaas.page.link
@@ -307532,7 +307516,6 @@
 *.videoad.cz
 *.videoadapt.nl
 *.videoadblockerpro.com
-*.videoadextradata.outbrain.com
 *.videoads-cloud.rovio.com
 *.videoadstech.org
 *.videoamatoriale.blogspot.com
@@ -307670,7 +307653,6 @@
 *.videoeroticogratis.com
 *.videoerotika.com
 *.videoesquelas.com
-*.videoevents.outbrain.com
 *.videoexhib.com
 *.videoexphoto.com
 *.videofaceb0okplus.tumblr.com
@@ -310295,6 +310277,7 @@
 *.virtuallyprotestantamplitude.com
 *.virtuallythanksgivinganchovy.com
 *.virtualmate.com
+*.virtualminds.com
 *.virtualmodelschool.com
 *.virtualnet.co.uk
 *.virtualoplossing.com
@@ -319136,7 +319119,6 @@
 *.wess.info
 *.wessamoptical.com
 *.west-tv.dp.ua
-*.west.bidtellect.com
 *.west.co.nz
 *.west.indianmedicalsupplies.org
 *.west2ndmarketingsolutions.com
@@ -320781,14 +320763,12 @@
 *.widgetbucks.com
 *.widgetinstall.com
 *.widgetly.com
-*.widgetmonitor.outbrain.com
 *.widgetpack.com
 *.widgets.business.com
 *.widgets.cam-content.com
 *.widgets.informars.com
 *.widgets.legalmonster.com
 *.widgets.mywai.de
-*.widgets.outbrain.com
 *.widgets.pinterest.com
 *.widgets.progrids.com
 *.widgets.recruitology.com
@@ -322308,7 +322288,6 @@
 *.wiyun.com
 *.wiyyognaf4gni5gapuxfzy7izirez42d7vly2gjyx3r5zfi2tnsvxcad.onion.ws
 *.wiz-s.jp
-*.wiz.outbrain.com
 *.wiz69.com
 *.wizaly.com
 *.wizard101-crowngenerator.com
@@ -324047,7 +324026,6 @@
 *.wpad.software
 *.wpad.trade
 *.wpadkowo.pl
-*.wpadmin.outbrain.com
 *.wpadmngr.com
 *.wpagoravideo.com
 *.wparab10.blogspot.com
@@ -330912,6 +330890,7 @@
 *.yahoo.president-post20020001.workers.dev
 *.yahoo.processingmail.workers.dev
 *.yahoo1.beareyes.com.cn
+*.yahooadvertising.com
 *.yahoobeauty.com
 *.yahoocom.ph
 *.yahooconnectatt.weebly.com
@@ -335789,7 +335768,6 @@
 *.zelrasty.net
 *.zelslonik.info
 *.zelziu.com
-*.zem-us-west.outbrain.com
 *.zemanife.mfs.gg
 *.zemanihunter.com
 *.zemanresort.com
