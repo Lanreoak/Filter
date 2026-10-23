@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-22 06:07 UTC.                                                                                        |
+#| 2026-10-23 11:33 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -47205,6 +47205,7 @@
 *.certaintysniffed.com
 *.certaintystabilize.link
 *.certaintyurnincur.com
+*.certainwing.com
 *.certcapture.com
 *.certenity.com
 *.certhis.us
@@ -63836,6 +63837,7 @@
 *.coyotebondage.com
 *.coyotelite.de
 *.coyotelovesyou.com
+*.coyoteshell.com
 *.coyotesnaturalmedicine.com
 *.coyotevadio.com
 *.coyoxo6172.wixsite.com
@@ -72741,6 +72743,7 @@
 *.darkplustv.com
 *.darkqx.com
 *.darkreachcash.com
+*.darkreader.org
 *.darkrealmschat.com
 *.darkrebel.net
 *.darkreklam.com
@@ -289475,6 +289478,7 @@
 *.tovlks.com
 *.towa-digital.com
 *.towantacit.cyou
+*.towardmould.com
 *.towardsbrilliance.com
 *.towardsdevelopment.blogspot.com
 *.towardsflourextremely.com
@@ -300677,6 +300681,7 @@
 *.upwaftingp.com
 *.upwalma.com
 *.upwardcall.net
+*.upwardlywell.com
 *.upwardsdecreasecommitment.com
 *.upwardunderground.com
 *.upwave.com
