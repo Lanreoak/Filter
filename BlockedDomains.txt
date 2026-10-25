@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-23 11:33 UTC.                                                                                        |
+#| 2026-10-25 09:42 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -35755,6 +35755,7 @@
 *.amused-ruin.com
 *.amusedbucket.com
 *.amusedigital.com
+*.amusedradish.com
 *.amuseer.com
 *.amusementchillyforce.com
 *.amusementmorning.com
@@ -41147,6 +41148,7 @@
 *.badgerbutcher.com
 *.badgerchance.com
 *.badgerjeff.com
+*.badgertulip.com
 *.badgevolcano.com
 *.badjocks.com
 *.badlandlispyippee.com
@@ -87964,6 +87966,7 @@
 *.elegant-complex.com
 *.elegant-most.com
 *.elegantboulevard.com
+*.elegantcone.com
 *.elegantdescription.com
 *.elegantimpose.com
 *.elegantsnore.com
@@ -164371,6 +164374,7 @@
 *.keengermany.de
 *.keenhype.netlify.app
 *.keenlingerintentional.com
+*.keennight.com
 *.keenquill.com
 *.keenshufflewondering.com
 *.keenspain.es
@@ -180617,6 +180621,7 @@
 *.lively-ocean-08147a210.3.azurestaticapps.net
 *.lively-pika-01e0d8vsq.netlify.app
 *.lively-wildflower-875e.rabahebedgua.workers.dev
+*.livelycanoe.com
 *.livelycdn.com
 *.livelycontributorvariations.com
 *.livelyimpact.com
@@ -243051,6 +243056,7 @@
 *.raincoatconfined.com
 *.raineyeshadowguilty.com
 *.rainierhealthnetworkcom.cshcontent.org
+*.rainstormbloom.com
 *.raintwig.com
 *.rainydirt.com
 *.rainyhand.com
@@ -261507,6 +261513,7 @@
 *.splendid-negotiation.com
 *.splendid-nipples.blogspot.com
 *.splendid-tie.com
+*.splendidaspen.com
 *.splendidbabes.com
 *.splendidcleanuplanentablelanentable.com
 *.splendiddates.net
@@ -300088,6 +300095,7 @@
 *.upbeat-wiles-e09237.netlify.app
 *.upbeat-wombat-lqwzr3.mystrikingly.com
 *.upbeatdualyahoo.com
+*.upbeatspring.com
 *.upbindsswythe.com
 *.upbitrade.com
 *.upbitv.com
@@ -326953,8 +326961,10 @@
 *.xd253.com
 *.xd51vd1y.xyz
 *.xd825.com
+*.xda-developer.com
 *.xdada.com
 *.xdadcrush.com
+*.xdadeveloper.com
 *.xdadevelopers.browsi.mobi
 *.xdadevelopers.com
 *.xdaigua.cn
@@ -336024,6 +336034,7 @@
 *.zeststack.com
 *.zesty-common-gerbera.glitch.me
 *.zesty.dev
+*.zestyalto.com
 *.zestycrime.com
 *.zestyfind.com
 *.zestyhorizon.com
