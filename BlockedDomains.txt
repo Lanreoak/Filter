@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-25 09:42 UTC.                                                                                        |
+#| 2026-10-27 20:04 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -69296,6 +69296,7 @@
 *.cyclistforgotten.com
 *.cyclocosmia.net
 *.cyclone42.com
+*.cyclonebamboo.com
 *.cyclonedieselpower.c13.hesecure.com
 *.cyclonedieselpower.com
 *.cyclophilit.com
@@ -87304,6 +87305,7 @@
 *.eagerlycupscaffolding.com
 *.eagernessprawn.com
 *.eagleapi.io
+*.eagleblossom.com
 *.eaglerockglobal.org
 *.eakelandorders.org
 *.ealeo.com
@@ -114810,6 +114812,7 @@
 *.getfreesperm.com
 *.getfreesteamgamesnow.com
 *.getfrenetic12.blogspot.com
+*.getfresh.dev
 *.getfresh298.com
 *.getfreshnews.com
 *.getfriskyaustralia.com
@@ -116280,8 +116283,10 @@
 *.gifted-khayyam.104-168-102-175.plesk.page
 *.gifted-load.com
 *.giftedbrevityinjured.com
+*.gifteddonut.com
 *.giftedglue.com
 *.giftedhazelsecond.com
+*.giftedlemon.com
 *.giftedman.net
 *.giftedpandora.blogspot.com
 *.giftedstylez.com
@@ -215083,6 +215088,7 @@
 *.neatstats.com
 *.neatstories.com
 *.neattube.com
+*.neatwheel.com
 *.neba3d.blogspot.com
 *.nebadu.com
 *.nebcconnectorforcanada.ca
@@ -244879,6 +244885,7 @@
 *.rseducationinin.com
 *.rsiasayangbunda-bekasi.com
 *.rsityexcellojapanelm.org
+*.rsms.me
 *.rsnogpgohyo.com
 *.rsonalrecomef.org
 *.rsonalskillsexkcerle.com
@@ -264301,6 +264308,7 @@
 *.stats-partner.trafficmanager.net
 *.stats.1d4.us
 *.stats.artixlinux.org
+*.stats.computer.com
 *.stats.dealerspike.com
 *.stats.gbdev.io
 *.stats.kde.org
