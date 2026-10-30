@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-27 20:04 UTC.                                                                                        |
+#| 2026-10-27 13:31 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -44181,6 +44181,7 @@
 *.bubblepower.com
 *.bubbly-funny.com
 *.bubbly-person.com
+*.bubblyharbor.com
 *.bubblyzucchini.com
 *.bubsauksuloufti.net
 *.bubtirazjs.com
@@ -116282,6 +116283,7 @@
 *.gifte.com
 *.gifted-khayyam.104-168-102-175.plesk.page
 *.gifted-load.com
+*.giftedbamboo.com
 *.giftedbrevityinjured.com
 *.gifteddonut.com
 *.giftedglue.com
@@ -168018,6 +168020,7 @@
 *.koala.mynestbox.co.uk
 *.koala.readyfive.io
 *.koalabranding.com
+*.koalaglade.com
 *.koalamensclub.com
 *.koalapropelas.com
 *.koalaswim.com
@@ -175892,6 +175895,7 @@
 *.leopardcares.org
 *.leoparddisappearcrumble.com
 *.leopardenhance.com
+*.leopardmoss.com
 *.leopardoilyteach.com
 *.leoplus.ca
 *.leopon.luckycasts.com
@@ -240387,6 +240391,7 @@
 *.pleasantexpressingstud.com
 *.pleasanthistorian.com
 *.pleasantinformation.com
+*.pleasantocean.com
 *.pleasantpump.com
 *.pleasedduckedunions.com
 *.pleasedexample.com
@@ -315867,6 +315872,7 @@
 *.waterdeliveryservicesite.com
 *.wateredifice.com
 *.waterfairy.xyz
+*.waterfallalder.com
 *.waterfallsmontana.com
 *.waterfallsofparadise.com
 *.waterfilter.in.ua
