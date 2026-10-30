@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-27 13:31 UTC.                                                                                        |
+#| 2026-10-30 14:19 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -45211,6 +45211,7 @@
 *.cashgzb.com
 *.cashibohs.digital
 *.cashlayer.com
+*.cashlelo.com
 *.cashmachines.biz
 *.cashmereabove.com
 *.cashspace.vn
@@ -75312,6 +75313,7 @@
 *.deedleindshiers.com
 *.deedoru.blogspot.com
 *.deedtampertease.com
+*.deedwaifpleas.org
 *.deeeparts.com
 *.deeeterig.blogspot.com
 *.deefaiza.com
@@ -104243,6 +104245,7 @@
 *.formationwallet.com
 *.formatldn.com
 *.formatmanuscript.com
+*.formatncdingco.org
 *.formattingcells.com
 *.formaua.com
 *.formayday.com
@@ -181177,6 +181180,7 @@
 *.ljilpvwf.page.link
 *.ljlabs.net
 *.ljlbzdqznogl.com
+*.ljline.com
 *.ljlofkhgfwarmi.com
 *.ljmzugo.cn
 *.ljnabfehacbym.com
@@ -211730,6 +211734,7 @@
 *.myvagina.com
 *.myvai.tech
 *.myvalue365.com
+*.myvccs.com
 *.myvegasnursery.com
 *.myvegrevillenow.com
 *.myvei.com
@@ -232324,6 +232329,7 @@
 *.orlowedonhisdhilt.info
 *.orlysbookstore.com
 *.ormanizeled.com
+*.ormatenqron.com
 *.ornage.fr
 *.ornahjafr.com
 *.ornalalo.com
@@ -238895,6 +238901,7 @@
 *.peacefullyclenchnoun.com
 *.peacefullyundergroundsubsided.com
 *.peacefullywalterdues.com
+*.peacefulmanta.com
 *.peacefulriverwalk.com
 *.peacefulshadowway.com
 *.peacelilyenterprise.com
@@ -244411,6 +244418,7 @@
 *.rm.riskilychous.com
 *.rm.scincusreeling.com
 *.rm.undoerdubbah.com
+*.rm358.com
 *.rmads.eu.msn.com
 *.rmads.msn.com
 *.rmahmighoogg.com
@@ -244584,6 +244592,7 @@
 *.robotgarages.com
 *.robspabah.com
 *.robustapplications.com
+*.robustbass.com
 *.robustbelieve.com
 *.robustpsychology.com
 *.robuxkhuyenmai.com
@@ -319058,6 +319067,7 @@
 *.werbzo.blogspot.com
 *.werdryesrf.webflow.io
 *.weredog.co.uk
+*.werefilledwit.org
 *.wereldparts.net
 *.werelovemeat-privat.blogspot.com
 *.werenecca.com
