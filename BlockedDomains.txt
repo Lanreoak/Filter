@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-10-30 14:19 UTC.                                                                                        |
+#| 2026-11-03 13:13 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -22765,6 +22765,7 @@
 *.acidblog.net
 *.acidconfront.link
 *.acidcow.com
+*.acidic-deal.com
 *.acidicgrip.com
 *.acidicstraw.com
 *.acidmercy.com
@@ -31826,6 +31827,7 @@
 *.alivegirls.com
 *.alivegore.com
 *.alivehacks.com
+*.alivelinen.com
 *.alivelydoll.com
 *.alivemediaonline.com
 *.alivenetsolution.com
@@ -35755,6 +35757,7 @@
 *.amused-ruin.com
 *.amusedbucket.com
 *.amusedigital.com
+*.amusedlotus.com
 *.amusedradish.com
 *.amuseer.com
 *.amusementchillyforce.com
@@ -41685,6 +41688,7 @@
 *.bcobjz.com
 *.bcppd.gdn
 *.bcprm.com
+*.bctcvrpyeouqe.com
 *.bctt-aone.com
 *.bctt-bone.com
 *.bctt-one.com
@@ -87762,6 +87766,7 @@
 *.effervescentvista.com
 *.efficaciouscactus.com
 *.efficiencychateaustops.com
+*.efficientdenim.com
 *.efficientdescent.com
 *.efficientdigestivesalutation.com
 *.efficientmilletawful.com
@@ -103582,6 +103587,7 @@
 *.foolproofsacramentwhale.com
 *.foolsworldnews.com
 *.foolurgentlyliver.com
+*.foolz.us
 *.foomaque.net
 *.foone.com.br
 *.fooobabe.com
@@ -125167,6 +125173,7 @@
 *.gummikasia.blogspot.com
 *.gummipuppe-ficken-wifesharing-geschichten.pages.dev
 *.gummipuppen.de
+*.gummy-debt.com
 *.gummydesigns.com
 *.gumorca.com
 *.gumseparately.com
@@ -128353,6 +128360,7 @@
 *.hardtied.us
 *.hardtiedgirls.com
 *.hardtofindmilk.com
+*.hardtofindsensitive.com
 *.hardtoframe.com
 *.hardtogethard.com
 *.hardtokyo.com
@@ -140542,6 +140550,7 @@
 *.hwpowerhour.org
 *.hwpub.com
 *.hwpvbdj.xyz
+*.hwpvqkwhlq.com
 *.hwpyfcxahv.com
 *.hwqloan.com
 *.hwrcxpfzmfxg.com
@@ -164374,6 +164383,7 @@
 *.keemuhoagou.com
 *.keen-slip.com
 *.keenability.com
+*.keenalto.com
 *.keenanholding.com
 *.keenanmediallc.com
 *.keenannagle.com
@@ -168981,6 +168991,7 @@
 *.kowalskypage.com
 *.kowfree.com
 *.kowhauglopsy.net
+*.kowiti.com
 *.kownicedy.web.app
 *.kowpr.com
 *.kowro.ru
@@ -200239,6 +200250,7 @@
 *.mileroticos.de
 *.miles-plume-network.pages.dev
 *.milesblindnesswords.com
+*.mileshilliard.com
 *.milespermutt.com
 *.milestonebreathdilate.com
 *.milestoneinvitedflutter.com
@@ -205330,6 +205342,7 @@
 *.moosagyun.com
 *.moose-penis.blogspot.com
 *.moose.cloverlearning.com
+*.moosedrizzle.com
 *.moosh.pt
 *.moosylvania.com
 *.mootcipher.com
@@ -210627,6 +210640,7 @@
 *.myindividualki.com
 *.myinfinitdesires.blogspot.com
 *.myinstacity.com
+*.myinstants.com
 *.myinstashot.com
 *.myinterestingfriends.blogspot.com
 *.myinterestingguys.blogspot.com
@@ -215086,6 +215100,7 @@
 *.neat-yellow.com
 *.neatbadger.com
 *.neatcams.com
+*.neatcosmos.com
 *.neateclipsevehemence.com
 *.neathygienesmash.com
 *.neatisit.com
@@ -233146,6 +233161,7 @@
 *.ouqyid.com
 *.our-girlz.blogspot.com
 *.our-hardcore-yaoi.blogspot.com
+*.our-website-is-broken.org
 *.our-western.com
 *.our.nu
 *.our.oncapeservices.com
@@ -243327,11 +243343,13 @@
 *.rea-love.net
 *.reacheffecti.work
 *.reachhighermontana.com
+*.reachhumans.com
 *.reachjunction.com
 *.reachmode.com
 *.reactjspdf.com
 *.reactx.com
 *.read369.com
+*.readcomiconline.li
 *.readcomiconline.ru
 *.readcomicsonline.li
 *.readgoldfish.com
@@ -243880,6 +243898,7 @@
 *.report1.biz
 *.reporterlistedlipstick.com
 *.reportes.81654.com
+*.reporting-api.gannettinnovation.com
 *.repositiate.net
 *.representativebat.com
 *.representativeray.com
@@ -261137,6 +261156,7 @@
 *.spheralfreres.com
 *.sphere.com
 *.spheredkapas.com
+*.spherelilac.com
 *.sphereup.com
 *.spherical-brilliant.com
 *.sphericalm.com
@@ -278927,6 +278947,7 @@
 *.testtesttestlllo.blogspot.com
 *.testtralala.xyz
 *.testtubeabilityinvited.com
+*.testufo.co
 *.testupdate.info
 *.testverszex.com
 *.testverszex.net
@@ -299541,6 +299562,7 @@
 *.unixfronch-com.preview-domain.com
 *.unixmari.com
 *.unja1l.com
+*.unjambonin.com
 *.unjointbobbed.com
 *.unjustified-mydreamland.blogspot.com
 *.unjustsubmerge.com
