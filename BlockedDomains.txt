@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-03 13:13 UTC.                                                                                        |
+#| 2026-11-05 09:06 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -43372,6 +43372,7 @@
 *.bokharavias.com
 *.bold-potential.com
 *.boldbars.com
+*.boldflax.com
 *.boldlydaisy.com
 *.boleto-uno.mx
 *.bolingbrooklocksmith.us
@@ -87771,6 +87772,7 @@
 *.efficientdigestivesalutation.com
 *.efficientmilletawful.com
 *.efficientorbit.co
+*.efficientwing.com
 *.effinfunny.com
 *.effluveputting.com
 *.efforlessefforlessadherence.com
@@ -123324,6 +123326,7 @@
 *.greentowercity.blogspot.com
 *.greentownohio.com
 *.greentoyland.com
+*.greentrafsa.com
 *.greentree.com.tw
 *.greentreeprofits.org
 *.greentriangle.biz
@@ -131164,6 +131167,7 @@
 *.helpful-web.com
 *.helpfulcloister.com
 *.helpfulcrowd.com
+*.helpfulmaple.com
 *.helpfulopposite.com
 *.helpgood.com
 *.helphomecare.at
@@ -264546,6 +264550,7 @@
 *.steadycdn.com
 *.steadycopper.com
 *.steadydonut.com
+*.steadyhelmet.com
 *.steadyrun.com
 *.steak.esti-host.com
 *.steakandbjday.com
