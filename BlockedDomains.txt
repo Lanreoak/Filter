@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-05 09:06 UTC.                                                                                        |
+#| 2026-11-08 11:17 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -25486,6 +25486,7 @@
 *.adorablelegs.com
 *.adorablenet.com
 *.adorableold.com
+*.adorableorchid.com
 *.adorableshot.com
 *.adorablesilentconfig.nhlasdkfj.repl.co
 *.adorabletoes.com
@@ -53256,6 +53257,7 @@
 *.classicdehydration.com
 *.classicdomme.com
 *.classiceat.com
+*.classicfern.com
 *.classicfires.co.za
 *.classicfun.ws
 *.classicgamer.com.mx
@@ -188916,6 +188918,7 @@
 *.magical1.over-blog.com
 *.magical2.over-blog.com
 *.magicalbending.com
+*.magicalblouse.com
 *.magicaldayinvitations.com
 *.magicalfairy.com
 *.magicalfeet.com
@@ -205347,6 +205350,7 @@
 *.moose-penis.blogspot.com
 *.moose.cloverlearning.com
 *.moosedrizzle.com
+*.mooseflower.com
 *.moosh.pt
 *.moosylvania.com
 *.mootcipher.com
@@ -243559,6 +243563,7 @@
 *.recyclehorridleading.com
 *.recycleplanshred.com
 *.recyclingbees.com
+*.red-bean.com
 *.red-dingo.com
 *.red-direct-n.com
 *.red-selection.com
@@ -301401,6 +301406,7 @@
 *.usefullyinheritdenying.com
 *.usefulpush.com
 *.usefulspeak.com
+*.usefulstream.com
 *.usefulwebtool.info
 *.usegetmarketings.com
 *.usegoahead.com
@@ -335691,6 +335697,7 @@
 *.zebra.helpspot.com
 *.zebrabet.com.au
 *.zebracams.com
+*.zebracave.com
 *.zebracheats.com
 *.zebracolor.fi
 *.zebradeluxe.com
