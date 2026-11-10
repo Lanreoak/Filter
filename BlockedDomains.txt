@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-08 11:17 UTC.                                                                                        |
+#| 2026-11-10 18:58 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -42119,6 +42119,7 @@
 *.bestaffaiirs.com
 *.bestafffaiir.com
 *.bestafffaiir.net
+*.bestangle.me
 *.bestanimegame.com
 *.bestaryua.com
 *.bestbitbank.co
@@ -43127,6 +43128,7 @@
 *.blueberrywaistcoat.com
 *.bluebirdac.com
 *.bluebirdbookings.com
+*.bluebytesoftware.com
 *.bluecava.com
 *.blued-sukien.com
 *.blued-vietnam.com
@@ -48462,6 +48464,7 @@
 *.charmingnubiles.com
 *.charmingplate.com
 *.charmingresumed.com
+*.charmingtiger.me
 *.charmingtits.com
 *.charminhodeboneca.blogspot.com
 *.charmisim.blogspot.com
@@ -65539,6 +65542,7 @@
 *.cricketcafe.us
 *.cricketkick.com
 *.cricketmasters.co.uk
+*.cricketridge.me
 *.cricketschips.blogspot.com
 *.cricketweb.net
 *.crickkhabar.com
@@ -73855,6 +73859,7 @@
 *.dawnsplace.us
 *.dawnsreadingnook.blogspot.com
 *.dawnsubs.blogspot.com
+*.dawnsunset.org
 *.dawnwellactress.blogspot.com
 *.dawnwellpicture.blogspot.com
 *.dawood01.ddns.net
@@ -107819,6 +107824,7 @@
 *.freshpics.com
 *.freshplum.com
 *.freshpops.net
+*.freshporch.info
 *.freshpov.com
 *.freshpresseddesign.com
 *.freshptv.com
@@ -109240,6 +109246,7 @@
 *.fun7777.com
 *.fun7778.com
 *.fun88.co.uk
+*.fun88.com
 *.fun881211.com
 *.fun88881.com
 *.fun889bet.com
@@ -257775,6 +257782,7 @@
 *.softboobs.net
 *.softboxik1.ru
 *.softboxtds.ru
+*.softbrass.com
 *.softbreezefield.com
 *.softbuklet3.ru
 *.softbuzz.net
