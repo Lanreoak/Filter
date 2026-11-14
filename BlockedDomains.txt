@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-10 18:58 UTC.                                                                                        |
+#| 2026-11-14 08:51 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -25906,6 +25906,7 @@
 *.ads.twitch.tv
 *.ads.us.tiktok.com
 *.ads.vk.com
+*.ads.x.com
 *.ads.x2lt.com
 *.ads01.com
 *.ads0pf.blogspot.com
@@ -31828,6 +31829,7 @@
 *.alivegirls.com
 *.alivegore.com
 *.alivehacks.com
+*.aliveharbor.info
 *.alivelinen.com
 *.alivelydoll.com
 *.alivemediaonline.com
@@ -44030,6 +44032,7 @@
 *.browser-api-vn.heytapmobile.com
 *.browser-api-za.heytapmobile.com
 *.browser-intake-datadoghq.com
+*.browser-intake-us3-datadoghq.com
 *.browser-sdk-fr.heytapmobile.com
 *.browser-sdk-in.heytapmobile.com
 *.browser-sdk-ru.heytapmobile.com
@@ -94013,6 +94016,7 @@
 *.fancylingerie.com.au
 *.fancylounge.com
 *.fancymeshop.com
+*.fancyotter.me
 *.fancypanties.blogspot.com
 *.fancyprize.net
 *.fancyrat.calebporzio.com
@@ -100329,6 +100333,7 @@
 *.finebeachwear.com
 *.finebonk.com
 *.finebookshop.com
+*.finebucket.info
 *.fineclicks.com
 *.finecurves.com
 *.finedellacalvizie.it
@@ -116305,6 +116310,7 @@
 *.gifted-load.com
 *.giftedbamboo.com
 *.giftedbrevityinjured.com
+*.giftedbuffet.tech
 *.gifteddonut.com
 *.giftedglue.com
 *.giftedhazelsecond.com
@@ -121959,6 +121965,7 @@
 *.gracefulmilk.com
 *.gracefulmom.com
 *.gracefulsock.com
+*.gracefulvalley.com
 *.gracehillision.com
 *.graceimmigration.ca
 *.graceinthedesert.org
@@ -123000,6 +123007,7 @@
 *.greatjoinpainrelief.com
 *.greatkcno.com
 *.greatking.freeddns.org
+*.greatkitten.biz
 *.greatkwbp.com
 *.greatleaguehoops.web.app
 *.greatlesson.com
@@ -145136,6 +145144,7 @@
 *.impartialreefham.com
 *.impartialsubjecttruthfully.com
 *.impartmedia.com
+*.impas.se
 *.impassableretainerexplained.com
 *.impassabletitanicjunction.com
 *.impassioned-beat.com
@@ -198692,6 +198701,7 @@
 *.metrics-logger.spot.im
 *.metrics.apple.com
 *.metrics.autodry.net
+*.metrics.beyondwords.io
 *.metrics.brightcove.com
 *.metrics.dt.dbankcloud.cn
 *.metrics.gocloudmaps.com
@@ -242627,6 +242637,7 @@
 *.quaggacoopt.com
 *.quahe-lienminh.ga
 *.quahowever.com
+*.quailtree.com
 *.quaint-repeat.com
 *.quaintanywhere.com
 *.quaintbitter.com
@@ -243786,6 +243797,7 @@
 *.reliablemiraculouscaleb.com
 *.reliablemore.com
 *.reliableorientdelirium.com
+*.reliableparrot.biz
 *.relict.media
 *.reliefcommunicatelabourer.com
 *.relievedclick.com
@@ -258042,6 +258054,7 @@
 *.soilenthusiasmshindig.com
 *.soilgnaw.com
 *.soillet.io
+*.soillilac.com
 *.soim.ro
 *.soimaspanko.blogspot.com
 *.soindiangirls.com
