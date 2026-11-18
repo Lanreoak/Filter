@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-14 21:09 UTC.                                                                                        |
+#| 2026-11-18 09:16 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -12959,12 +12959,15 @@
 *.4ccarservice.net
 *.4cchan.org
 *.4ccomunicacion.com
+*.4cdn.org
 *.4ce83dd618.1c497d51f2.com
 *.4celeb.net
 *.4chan-ads.org
 *.4chan.co
 *.4chan.com
+*.4chan.org
 *.4chan.tube
+*.4channel.org
 *.4chd.com
 *.4chqn.org
 *.4christ.org
@@ -53606,6 +53609,7 @@
 *.clearmydesk.com
 *.clearnetfab.net
 *.clearonclick.com
+*.clearparcel.info
 *.clearpasswords.com
 *.clearpointmarketing.com
 *.clearpointquebec.ca
@@ -56971,6 +56975,7 @@
 *.cms-stars.net
 *.cms.bosna-s.ba
 *.cms.facilitiessurvey.com
+*.cms.futurecdn.net
 *.cms.insviluppo.net
 *.cms.laifeng.com
 *.cms.lv
@@ -92782,6 +92787,7 @@
 *.fancyads.blogspot.com
 *.fancyafling.com
 *.fancyapi.com
+*.fancybagel.org
 *.fancycake.net
 *.fancycentral.com
 *.fancycheek.com
@@ -97659,6 +97665,7 @@
 *.fiduciariobajio.com.mx
 *.fiduciary-realty.com
 *.fidywuva.page.link
+*.fie.futurecdn.net
 *.fiehff.com
 *.field-6344.kaley1087.workers.dev
 *.field-friend.com
@@ -120744,6 +120751,7 @@
 *.graceful-normal.com
 *.graceful-operation.com
 *.graceful-tube.com
+*.gracefulbucket.com
 *.gracefulcoaching.net
 *.gracefullouisatemperature.com
 *.gracefulmilk.com
@@ -147831,7 +147839,6 @@
 *.intango.com
 *.intarget.net
 *.intbn.net
-*.intc.com
 *.intcams.com
 *.intcar.de
 *.intcardiac.org
@@ -169220,6 +169227,7 @@
 *.kwin866.com
 *.kwin966.com
 *.kwitsmoking.com
+*.kwizly.com
 *.kwizzu.com
 *.kwjfoeq.cn
 *.kwkkxztnjbr.com
@@ -213915,6 +213923,7 @@
 *.neatisit.com
 *.neatlif.com
 *.neatmovies.com
+*.neatpiano.com
 *.neats.gr
 *.neatsafety.com
 *.neatshade.com
@@ -223312,6 +223321,7 @@
 *.nvcrcf.com
 *.nvctraining.net
 *.nvdi.cn
+*.nvdia.com
 *.nvdigitalmarketing.com
 *.nvdsdj.weebly.com
 *.nvdvmm.meetinonline.com
@@ -241063,6 +241073,7 @@
 *.pyq6n.com
 *.pyramidshowery.com
 *.pyriticpremie.com
+*.pythia.futureplc.com
 *.pythonguides.com
 *.pyxiscablese.com
 *.pyyxk.com
@@ -242540,6 +242551,7 @@
 *.reikitherapy.net
 *.reimageplus.com
 *.reindaks.com
+*.reindeermaple.mobi
 *.reinforceburger.com
 *.reinsbird.com
 *.reisebuero-ullamohr.de
@@ -260376,6 +260388,7 @@
 *.splendiddates.net
 *.splendidedwin179292.lt.emlnk.com
 *.splendidlead.com
+*.splendidlinen.com
 *.splendidlooksofficialwigs.com
 *.splendidostrich.blogspot.com
 *.splendidsugar.com
@@ -288151,6 +288164,7 @@
 *.toucan.the-faithful.com
 *.toucandesign.net
 *.toucanjs.com
+*.toucanmaple.biz
 *.touch-agency.net
 *.touch-sh.blogspot.com
 *.touchads.com
@@ -289524,6 +289538,7 @@
 *.trailsendlodge.org
 *.trailsidesplurge.net
 *.trailsoftimbercreek.com
+*.trailwind.me
 *.traincaster.net
 *.traincdn.com
 *.traindevie.it
