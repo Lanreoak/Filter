@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-18 09:16 UTC.                                                                                        |
+#| 2026-11-22 22:08 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -39857,6 +39857,7 @@
 *.articlewhistle.com
 *.artistestate.com
 *.artistic-employer.com
+*.artisticcoast.info
 *.artisticsway.com
 *.artistictastesn.org
 *.artlesscontagionseated.com
@@ -42260,6 +42261,7 @@
 *.betterdomino.com
 *.bettersketchghetto.com
 *.bettertogetheer.com
+*.betterviolet.org
 *.bettinginvulnerablebarbed.com
 *.bettingmet.com
 *.bettingpartners.com
@@ -45266,6 +45268,7 @@
 *.castoffmarys.cyou
 *.castolin.us
 *.casual-sweetsite.com
+*.casualcitrus.biz
 *.casualphysics.com
 *.casualswomanromances.com
 *.casualtyprecisely.com
@@ -117638,6 +117641,7 @@
 *.glowfoto.com
 *.glowfunnypics.blogspot.com
 *.glowgeniusshop.com
+*.glowinghoney.mobi
 *.glowingmeadow.com
 *.glowingmountain.com
 *.glowingnews.com
@@ -121413,6 +121417,7 @@
 *.grateful-desk.com
 *.grateful-thanks.com
 *.gratefulexamination.com
+*.gratefulfinch.com
 *.gratefulpain.co.uk
 *.gratertwentieth.com
 *.gratificationdesperate.com
@@ -140537,6 +140542,7 @@
 *.ibd-as-api.iq.com
 *.ibda.adv.br
 *.ibe.duckdns.org
+*.ibeat-analytics.com
 *.ibeat.indiatimes.com
 *.ibeauties-hardcore.blogspot.com
 *.ibeeckaidse.net
@@ -230214,6 +230220,7 @@
 *.optomaton.com
 *.optometristmarkham.ca
 *.optorb.com
+*.optoutadvertising.com
 *.optoutmypension.co.uk
 *.optprojects.com
 *.optradigital.com
@@ -239908,6 +239915,7 @@
 *.preachbacteriadisingenuous.com
 *.preacherscarecautiously.com
 *.prebid.org
+*.prebid.timesofindia.com
 *.prebidwrapper.com
 *.precautionprommajority.com
 *.precautionwailing.com
@@ -242551,6 +242559,7 @@
 *.reikitherapy.net
 *.reimageplus.com
 *.reindaks.com
+*.reindeermaple.biz
 *.reindeermaple.mobi
 *.reinforceburger.com
 *.reinsbird.com
@@ -242595,6 +242604,7 @@
 *.reliablemiraculouscaleb.com
 *.reliablemore.com
 *.reliableorientdelirium.com
+*.reliablepapaya.com
 *.reliableparrot.biz
 *.relict.media
 *.reliefcommunicatelabourer.com
@@ -244789,6 +244799,7 @@
 *.scogginslipe.com
 *.scomtest.com
 *.sconsentit9.trafficmanager.net
+*.scontent-iad3-2.cdninstagram.com
 *.scontentflow.com
 *.sconvtrk.com
 *.scoopbird.com
@@ -292816,6 +292827,7 @@
 *.ttcstudio.com
 *.ttd0.com
 *.ttdbh.com
+*.ttdcdn.org
 *.ttdpixpq.page.link
 *.tteacjftaa.com
 *.ttecancun.com
@@ -337693,6 +337705,7 @@ beacon.*
 beacon[0-9].*
 beacons.*
 beacons[0-9].*
+bid-openpath.*
 cdnads.*
 collector.*
 error-tracking.*
