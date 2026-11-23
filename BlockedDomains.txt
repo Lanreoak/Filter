@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-22 22:08 UTC.                                                                                        |
+#| 2026-11-23 06:56 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -242011,6 +242011,7 @@
 *.rapacityoutnumbersunglasses.com
 *.rapepush.net
 *.raphidewakener.com
+*.rapidadexchange.com
 *.rapidautohailrepair.com
 *.rapidfoxengine.com
 *.rapidhits.net
@@ -301642,6 +301643,7 @@
 *.usrfx.com
 *.usrfyjueaneumqx.com
 *.usrmm.com
+*.usrpubtrck.com
 *.usrpubtrk.com
 *.usrtet.qbvpc.xyz
 *.uss-pid.lenovomm.com
