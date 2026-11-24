@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-23 06:56 UTC.                                                                                        |
+#| 2026-11-24 10:29 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -213152,6 +213152,7 @@
 *.naturalstonesindonesia.com
 *.naturalterapias.com
 *.naturaltits.xyz
+*.naturaltoast.com
 *.naturaltracking.com
 *.naturaltube.blogspot.com
 *.naturaltweakspermanentcosmetics.co.uk
@@ -239693,6 +239694,7 @@
 *.positeasysembl.org
 *.positionsuburbdeplorable.com
 *.positivedistantstale.com
+*.positivefarm.me
 *.positivelyassertappreciation.com
 *.poskedasensiblemot.com
 *.posopts.com
