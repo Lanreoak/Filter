@@ -2,26 +2,14 @@
 | FILTER |
 +========+
 
-Collection of wildcard domain name and IP address filters, for blocking advertisements, trackers, telemetry,
-malware...
-
-+==============+
-| CONTRIBUTING |
-+==============+
-
-To report a blocked domain or IP address false positive, file a new issue, describe the reproduction steps and
-attach relevant error logs or screenshots.
-
-To contribute to the filters, create a pull request, or open a new issue with the domain name or IP address to
-block or unblock. If you're making a pull request, annotate the commit message with:
-
-	CHANGE CATEGORY: DESCRIPTION
-		Example: "Feat: Added <website> wildcard to domain blacklist."
+A collection of wildcard domain name and IP address filters, for blocking
+advertisements, trackers, telemetry, malware...
 
 +=========+
 | LICENSE |
 +=========+
 
-The filters is this repo are licensed under GPL-3.0-or-later. See the included LICENSE file for more information.
+The filterlists in this Git repository are licensed under GPL-3.0-or-later.
+See the included `LICENSE' file for more information.
 
 Copyright (C) 2025-2026 Kolade Ayomide.
