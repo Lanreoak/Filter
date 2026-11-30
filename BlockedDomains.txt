@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-27 12:58 UTC.                                                                                        |
+#| 2026-11-30 16:25 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -28444,6 +28444,7 @@
 *.agataamepdmyhow.blogspot.com
 *.agatarainpro.com
 *.agateailmx.blogspot.com
+*.agateisland.mobi
 *.agathabeauty.com
 *.agathacd.com
 *.agathalira.com.br
@@ -33342,6 +33343,7 @@
 *.alpaca.miidbaby.com
 *.alpaca.thesocialmedwork.com
 *.alpaca.wingmantracker.com
+*.alpacaearth.org
 *.alpacainternational.tv
 *.alpagueur.over-blog.com
 *.alpainvest.com
@@ -36539,6 +36541,7 @@
 *.analytics.mpay.samsung.com
 *.analytics.msn.com
 *.analytics.msnbc.msn.com
+*.analytics.myshoptago.com
 *.analytics.org.coveo.com
 *.analytics.python.org
 *.analytics.qualcomm.com
@@ -40125,7 +40128,9 @@
 *.astelicbanes.com
 *.astemolgachan.com
 *.asterbiscusys.com
+*.asterdrizzle.org
 *.asterisksubstancecognizance.com
+*.astermountain.com
 *.asterpix.com
 *.asterrakionor.com
 *.astespurra.com
@@ -43856,6 +43861,7 @@
 *.breezybright.com
 *.breezycliffpath.com
 *.breezygrove.com
+*.breezyrabbit.com
 *.breka.fit
 *.brennakasandra.elizabethrell.xyz
 *.brethelkumys.com
@@ -117449,6 +117455,7 @@
 *.gloriettard.com
 *.glorifyfactor.com
 *.glorifyraytreasurer.com
+*.gloriousacorn.com
 *.gloriousarcheddefiance.com
 *.gloriousbeef.com
 *.gloriouschip.com
@@ -171536,6 +171543,7 @@
 *.larkedcops.com
 *.larkenjoyedborn.com
 *.larkin-love.com
+*.larkocean.com
 *.larksuite.com
 *.larkyabandum.com
 *.larlymckense.com
@@ -240066,6 +240074,7 @@
 *.pretty-fly4.net
 *.pretty-site.com
 *.pretty-sluts-nearby.com
+*.prettykite.com
 *.prettylearning.com
 *.prettysuggestwing-6.live
 *.prettytypicalimpatience.com
@@ -241823,6 +241832,7 @@
 *.ra.ramoussaidi.com
 *.ra.unfulltoag.com
 *.raasnet.com
+*.rabbitbloom.com
 *.rabbitbreath.com
 *.rabbitcounter.com
 *.rabbitrifle.com
@@ -259371,6 +259381,7 @@
 *.specialistups.com
 *.specialityharmoniousgypsy.com
 *.specializeddigitalmarketing.com
+*.specialkayak.com
 *.specialloanprograms.com
 *.specially4u.net
 *.speciallysang.com
@@ -275151,6 +275162,7 @@
 *.techpicks.co
 *.techpoweruo.com
 *.techpowerup-gpu-z.com
+*.techpowerup.co
 *.techproddns.com
 *.techpump.com
 *.techques.com
@@ -308576,6 +308588,7 @@
 *.violenttube.com
 *.violetavids.com
 *.violetconverted.com
+*.violetdrizzle.info
 *.violetfawkes.com
 *.violetimportance.com
 *.violetlovelines.com
@@ -334770,6 +334783,7 @@
 *.zenithinfoonline.com
 *.zenithking.com
 *.zenithoradog.com
+*.zenithspice.com
 *.zenitsu.s3.pl-waw.scw.cloud
 *.zenjbondage.ru
 *.zenknho.cn
@@ -337647,6 +337661,7 @@
 *slotslight*
 *slut*
 *smartclip*
+*soundcy*
 *soyjak*
 *sportybet*
 *stake*
