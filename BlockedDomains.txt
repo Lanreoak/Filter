@@ -8,7 +8,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-11-30 16:25 UTC.                                                                                        |
+#| 2026-12-01 15:53 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -12959,15 +12959,12 @@
 *.4ccarservice.net
 *.4cchan.org
 *.4ccomunicacion.com
-*.4cdn.org
 *.4ce83dd618.1c497d51f2.com
 *.4celeb.net
 *.4chan-ads.org
 *.4chan.co
 *.4chan.com
-*.4chan.org
 *.4chan.tube
-*.4channel.org
 *.4chd.com
 *.4chqn.org
 *.4christ.org
@@ -49698,6 +49695,7 @@
 *.cheeseinferespionage.com
 *.cheesemongersanonymous.blogspot.com
 *.cheesens.blogspot.com
+*.cheeseoverlordsaline.com
 *.cheeserland.com
 *.cheesoulairs.xyz
 *.cheestastic.blogspot.com
@@ -86117,6 +86115,7 @@
 *.eadsrv.com
 *.eagainedamerican.org
 *.eagamerz.com
+*.eagercarrot.com
 *.eagereden.com
 *.eagerfigure.com
 *.eagerflame.com
@@ -121676,6 +121675,7 @@
 *.graydogdesign.com
 *.grayfelicity.com
 *.grayfox.productions
+*.grayhandrailscapegoat.com
 *.grayhatforum.org
 *.grayheart.co.uk
 *.graynelson243.wixsite.com
@@ -242098,6 +242098,7 @@
 *.ravedrizzle.com
 *.ravenouspetition.com
 *.ravenperspective.com
+*.ravenrainbow.com
 *.ravm-qa-e.data.roku.com
 *.ravm-qa-w.data.roku.com
 *.ravm-staging-e.data.roku.com
@@ -293832,6 +293833,7 @@
 *.tulip-remodeling.com
 *.tulip-tulip.net
 *.tulip18.com
+*.tulipaspen.com
 *.tulipboys.blogspot.com
 *.tulipmagazinesempire.com
 *.tulipsameedge.com
@@ -300263,6 +300265,7 @@
 *.usefulcourage.com
 *.usefulforgames.com
 *.usefullyinheritdenying.com
+*.usefulotter.com
 *.usefulpush.com
 *.usefulspeak.com
 *.usefulstream.com
