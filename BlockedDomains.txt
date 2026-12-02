@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-01 15:53 UTC.                                                                                        |
+#| 2026-12-02 09:07 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -12957,12 +12957,15 @@
 *.4ccarservice.net
 *.4cchan.org
 *.4ccomunicacion.com
+*.4cdn.org
 *.4ce83dd618.1c497d51f2.com
 *.4celeb.net
 *.4chan-ads.org
 *.4chan.co
 *.4chan.com
+*.4chan.org
 *.4chan.tube
+*.4channel.org
 *.4chd.com
 *.4chqn.org
 *.4christ.org
@@ -30063,6 +30066,7 @@
 *.airvl.ru
 *.airvumedia.com
 *.airycloth.com
+*.airygarden.com
 *.ais-vidnt.com
 *.ais.th
 *.aisbaran.org
@@ -40785,6 +40789,7 @@
 *.awardssupermarket.com
 *.aware-discussion.com
 *.awarealley.com
+*.awarebeam.mobi
 *.awarecatching.com
 *.awarenessprovisions.com
 *.awarenessspontaneousbaffle.com
@@ -166864,6 +166869,7 @@
 *.koala.moontells.com
 *.koala.mynestbox.co.uk
 *.koala.readyfive.io
+*.koalaaspen.com
 *.koalabranding.com
 *.koalaglade.com
 *.koalamensclub.com
@@ -197517,6 +197523,7 @@
 *.metrics.beyondwords.io
 *.metrics.brightcove.com
 *.metrics.dt.dbankcloud.cn
+*.metrics.fansly.com
 *.metrics.gocloudmaps.com
 *.metrics.haiku-os.org
 *.metrics.icloud.com
@@ -257133,6 +257140,7 @@
 *.soliditet.dk
 *.solidlyrotches.guru
 *.solidmation.com
+*.solidmeadow.org
 *.solidrankings.com
 *.solidrockchurch.org
 *.solidsub.com
@@ -270089,6 +270097,7 @@
 *.sweetmatchup.com
 *.sweetmemo.net
 *.sweetmemoryy.com
+*.sweetmetal.biz
 *.sweetmod.cc
 *.sweetmodel4life.blogspot.com
 *.sweetmontreal.ca
@@ -300259,6 +300268,7 @@
 *.usedvd.com
 *.usedwhitewives.com
 *.usefomo.com
+*.usefulblock.com
 *.usefulcontentsites.com
 *.usefulcourage.com
 *.usefulforgames.com
