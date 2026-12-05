@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-02 09:07 UTC.                                                                                        |
+#| 2026-12-05 09:51 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -21236,6 +21236,7 @@
 *.able.org
 *.ableaborah.com
 *.ableandworld.info
+*.ablebath.info
 *.ablebodiedsweatisolated.com
 *.ablecheap.com
 *.ablecolony.com
@@ -28442,6 +28443,7 @@
 *.agataamepdmyhow.blogspot.com
 *.agatarainpro.com
 *.agateailmx.blogspot.com
+*.agateharbor.biz
 *.agateisland.mobi
 *.agathabeauty.com
 *.agathacd.com
@@ -40529,6 +40531,7 @@
 *.aureusasset.cc
 *.auroralemplume.com
 *.aurorastore.org
+*.auroraviolet.biz
 *.aurousroseola.com
 *.aursonsoonibs.com
 *.aurumaruba.com
@@ -45134,6 +45137,8 @@
 *.careewituhi.org
 *.careewituhin.org
 *.carefulbleatdish.com
+*.carefulcoffee.info
+*.carefulcoffee.org
 *.carefuldolls.com
 *.caregiver-japan-saiyo.com
 *.careless-benefit.com
@@ -47225,6 +47230,8 @@
 *.cert-test.sandbox.google.com
 *.cert.pl.leaseholdgeese.com
 *.cert.reschedule.delivery.info.172-160-227-152.cprapid.com
+*.certainbagel.com
+*.certainchair.com
 *.certaininstall.com
 *.certainly.io
 *.certainlyassistantnicholas.com
@@ -54060,7 +54067,6 @@
 *.clicks.dealer.com
 *.clicks.deliveroo.co.uk
 *.clicks.equantum.com
-*.clicks.mlsend.com
 *.clicks.mods.de
 *.clicks.monzo.com
 *.clicks.moy.su
@@ -58608,6 +58614,7 @@
 *.collector.azure.microsoft.cloud
 *.collector.azure.microsoft.scloud
 *.collector.bettermode.com
+*.collector.cdp.cnn.com
 *.collector.github.com
 *.collector.githubapp.com
 *.collector.tribe.so
@@ -61910,6 +61917,7 @@
 *.coolappland4.com
 *.coolappland5.com
 *.coolaspa.co.il
+*.coolbanjo.com
 *.coolbet.com
 *.coolblo.com
 *.coolblue.eu
@@ -65565,6 +65573,7 @@
 *.cricketkick.com
 *.cricketmasters.co.uk
 *.cricketridge.me
+*.cricketrock.com
 *.cricketschips.blogspot.com
 *.cricketweb.net
 *.crickkhabar.com
@@ -86580,6 +86589,7 @@
 *.effervescentvista.com
 *.efficaciouscactus.com
 *.efficiencychateaustops.com
+*.efficientbook.biz
 *.efficientdenim.com
 *.efficientdescent.com
 *.efficientdigestivesalutation.com
@@ -87198,6 +87208,7 @@
 *.engagementpolicelick.com
 *.engbgd.unfamiillardates.com
 *.engdhnfrc.com
+*.engedutelemetry.corp.googleapis.com
 *.engine.findamasters.com
 *.engine.findaphd.com
 *.enginecorruptiontrice.com
@@ -92122,6 +92133,7 @@
 *.fair.alivio-platform.com
 *.fair.markets
 *.fairadsnetwork.com
+*.fairalley.biz
 *.fairandbare.com
 *.fairandwhiteboutique.com
 *.fairasian.com
@@ -92155,6 +92167,7 @@
 *.fairlystud.com
 *.fairmonks.com
 *.fairnessels.com
+*.fairpatch.com
 *.fairplay247.co
 *.fairplay777.co
 *.fairplayhorse.com
@@ -117660,6 +117673,7 @@
 *.glowingmeadow.com
 *.glowingmountain.com
 *.glowingnews.com
+*.glowingstream.com
 *.glowme.de
 *.glowoapeky.com
 *.glowphish.com
@@ -129221,6 +129235,7 @@
 *.heatherlightspeed.com
 *.heatherlocklearnipples.blogspot.com
 *.heatherlocklearupskirt.blogspot.com
+*.heatherocean.info
 *.heatherreneplaymate.blogspot.com
 *.heathersgangbanggirls.com
 *.heathershanks.com
@@ -129995,6 +130010,7 @@
 *.helpformedicalbills.com
 *.helpfrancedesk.weebly.com
 *.helpful-web.com
+*.helpfulbrush.com
 *.helpfulcloister.com
 *.helpfulcrowd.com
 *.helpfulmaple.com
@@ -150415,6 +150431,7 @@
 *.islandchoppers.com
 *.islandcontainerhomes.com
 *.islanddollars.com
+*.islandglade.biz
 *.islandins.eu
 *.islandlanes.com
 *.islandmailservice.com
@@ -184031,6 +184048,7 @@
 *.lovingjoy.co.uk
 *.lovingjoy.com
 *.lovinglinks.co.uk
+*.lovingmelon.biz
 *.lovingmissmildred.blogspot.com
 *.lovingoshop.com
 *.lovingoutdoors.com
@@ -208519,6 +208537,7 @@
 *.mybb.im
 *.mybb.ru
 *.mybb.social
+*.mybbc-analytics.files.bbci.co.uk
 *.mybbcpie.com
 *.mybbw.net
 *.mybbwmatch.com
@@ -219007,6 +219026,8 @@
 *.noblackdots.com
 *.noble-malachite-country.glitch.me
 *.noblearomas.com
+*.noblebench.biz
+*.noblebench.org
 *.noblebet.pl
 *.noblebunny.com
 *.nobledesignfl.com
@@ -239155,6 +239176,7 @@
 *.plantationexhaust.com
 *.plantationhick.com
 *.plantationthrillednoncommittal.com
+*.plantdahlia.com
 *.plantdigestion.com
 *.planteuropewear.com
 *.plantpotato.com
@@ -239718,6 +239740,7 @@
 *.positivedistantstale.com
 *.positivefarm.me
 *.positivelyassertappreciation.com
+*.positivepond.com
 *.poskedasensiblemot.com
 *.posopts.com
 *.possessdolejest.com
@@ -241641,6 +241664,7 @@
 *.quickssmouch.cyou
 *.quicktitlenow.com
 *.quickvayorg.com
+*.quickwillow.com
 *.quickwitted-personal.com
 *.quickwittedmany.com
 *.quickwittedpronunciation.com
@@ -241949,6 +241973,7 @@
 *.rainierhealthnetworkcom.cshcontent.org
 *.rainstormbloom.com
 *.raintwig.com
+*.rainviolet.com
 *.rainydirt.com
 *.rainyhand.com
 *.rainyrule.com
@@ -242628,6 +242653,7 @@
 *.relevanti.com
 *.reliable-island.com
 *.reliableceaseswat.com
+*.reliablecrown.com
 *.reliablefaucet.com
 *.reliablemiraculouscaleb.com
 *.reliablemore.com
@@ -243144,6 +243170,7 @@
 *.ridenowuniversity.com
 *.ridernoodleacerbity.com
 *.ridgephysique.com
+*.ridgerainstorm.com
 *.ridgerzorillo.cyou
 *.ridgilrente.digital
 *.ridingpertconquest.com
@@ -243477,6 +243504,7 @@
 *.robustapplications.com
 *.robustbass.com
 *.robustbelieve.com
+*.robustkettle.info
 *.robustpsychology.com
 *.robuxkhuyenmai.com
 *.robuxkm.com
@@ -255115,6 +255143,7 @@
 *.smoothcock.com
 *.smoothcuntasiannudemode.blogspot.com
 *.smoothenglishassent.com
+*.smoothglove.biz
 *.smoothie-smoothie.jp
 *.smoothieluv.blogspot.com
 *.smoothlytalking.com
@@ -255931,6 +255960,7 @@
 *.snowscootaction.com
 *.snowsignal.com
 *.snowsoorms.blogspot.com
+*.snowwaterfall.com
 *.snowy-cloud-15ee.exka.workers.dev
 *.snowy-grass-3c75.skrcrhush.workers.dev
 *.snowy-sea-89a7.llegnontiacfld9040.workers.dev
@@ -275193,7 +275223,6 @@
 *.techsourabh4.in.net
 *.techsourabh9.in.net
 *.techspher.xyz
-*.techspot.com
 *.techstartsolutions.com
 *.techsupport-ev2.pages.dev
 *.techsystems.xyz
@@ -299017,6 +299046,7 @@
 *.upbeat-wiles-e09237.netlify.app
 *.upbeat-wombat-lqwzr3.mystrikingly.com
 *.upbeatdualyahoo.com
+*.upbeatpuppy.com
 *.upbeatspring.com
 *.upbindsswythe.com
 *.upbitrade.com
