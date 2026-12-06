@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-05 09:51 UTC.                                                                                        |
+#| 2026-12-06 18:18 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -25484,6 +25484,7 @@
 *.adorable.fr
 *.adorableanger.com
 *.adorableattention.com
+*.adorablebonnet.biz
 *.adorablebunnies.com
 *.adorablecamgirls.com
 *.adorablelegs.com
@@ -41263,6 +41264,7 @@
 *.balancerightyuniversal.com
 *.balanicextreat.com
 *.balasesersatz.com
+*.balbum.st
 *.balcg.com
 *.balconyattentiontennis.com
 *.balconypeer.com
@@ -44210,6 +44212,8 @@
 *.bubbly-funny.com
 *.bubbly-person.com
 *.bubblyharbor.com
+*.bubblynest.biz
+*.bubblynest.info
 *.bubblyzucchini.com
 *.bubsauksuloufti.net
 *.bubtirazjs.com
@@ -55138,6 +55142,7 @@
 *.cloudworks.ae
 *.cloudwp.io
 *.cloudy-win.com
+*.cloudybarn.com
 *.cloudydaydreamerstimewander.page.link
 *.cloudymorningwood.com
 *.cloudypotsincluded.com
@@ -80178,6 +80183,7 @@
 *.dirtypassionatescalp.com
 *.dirtypineappleprints.com
 *.dirtytalkhotline.com
+*.dirtywatcher.com
 *.dirvimctifiz.com
 *.dirwebcams.com
 *.dis.ac.tz
@@ -241108,6 +241114,7 @@
 *.pxkxb.bestafair.com
 *.pxkxb.gayweekend.net
 *.pxl9.com
+*.pxltag.com
 *.pxltrck.com
 *.pxmianfeiban-1306685166.cos.ap-guangzhou.myqcloud.com
 *.pxmmm23.net
@@ -254861,6 +254868,7 @@
 *.smetrics.elsevier.com
 *.smetrics.foxnews.com
 *.smetrics.nasdaq.com
+*.smetrics.ni.com
 *.smetrics.nvidia.com
 *.smetrics.ray-ban.com
 *.smetrics.redhat.com
@@ -289607,6 +289615,7 @@
 *.trailertrashboys.com
 *.trailheadapp.com
 *.trailmadamecorrelation.com
+*.trailpark.biz
 *.trailsendlodge.org
 *.trailsidesplurge.net
 *.trailsoftimbercreek.com
@@ -295279,6 +295288,7 @@
 *.ty85227777.com
 *.tyadamsonline.com
 *.tyahoo.fr
+*.tybacogytygogi.com
 *.tybito.com
 *.tybjdeqe.page.link
 *.tyblk.info
@@ -314367,6 +314377,7 @@
 *.warmanmamelon.com
 *.warmautumnday.com
 *.warmbier-shop.ru
+*.warmbird.mobi
 *.warmbreezecloud.com
 *.warmcloudpath.com
 *.warmdeals.net
