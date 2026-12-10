@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-06 18:18 UTC.                                                                                        |
+#| 2026-12-10 10:21 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -31841,6 +31841,7 @@
 *.alivelydoll.com
 *.alivemediaonline.com
 *.alivenetsolution.com
+*.aliveorchid.com
 *.aliveperjuryruby.com
 *.aliveprompt.com
 *.alivianutricion.com
@@ -35112,6 +35113,7 @@
 *.amethilive.com
 *.amethyst-pvp.net
 *.amethystbanksghettogaggers.com
+*.amethystdawn.biz
 *.amethystzenith.com
 *.amettek.com
 *.ameuoeaqes.com
@@ -43631,6 +43633,7 @@
 *.bouncelightenafternoon.com
 *.bouncestaunchand.com
 *.bouncingbalconysuperior.com
+*.bouncybowl.info
 *.bouncyfront.com
 *.bouncyproperty.com
 *.boundarybusiness.com
@@ -43866,6 +43869,7 @@
 *.breezybright.com
 *.breezycliffpath.com
 *.breezygrove.com
+*.breezyiron.biz
 *.breezyrabbit.com
 *.breka.fit
 *.brennakasandra.elizabethrell.xyz
@@ -129076,6 +129080,7 @@
 *.healthyheadlines.co
 *.healthyhealers.com
 *.healthykids-food.com
+*.healthylark.info
 *.healthylife.in.net
 *.healthylife.market
 *.healthylifestylehub.co.uk
@@ -158960,6 +158965,7 @@
 *.joyous-measurement.com
 *.joyous-sensitive.com
 *.joyous-steam.surge.sh
+*.joyousbead.biz
 *.joyouscreedweasel.com
 *.joyoussimple.com
 *.joyoussurprise.com
@@ -255159,6 +255165,7 @@
 *.smoothoperatorwaxparlor.com
 *.smoothpate.info
 *.smoothrivertrail.com
+*.smoothrose.com
 *.smoothslicknshiny.blogspot.com
 *.smoothstonehill.com
 *.smoothteentube.com
@@ -270325,6 +270332,7 @@
 *.swiftanalyticsprod.servicebus.windows.net
 *.swiftappresolve.pages.dev
 *.swiftbrowse.net
+*.swiftcedarmeadow.com
 *.swiftchamber.com
 *.swiftclean.uk
 *.swiftconresolve.pages.dev
