@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-10 10:21 UTC.                                                                                        |
+#| 2026-12-13 13:24 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -34536,6 +34536,7 @@
 *.amazing18.com
 *.amazingairplane.com
 *.amazinganna.com
+*.amazingarch.org
 *.amazingasian.net
 *.amazingass.blogspot.com
 *.amazingastrid.net
@@ -49678,6 +49679,7 @@
 *.cheerful-resolution.com
 *.cheerful-speculoos-5129cf.netlify.app
 *.cheerfulbubble.org
+*.cheerfulcanoe.com
 *.cheerfuldisingenuous.com
 *.cheerfullybakery.com
 *.cheerfulrange.com
@@ -84857,6 +84859,7 @@
 *.dovechan.com
 *.dovecyton.com
 *.dovergardensuites.net
+*.doveridge.biz
 *.dovescagedbird.blogspot.com
 *.dovetail-stl.com
 *.dovetales.co
@@ -86605,6 +86608,7 @@
 *.efficientdigestivesalutation.com
 *.efficientmilletawful.com
 *.efficientorbit.co
+*.efficientsugar.com
 *.efficientwing.com
 *.effinfunny.com
 *.effluveputting.com
@@ -91538,6 +91542,7 @@
 *.fabulous6fantasy.com
 *.fabulousass.com
 *.fabulousblowjobs.com
+*.fabulouscandle.com
 *.fabulousforum.com
 *.fabulousladies.info
 *.fabulousminge.blogspot.com
@@ -163266,6 +163271,7 @@
 *.keenspain.es
 *.keenstockholm.com.se
 *.keenstories.com
+*.keenyarn.com
 *.keep.secret-ace.com
 *.keep.vbcondos.com
 *.keep2share.cc
@@ -239170,6 +239176,7 @@
 *.planet7links.com
 *.planetarium-planet.com
 *.planetbleedsagacious.com
+*.planetisland.biz
 *.planetwealthbuilders.net
 *.plangayminet.com
 *.planktab.com
@@ -252213,6 +252220,7 @@
 *.sitehublink.com
 *.siteid-1975243.univer.se
 *.siteimproveanalytics.com
+*.siteimproveanalytics.io
 *.siteindex.com
 *.siteinfinity.com
 *.sitejab.com
@@ -257172,6 +257180,7 @@
 *.solidarityiqtrade.com
 *.solidarityofunbridledlabour.com
 *.solidbcindonesia.com
+*.solidbead.biz
 *.solidbud.com
 *.solidcams.com
 *.solidclasses.com
@@ -266121,6 +266130,7 @@
 *.strongbirddesigns.com
 *.strongcheats.com
 *.strongchicks.blogspot.com
+*.strongcork.com
 *.strongdick.com
 *.strongdorment.com
 *.strongercity.com
@@ -308646,6 +308656,7 @@
 *.violentstimulation.com
 *.violenttube.com
 *.violetavids.com
+*.violetbrook.mobi
 *.violetconverted.com
 *.violetdrizzle.info
 *.violetfawkes.com
@@ -332122,6 +332133,7 @@
 *.younewcarsok.live
 *.young-freedom.com
 *.young-purple-sky-grade.com
+*.youngcrayon.me
 *.youngestsayingcolourful.com
 *.youngmarble.com
 *.youngstermansionphrase.com
