@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-13 13:24 UTC.                                                                                        |
+#| 2026-12-15 20:22 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -40370,6 +40370,7 @@
 *.atticcourthousetechnique.com
 *.attictop.com
 *.attirecideryeah.com
+*.attiregarden.com
 *.attireparolepause.com
 *.attphanoi.net
 *.attractglamorous.com
@@ -120801,6 +120802,7 @@
 *.graceful-tube.com
 *.gracefulbucket.com
 *.gracefulcoaching.net
+*.gracefulfield.com
 *.gracefullouisatemperature.com
 *.gracefulmilk.com
 *.gracefulmom.com
@@ -129112,6 +129114,7 @@
 *.healyworld.net
 *.heap.com
 *.heap.drop.com
+*.heapanalytics.com
 *.heaphotels.com
 *.heaplap.com
 *.heappyrinceas.info
@@ -152588,6 +152591,7 @@
 *.jakmartaiania15.blogspot.com
 *.jakobasson.com
 *.jakobdevries.blogspot.com
+*.jakobmaier.at
 *.jakobtackoor.com
 *.jakoch.com
 *.jakoltayoh.blogspot.com
@@ -198867,6 +198871,7 @@
 *.mightymeep.com
 *.mightype.com
 *.mightyracers.com
+*.mightyraven.me
 *.mightyroar.com
 *.mightyrods.com
 *.mightysignal.com
@@ -204736,6 +204741,7 @@
 *.moth.treeferral.com
 *.moth.underscoretw.com
 *.mothbluster.com
+*.mothdesert.com
 *.mothegoddessbody.com
 *.mother-baby.ru
 *.mother-sku.jp
@@ -243526,6 +243532,7 @@
 *.robustbelieve.com
 *.robustkettle.info
 *.robustpsychology.com
+*.robustwillow.org
 *.robuxkhuyenmai.com
 *.robuxkm.com
 *.robuxs1.com
@@ -244445,6 +244452,7 @@
 *.salesforce.com
 *.salesforceliveagent.com
 *.salesleadsdesign.com
+*.salesmanago.pl
 *.salesmate.ir
 *.salesprep.tips
 *.salestingoner.org
@@ -263268,11 +263276,13 @@
 *.stats.artixlinux.org
 *.stats.computer.com
 *.stats.dealerspike.com
+*.stats.ext.v35.us
 *.stats.gbdev.io
 *.stats.kde.org
 *.stats.minetest.net
 *.stats.rip
 *.stats.samsungpass.com
+*.stats.uptimerobot.com
 *.stats.wp.com
 *.stats1.corusradio.com
 *.stats1.de
@@ -271120,7 +271130,6 @@
 *.sxzzhj.com
 *.sy-yysh.com
 *.sy.ahimsasunicing.com
-*.sy.salesmanago.pl
 *.sy.sartishmoop.com
 *.sy.vaganticrumbed.com
 *.sy031.com
