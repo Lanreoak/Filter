@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-15 20:22 UTC.                                                                                        |
+#| 2026-12-18 16:25 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -12957,15 +12957,12 @@
 *.4ccarservice.net
 *.4cchan.org
 *.4ccomunicacion.com
-*.4cdn.org
 *.4ce83dd618.1c497d51f2.com
 *.4celeb.net
 *.4chan-ads.org
 *.4chan.co
 *.4chan.com
-*.4chan.org
 *.4chan.tube
-*.4channel.org
 *.4chd.com
 *.4chqn.org
 *.4christ.org
@@ -42527,6 +42524,7 @@
 *.bidencash.cc
 *.bidence.com
 *.bidence.net
+*.bidespresso.com
 *.bidfilter.com
 *.bidfortraffic.com
 *.bidgear.com
@@ -42746,6 +42744,7 @@
 *.birtozeptoabs.net
 *.bisairtooneep.net
 *.bisaxdovvatb.com
+*.biscuitmamas.com
 *.biscuitmortify.com
 *.bisetsoliped.com
 *.bishopgallery.net
@@ -52223,6 +52222,7 @@
 *.cinamuse.com
 *.cinarlastik.com.tr
 *.cinarra.com
+*.cinchwrap.com
 *.cincinnatimightyducks.com
 *.cincomedios.com
 *.cincutradz.com
@@ -60387,6 +60387,7 @@
 *.confideshrinebuff.com
 *.confidethirstyfrightful.com
 *.confidis.fr
+*.config-factory.com
 *.config-security.com
 *.config.appjolt.com
 *.config.cqhbkjzx.com
@@ -72068,7 +72069,6 @@
 *.data.over-blog-kiwi.com
 *.data.pendo.io
 *.data.qq.com
-*.data.queryly.com
 *.data.sec.intl.miui.com
 *.data.sec.miui.com
 *.data.softwareadvice.co.uk
@@ -90049,6 +90049,7 @@
 *.expertaitalia.eu
 *.expertbike.pl
 *.expertblack.com
+*.expertcaterers.com
 *.expertchoicex1.com
 *.expertcrypto-miners.com
 *.expertdigitalcare.com
@@ -91453,6 +91454,7 @@
 *.fabbrocesanoboscone.it
 *.fabcharting.com
 *.fabcomlive.com
+*.fabdolls.com
 *.fabdsmwomen.com
 *.fabelum.nl
 *.faber.de
@@ -196631,6 +196633,7 @@
 *.mercury.coupang.com
 *.mercuryassetrealty.com
 *.mercuryilluminatedprunes.com
+*.mercurymouth.com
 *.mercuryprettyapplication.com
 *.mercurysugarconsulting.com
 *.mercurytpc.com
@@ -197638,6 +197641,7 @@
 *.metropromopr.com
 *.metrostarlets.com
 *.metroteens.com
+*.metrotogether.com
 *.metrotoons.com
 *.metroviasas.co
 *.metrowestcorporation.com
@@ -204990,6 +204994,7 @@
 *.mountaingatewoodworks.com
 *.mountainhigh.media
 *.mountainhotel.it
+*.mountainlashes.com
 *.mountainouspear.com
 *.mountainviewgroup.com
 *.mountainwavingequability.com
@@ -239466,6 +239471,7 @@
 *.pocinex.net
 *.pocinex.vn
 *.pocketfaucet.com
+*.pocketjotters.com
 *.pocketsonic.com
 *.pocrd.cc
 *.podbex.com
@@ -239988,6 +239994,7 @@
 *.preacherscarecautiously.com
 *.prebid.org
 *.prebid.timesofindia.com
+*.prebid.trustedstack.com
 *.prebidwrapper.com
 *.precautionprommajority.com
 *.precautionwailing.com
@@ -241641,6 +241648,7 @@
 *.quensillo.com
 *.queresspurdie.com
 *.querulous-type.com
+*.queryly.com
 *.quesid.com
 *.quest
 *.questionablegirl.com
@@ -245858,6 +245866,7 @@
 *.semi87.com
 *.semicirclesuitableexpect.com
 *.seminaraileenreschedule.com
+*.seminarhost.com
 *.semperfihvacarizona.com
 *.semplesapolune.com
 *.semqraso.net
@@ -263279,6 +263288,7 @@
 *.stats.ext.v35.us
 *.stats.gbdev.io
 *.stats.kde.org
+*.stats.martinbosslet.dev
 *.stats.minetest.net
 *.stats.rip
 *.stats.samsungpass.com
@@ -267054,6 +267064,7 @@
 *.suburbanregret.com
 *.suburbansensations.com
 *.suburbanstuds.com
+*.suburbantipi.com
 *.suburbanwifeblogger.blogspot.com
 *.suburbanwives.co.uk
 *.suburbanwives.com
@@ -310976,7 +310987,6 @@
 *.vnd3tt.com
 *.vnd88vip.com
 *.vndaga88.com
-*.vndb.org
 *.vndbet88.com
 *.vndcrknbh.xyz
 *.vnddsc.com
