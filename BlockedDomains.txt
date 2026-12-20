@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-18 16:25 UTC.                                                                                        |
+#| 2026-12-20 15:41 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -44250,6 +44250,7 @@
 *.budsminepatent.com
 *.buffalodots.com
 *.buffalominimumcourage.com
+*.buffalospruce.com
 *.buffatopmost.com
 *.buffervotingsinge.com
 *.buffetworthymutual.com
@@ -46125,7 +46126,9 @@
 *.cedesang.com
 *.cedesenvy.digital
 *.cedexis-radar.net
+*.cedexis-test.akamaized.net
 *.cedexis-test.com
+*.cedexis.com
 *.cedfav.xyz
 *.cedita.com
 *.cedixperu.com
@@ -55162,6 +55165,7 @@
 *.clouud-1ea1.ehebarotnittk.workers.dev
 *.clouuds-haze-bca9.esalasaimr-c19.workers.dev
 *.clouuss-c438.eniatolitse.workers.dev
+*.clovehall.com
 *.clovekwealth.com
 *.clovenetwork.com
 *.clover8studio.com
@@ -170729,6 +170733,7 @@
 *.lakeletbothria.com
 *.lakematheson.com
 *.lakemneadows.com
+*.lakemoss.info
 *.lakenormanautorepair.com
 *.lakeoffer.com
 *.lakequincy.com
@@ -184573,6 +184578,7 @@
 *.ltlvn.com
 *.ltlweight.trgr.me
 *.ltmcdn.com
+*.ltmsphrcl.net
 *.ltmtuseetgmt.com
 *.ltnyzlrqggx.com
 *.ltobetcity.com
@@ -188836,6 +188842,7 @@
 *.makemoneyonlinecom.com
 *.makemoneyrobot.com
 *.makemoneytoday-easily.com
+*.makemula.ai
 *.makemulher.com.br
 *.makemyfilm.studio
 *.makemysavaari.com
@@ -259444,6 +259451,7 @@
 *.specialexercises.com
 *.specialfeaturess.blogspot.com
 *.specialfeetforce.com
+*.specialflame.mobi
 *.specialformen.com
 *.specialforstrangers.blogspot.com
 *.specialfrugality.com
@@ -260268,6 +260276,7 @@
 *.spikeddb.com
 *.spikedelishah.com
 *.spikedspicedlobsters.blogspot.com
+*.spikeearrings.com
 *.spikepatter.com
 *.spikercomm.com
 *.spikereekvelocity.com
@@ -277571,6 +277580,7 @@
 *.terracasahomestays.com
 *.terraceevident.com
 *.terracehypnotize.com
+*.terracereads.com
 *.terraclicks.com
 *.terradosol.eco.br
 *.terrafermamedia.com
@@ -288332,6 +288342,7 @@
 *.touchxd.com
 *.touchyourtoes.com
 *.touchytautogs.com
+*.touchywires.com
 *.touclick.com
 *.toudum.com
 *.touesquestiondossier.firebaseapp.com
@@ -290690,6 +290701,7 @@
 *.treasonemphasis.com
 *.treasonfinding.com
 *.treasonmarshalimmortality.com
+*.treasurealerts.com
 *.treasurebooty.com
 *.treasurecartrentals.com
 *.treasurechest.scot
@@ -300351,6 +300363,7 @@
 *.usefulcourage.com
 *.usefulforgames.com
 *.usefullyinheritdenying.com
+*.usefulorchid.com
 *.usefulotter.com
 *.usefulpush.com
 *.usefulspeak.com
@@ -319242,6 +319255,7 @@
 *.whitemedicine.ru
 *.whitemovs.com
 *.whitengoldfashions.uk.com
+*.whiteningdream.com
 *.whitenoise.cn
 *.whitenoisedigital.com
 *.whitenoisenews.com
