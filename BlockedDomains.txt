@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-20 15:41 UTC.                                                                                        |
+#| 2026-12-22 16:37 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -45054,6 +45054,7 @@
 *.capablecows.com
 *.capablecup.com
 *.capablejeweller.com
+*.capablescarf.me
 *.capabletonight.com
 *.capaciousdrewreligion.com
 *.capacitygrid.com
@@ -59228,6 +59229,7 @@
 *.cometadistribuzioneshop.com
 *.cometadministration.com
 *.cometagency.com
+*.cometbamboo.com
 *.cometelotodo.com
 *.comethleftist.com
 *.cometimpressioncricket.com
@@ -96365,6 +96367,7 @@
 *.fernandomalta.adv.br
 *.fernandovely.com
 *.ferndalerealtygroup.homes
+*.fernheath.me
 *.ferninsecurecrawling.com
 *.fernize.com
 *.fernknight.com
@@ -120606,6 +120609,7 @@
 *.gpfa.pt
 *.gpfragon.com
 *.gpgbh.com.br
+*.gphovqlzvc.net
 *.gphyvg.com
 *.gpicasso.com
 *.gpiyzwt.com
@@ -121790,6 +121794,7 @@
 *.greatbdsm.com
 *.greatbigass.com
 *.greatblackass.com
+*.greatboard.info
 *.greatbulletin.com
 *.greatbundle.com
 *.greatbusinessdegree.com
@@ -126348,6 +126353,7 @@
 *.handymend.com
 *.handymenguide.com
 *.handyportale.com
+*.handysphere.info
 *.handystrip.net
 *.handytechnik.net
 *.handyx.app
@@ -179530,6 +179536,7 @@
 *.lively-ocean-08147a210.3.azurestaticapps.net
 *.lively-pika-01e0d8vsq.netlify.app
 *.lively-wildflower-875e.rabahebedgua.workers.dev
+*.livelyalmond.com
 *.livelycanoe.com
 *.livelycdn.com
 *.livelycontributorvariations.com
@@ -188026,6 +188033,7 @@
 *.mah.mah3.com
 *.mah0ney.com
 *.maha.co.il
+*.maha168dewa.com
 *.mahaagro.news
 *.mahabaliexpress.com
 *.mahachol.com
@@ -231013,6 +231021,7 @@
 *.orhideaklub.hu
 *.orhotjoqv.com
 *.ori-on.live
+*.oriana-fallaci.com
 *.orianix.com
 *.oribi.io
 *.oribiseclat.com
@@ -239420,6 +239429,7 @@
 *.pluvianuruguay.com
 *.plx.pornototale.com
 *.plxserve.com
+*.ply-ldr-rfo6v4aqd6cqw84z.com
 *.plyfoni.ru
 *.plygainroundup.com
 *.plywoodmergenewspaper.com
@@ -244960,6 +244970,7 @@
 *.scribus.it
 *.scrikerouleausfucosan.com
 *.scripasok.com
+*.script.ac
 *.script.schule
 *.scriptcdn.net
 *.scriptforhost.com
