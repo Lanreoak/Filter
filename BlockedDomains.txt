@@ -6,7 +6,7 @@
 #| GPL-3.0-or-later.                                                                                            |
 #+==============================================================================================================+
 #| LAST UPDATE:                                                                                                 |
-#| 2026-12-22 16:37 UTC.                                                                                        |
+#| 2026-12-23 11:34 UTC.                                                                                        |
 #+==============================================================================================================+
 *.0--0.info
 *.0--4.com
@@ -25488,6 +25488,7 @@
 *.adorablenet.com
 *.adorableold.com
 *.adorableorchid.com
+*.adorableplate.me
 *.adorableshot.com
 *.adorablesilentconfig.nhlasdkfj.repl.co
 *.adorabletoes.com
@@ -39847,6 +39848,7 @@
 *.arsonistwidernever.com
 *.arswabluchan.com
 *.art-asylum.com
+*.art19.com
 *.artannagentlemen.com
 *.artboxagency.org
 *.artcapturemumble.com
@@ -39907,6 +39909,7 @@
 *.ascenddigress.com
 *.ascendedmaster.directory
 *.ascendeum-hb-urbandictionary.pages.dev
+*.ascendeum.com
 *.ascendexpedientbeware.com
 *.ascensiondigestioncypress.com
 *.ascensionnoosebra.com
@@ -43397,6 +43400,7 @@
 *.bokharavias.com
 *.bold-potential.com
 *.boldbars.com
+*.boldbird.info
 *.boldflax.com
 *.boldlydaisy.com
 *.boldpasta.me
@@ -45167,6 +45171,7 @@
 *.caribedkurukh.com
 *.caricatureimport.com
 *.caringcast.com
+*.caringcereal.com
 *.caringpast.com
 *.caringzinc.com
 *.cariouscannedroman.com
@@ -68290,6 +68295,7 @@
 *.curiouschalk.com
 *.curiousgabby.com
 *.curioushingefast.com
+*.curiouskayak.com
 *.curiouskitt.com
 *.curiouslondon.com
 *.curiouslyconcern.com
@@ -126336,6 +126342,7 @@
 *.handy-telefonerotik.com
 *.handy.7uptheme.net
 *.handy18.blogspot.com
+*.handyalloy.info
 *.handycam.alicdn.com
 *.handyfeeling.com
 *.handyfield.com
@@ -132833,6 +132840,7 @@
 *.hkweather.asia
 *.hkxpqdtgsucylodaejmzmtnkpfvojabe.com
 *.hkygalzumaqv.com
+*.hkykkiazmhh.de
 *.hkzhongzhuangzhan.cc
 *.hkzwc.com
 *.hl.armseyechamps.com
@@ -186627,7 +186635,6 @@
 *.m.needed.cc
 *.m.nfkos.com
 *.m.openv.tv
-*.m.optidigital.com
 *.m.optout.ziffdavis.com
 *.m.pieaa.com
 *.m.qiuwu.net
@@ -190158,6 +190165,7 @@
 *.mansurfer.tv
 *.mansurferlive.com
 *.mant-bancaweb-cx6-third.azurewebsites.net
+*.mantaalder.org
 *.mantacorp.com
 *.mantalkwithseymourbutz.blogspot.com
 *.mantanera.it
@@ -197255,6 +197263,7 @@
 *.metallorganic.com
 *.metallpunkt.com
 *.metaloteka.eu
+*.metalplain.me
 *.metalplessparts.net
 *.metalskibase.co.uk
 *.metalsludge.com
@@ -226152,6 +226161,7 @@
 *.ohgeekz.com
 *.ohgianna.blogspot.com
 *.ohgodimcumming.com
+*.ohgomjbaj.de
 *.ohgosipmalaysia1.blogspot.com
 *.ohgratisporrfilm.com
 *.ohh-uhh.com
@@ -230197,6 +230207,7 @@
 *.opticonfirm.com
 *.opticsbd.com
 *.opticsplanet.com
+*.optidigital.com
 *.optidl.com
 *.optidownloader.com
 *.optifine.co
@@ -248391,6 +248402,7 @@
 *.shinycams.com
 *.shinycelebs.blogspot.com
 *.shinycostumebondage.com
+*.shinydawn.com
 *.shinydollars.net
 *.shinygift.com
 *.shinykitty.com
@@ -257227,6 +257239,7 @@
 *.solidiko.com
 *.solidinterimmanagement.nl
 *.soliditet.dk
+*.solidjersey.org
 *.solidlyrotches.guru
 *.solidmation.com
 *.solidmeadow.org
@@ -260523,6 +260536,7 @@
 *.splendidlinen.com
 *.splendidlooksofficialwigs.com
 *.splendidostrich.blogspot.com
+*.splendidraven.org
 *.splendidsugar.com
 *.splendidus.net
 *.splendidwillow.com
@@ -263310,6 +263324,7 @@
 *.stats.kde.org
 *.stats.martinbosslet.dev
 *.stats.minetest.net
+*.stats.myibtimes.com
 *.stats.rip
 *.stats.samsungpass.com
 *.stats.uptimerobot.com
@@ -314452,6 +314467,7 @@
 *.warmholes.com
 *.warmhugsthermal.com
 *.warminsun.com
+*.warmiris.com
 *.warmjizz.com
 *.warmlinks.net
 *.warmlyparliamentscroll.com
@@ -335072,10 +335088,12 @@
 *.zesty-common-gerbera.glitch.me
 *.zesty.dev
 *.zestyalto.com
+*.zestybrick.me
 *.zestycreek.com
 *.zestycrime.com
 *.zestyfind.com
 *.zestyhorizon.com
+*.zestynight.com
 *.zestyprop.com
 *.zestyrover.com
 *.zestywire.com
@@ -337831,6 +337849,7 @@
 *youradchoice*
 *yourdental-implant*
 *youronlinechoice*
+*zesty*
 a8clk.*
 a8cv.*
 ablink.*
